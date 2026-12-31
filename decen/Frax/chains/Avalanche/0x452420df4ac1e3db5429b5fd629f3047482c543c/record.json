@@ -1,0 +1,20 @@
+{
+  "chain": "Avalanche",
+  "chainId": 43114,
+  "address": "0x452420df4AC1e3db5429b5FD629f3047482C543C",
+  "names": [
+    "MintRedeemHop"
+  ],
+  "references": [
+    "stake.mdx#L51"
+  ],
+  "role": "documented",
+  "path": "chains/Avalanche/0x452420df4ac1e3db5429b5fd629f3047482c543c",
+  "files": 32,
+  "provider": "Routescan",
+  "contract": "RemoteMintRedeemHop",
+  "proxy": false,
+  "match": null,
+  "runtimeMatch": null,
+  "status": "address_source"
+}

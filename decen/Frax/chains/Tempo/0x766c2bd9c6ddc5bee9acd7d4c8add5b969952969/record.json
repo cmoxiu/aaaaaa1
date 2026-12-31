@@ -1,0 +1,29 @@
+{
+  "chain": "Tempo",
+  "chainId": 4217,
+  "address": "0x766c2BD9C6dDc5BeE9ACd7D4C8ADD5b969952969",
+  "names": [
+    "FrxUSDPolicyAdminTempo (Proxy)"
+  ],
+  "references": [
+    "crosschain_tempo.mdx#L42"
+  ],
+  "role": "documented",
+  "path": "chains/Tempo/0x766c2bd9c6ddc5bee9acd7d4c8add5b969952969",
+  "files": 0,
+  "referenceSource": "releases/Tempo-2026-03/sources/contracts/frxUsd/FrxUSDPolicyAdminTempo.sol",
+  "note": "默认入口为 2026 年 3 月有创建与设置回执的历史实现。仓库快照另存，两份源码均标为 1.0.0，内容不同。未确认代理当前指向。",
+  "status": "official_reference",
+  "releaseEvidence": [
+    {
+      "release": "Tempo-2026-03",
+      "role": "subject",
+      "implementation": "0xb7e34f51ec7417e3e0afb91bd5e33657d911a8d7",
+      "path": "releases/Tempo-2026-03/chains/Tempo/0xb7e34f51ec7417e3e0afb91bd5e33657d911a8d7",
+      "creation_match": true,
+      "receipt": "success",
+      "current_pointer_verified": false
+    }
+  ],
+  "repositorySnapshot": "official-source/frax-oft-upgradeable/contracts/frxUsd/FrxUSDPolicyAdminTempo.sol"
+}

@@ -1,0 +1,501 @@
+{
+  "scope": "仅 Fraxtal 链 252 的 frxUSD、FPI、frxBTC、sfrxETH 四个既有代理。各路径相对于本索引所在目录，prior_record 相对于归档根目录。下标均从 0 开始。",
+  "repository": "https://github.com/FraxFinance/frax-tokens",
+  "branch": "feat/v1.1.0",
+  "branch_head": "1c8452967041fc47f966ecaf3f87de1b9f0e6ef6",
+  "broadcast_commit": "417220262e5ee62c93f424d6c41d9eb25f76ecdf",
+  "source_commit": "a9c2cdd0d91e62f1c89ef00e3302f1ce2847714d",
+  "branch_is_master": false,
+  "records": {
+    "252-0xfc00000000000000000000000000000000000001": "records/FrxUSD.json",
+    "252-0xfc00000000000000000000000000000000000003": "records/FPI.json",
+    "252-0xfc00000000000000000000000000000000000007": "records/FrxBTC.json",
+    "252-0xfc00000000000000000000000000000000000005": "records/SfrxETH.json"
+  },
+  "source_root": "source-a9c2cdd",
+  "internal_solidity_files": 15,
+  "config_files": [
+    "foundry.toml",
+    "remappings.txt",
+    "package.json",
+    "pnpm-lock.yaml"
+  ],
+  "files": {
+    "foundry.toml": {
+      "url": "https://github.com/FraxFinance/frax-tokens/blob/a9c2cdd0d91e62f1c89ef00e3302f1ce2847714d/foundry.toml",
+      "git_blob": "4959974d864c2f6710a1683dde419a88d4b622be",
+      "sha256": "1f634e58c159d81e94dc9ace238760d91a963bb97cffe38c982da1cb1089a33f",
+      "size": 2396
+    },
+    "package.json": {
+      "url": "https://github.com/FraxFinance/frax-tokens/blob/a9c2cdd0d91e62f1c89ef00e3302f1ce2847714d/package.json",
+      "git_blob": "34e20bb2f2ad9312e1d2365c05fd87d1d0811bed",
+      "sha256": "2f2af49ed5cb7dfaa27bb471fc0bdd278e7ef0cdd51f06a138d1c32c304bb6bb",
+      "size": 2274
+    },
+    "pnpm-lock.yaml": {
+      "url": "https://github.com/FraxFinance/frax-tokens/blob/a9c2cdd0d91e62f1c89ef00e3302f1ce2847714d/pnpm-lock.yaml",
+      "git_blob": "5fed4014d2ea52f8a291ef21a6cf969d284a501f",
+      "sha256": "eaadf171d7f4ae117a341bfa464b80974273d02376b0dddb38904b0749cbdec6",
+      "size": 95134
+    },
+    "remappings.txt": {
+      "url": "https://github.com/FraxFinance/frax-tokens/blob/a9c2cdd0d91e62f1c89ef00e3302f1ce2847714d/remappings.txt",
+      "git_blob": "a35bf9c32186e6cc9254073e215de3e9a4076db2",
+      "sha256": "3701802e58fdc4a243302a6920e6d767a1da235b118a989a99b5985b6eeb205d",
+      "size": 284
+    },
+    "src/contracts/fraxtal/fpi/FPI.sol": {
+      "url": "https://github.com/FraxFinance/frax-tokens/blob/a9c2cdd0d91e62f1c89ef00e3302f1ce2847714d/src/contracts/fraxtal/fpi/FPI.sol",
+      "git_blob": "a04cfe53b7463d179c6c1408044a99b9a642a433",
+      "sha256": "a86ed669f93d3b7e9f0ff00d783403e41274c867556da90f9676c22fcd43d3a4",
+      "size": 326
+    },
+    "src/contracts/fraxtal/frxBTC/FrxBTC.sol": {
+      "url": "https://github.com/FraxFinance/frax-tokens/blob/a9c2cdd0d91e62f1c89ef00e3302f1ce2847714d/src/contracts/fraxtal/frxBTC/FrxBTC.sol",
+      "git_blob": "f6bac49de1bfd54e88f1da973c9aefd4ea5e74b2",
+      "sha256": "bff181b59011b5a304c66dcc5c843346ee528118212a44e9d709fe346ddaf70c",
+      "size": 328
+    },
+    "src/contracts/fraxtal/frxUSD/FrxUSD.sol": {
+      "url": "https://github.com/FraxFinance/frax-tokens/blob/a9c2cdd0d91e62f1c89ef00e3302f1ce2847714d/src/contracts/fraxtal/frxUSD/FrxUSD.sol",
+      "git_blob": "6d3f6c64e05ca79c08c14e92ee48f5e04955f007",
+      "sha256": "c0e79f5a887c0c6ed58486b21479f747f0b41bd454749b7f8dc331b82061e36d",
+      "size": 1026
+    },
+    "src/contracts/fraxtal/frxUSD/versioning/FrxUSD2.sol": {
+      "url": "https://github.com/FraxFinance/frax-tokens/blob/a9c2cdd0d91e62f1c89ef00e3302f1ce2847714d/src/contracts/fraxtal/frxUSD/versioning/FrxUSD2.sol",
+      "git_blob": "2b8e066f4a0b17394a98fc3376e6497ffdf148e0",
+      "sha256": "22ebd521f1fd1b2f4ff5a7942e096b857f3079d8bfd3a08cbfe28f4f4bdf60ea",
+      "size": 6212
+    },
+    "src/contracts/fraxtal/frxUSD/versioning/FrxUSD3.sol": {
+      "url": "https://github.com/FraxFinance/frax-tokens/blob/a9c2cdd0d91e62f1c89ef00e3302f1ce2847714d/src/contracts/fraxtal/frxUSD/versioning/FrxUSD3.sol",
+      "git_blob": "fe60f7405ac284d100e6ef77ae962a214a728979",
+      "sha256": "27dafc121fdcc48d0bfdb97a4ea819c814159ea1d3a0694f6db92738f70c5897",
+      "size": 2096
+    },
+    "src/contracts/fraxtal/sfrxETH/SfrxETH.sol": {
+      "url": "https://github.com/FraxFinance/frax-tokens/blob/a9c2cdd0d91e62f1c89ef00e3302f1ce2847714d/src/contracts/fraxtal/sfrxETH/SfrxETH.sol",
+      "git_blob": "8bb9f6bfc0c3a8259833866afa045b2e29da4fa1",
+      "sha256": "7b3fb19d839a60b43fb1cda827ff39688abd1aefeaba29ade4e97e2e60964ffb",
+      "size": 381
+    },
+    "src/contracts/fraxtal/shared/ERC20PermitPermissionedNonBridgeableMintable.sol": {
+      "url": "https://github.com/FraxFinance/frax-tokens/blob/a9c2cdd0d91e62f1c89ef00e3302f1ce2847714d/src/contracts/fraxtal/shared/ERC20PermitPermissionedNonBridgeableMintable.sol",
+      "git_blob": "9a79c4a5e8fa6a1e8402e7c4e244af2b6a605df3",
+      "sha256": "62ea057b52b35246310738bafbe8e79a807aea338a913afd3458342c94246043",
+      "size": 1121
+    },
+    "src/contracts/fraxtal/shared/ERC20PermitPermissionedOptiMintable.sol": {
+      "url": "https://github.com/FraxFinance/frax-tokens/blob/a9c2cdd0d91e62f1c89ef00e3302f1ce2847714d/src/contracts/fraxtal/shared/ERC20PermitPermissionedOptiMintable.sol",
+      "git_blob": "b357b77698a6036e0891a80579bcf77caa0259f1",
+      "sha256": "6e11156559cce51ec95f128eb6f07310aaba4dbd0dd2bebd96c4707557fc3045",
+      "size": 10034
+    },
+    "src/contracts/fraxtal/shared/OwnedV2.sol": {
+      "url": "https://github.com/FraxFinance/frax-tokens/blob/a9c2cdd0d91e62f1c89ef00e3302f1ce2847714d/src/contracts/fraxtal/shared/OwnedV2.sol",
+      "git_blob": "7e97a7d271f8c7d4cecd17bf0b786d73e2be8463",
+      "sha256": "5cb926b1929163ee7af088398ff5c4af97eb573083ecb8570700ef31ca63d692",
+      "size": 1331
+    },
+    "src/contracts/fraxtal/shared/interfaces/ILegacyMintableERC20.sol": {
+      "url": "https://github.com/FraxFinance/frax-tokens/blob/a9c2cdd0d91e62f1c89ef00e3302f1ce2847714d/src/contracts/fraxtal/shared/interfaces/ILegacyMintableERC20.sol",
+      "git_blob": "3f2bfaf41028a047fe01266f60a347657498348f",
+      "sha256": "c91bd4e47a981084ec0b54c714c9002aeb67f00b13999c3a81f391a436180f75",
+      "size": 613
+    },
+    "src/contracts/fraxtal/shared/interfaces/IOptimismMintableERC20.sol": {
+      "url": "https://github.com/FraxFinance/frax-tokens/blob/a9c2cdd0d91e62f1c89ef00e3302f1ce2847714d/src/contracts/fraxtal/shared/interfaces/IOptimismMintableERC20.sol",
+      "git_blob": "994b2e696d786fd55addf5265ce04a69f85a8a1c",
+      "sha256": "d684aad0f46ea7c825b176ea76cf4eb5f860b4fc56fbef4b8582b6c034bd2a28",
+      "size": 676
+    },
+    "src/contracts/fraxtal/shared/interfaces/ISemver.sol": {
+      "url": "https://github.com/FraxFinance/frax-tokens/blob/a9c2cdd0d91e62f1c89ef00e3302f1ce2847714d/src/contracts/fraxtal/shared/interfaces/ISemver.sol",
+      "git_blob": "22a5ddebdaf180987d07338e51c8f6b9adfa339b",
+      "sha256": "f99418bb0e92ae42b2148222cde9332c19656a48b5077e6d226598b7b728f122",
+      "size": 519
+    },
+    "src/contracts/shared/core/modules/EIP3009Module.sol": {
+      "url": "https://github.com/FraxFinance/frax-tokens/blob/a9c2cdd0d91e62f1c89ef00e3302f1ce2847714d/src/contracts/shared/core/modules/EIP3009Module.sol",
+      "git_blob": "cb7000764cce2253618feb9afec6872ada38246f",
+      "sha256": "076c53947e7078017143c887c92a4ec8c8661c8efaac3ab2454ebe0abf1658c5",
+      "size": 13691
+    },
+    "src/contracts/shared/core/modules/PermitModule.sol": {
+      "url": "https://github.com/FraxFinance/frax-tokens/blob/a9c2cdd0d91e62f1c89ef00e3302f1ce2847714d/src/contracts/shared/core/modules/PermitModule.sol",
+      "git_blob": "1876f889a8808bede09d4913332849fbac93d341",
+      "sha256": "23977f0984b219573d1ae7db739be546efd0487bf78bb0e791687f0e508947f4",
+      "size": 2148
+    },
+    "src/contracts/shared/core/modules/SignatureModule.sol": {
+      "url": "https://github.com/FraxFinance/frax-tokens/blob/a9c2cdd0d91e62f1c89ef00e3302f1ce2847714d/src/contracts/shared/core/modules/SignatureModule.sol",
+      "git_blob": "0a03e75047613e5511a738edaab0192b3946787e",
+      "sha256": "d8ccb1ba7a2d785cbb0862bae606ccc7642d251e4157fcbc21d966313cba200c",
+      "size": 1007
+    }
+  },
+  "source_same_in_source_and_publication_commits": true,
+  "external_packages": {
+    "@openzeppelin/contracts-5.2.0": {
+      "version": "5.2.0",
+      "lock_lines": [
+        22,
+        23,
+        24,
+        280,
+        281,
+        282
+      ]
+    },
+    "@openzeppelin/contracts-5.3.0": {
+      "version": "5.3.0",
+      "lock_lines": [
+        25,
+        26,
+        27,
+        284,
+        285,
+        286
+      ]
+    }
+  },
+  "historical_versions": {
+    "v1.0.0": {
+      "tag": "7f652a4cee786ac24feff242a05df88a981391e4",
+      "addresses": {
+        "url": "https://github.com/FraxFinance/frax-tokens/blob/7f652a4cee786ac24feff242a05df88a981391e4/scripts/constants/fraxtal-l2.ts",
+        "git_blob": "18fdf102322189b072a7c6c9d7c097eb36389943",
+        "sha256": "19cc76add724364cb17337a554f8dcd060616ae41f185641a8496b2c0939ee32",
+        "size": 13207,
+        "excerpts": {
+          "1": "export const CHAIN_ID = 252;",
+          "4": "export const FRXUSD = \"0xFc00000000000000000000000000000000000001\";",
+          "6": "export const FPI = \"0xFc00000000000000000000000000000000000003\";",
+          "8": "export const SFRXETH = \"0xFC00000000000000000000000000000000000005\";",
+          "10": "export const FRXBTC = \"0xfC00000000000000000000000000000000000007\";",
+          "12": "export const FRXUSD_PROXY = FRXUSD;",
+          "14": "export const FPI_PROXY = FPI;",
+          "16": "export const SFRXETH_PROXY = SFRXETH;",
+          "18": "export const FRXBTC_PROXY = FRXBTC;"
+        }
+      },
+      "base": {
+        "url": "https://github.com/FraxFinance/frax-tokens/blob/7f652a4cee786ac24feff242a05df88a981391e4/src/contracts/fraxtal/shared/ERC20PermitPermissionedOptiMintable.sol",
+        "git_blob": "b357b77698a6036e0891a80579bcf77caa0259f1",
+        "sha256": "6e11156559cce51ec95f128eb6f07310aaba4dbd0dd2bebd96c4707557fc3045",
+        "size": 10034,
+        "excerpts": {
+          "19": "contract ERC20PermitPermissionedOptiMintable is",
+          "28": "function version() public pure virtual returns (string memory) {",
+          "29": "return \"1.0.0\";"
+        }
+      },
+      "entries": {
+        "src/contracts/fraxtal/frxUSD/FrxUSD.sol": {
+          "url": "https://github.com/FraxFinance/frax-tokens/blob/7f652a4cee786ac24feff242a05df88a981391e4/src/contracts/fraxtal/frxUSD/FrxUSD.sol",
+          "git_blob": "a84346a0ad5690f40ddc26364194d8346190df0d",
+          "sha256": "2ab55e527184e4f2ffc29f826574bf13cbc4c87a88eb78ffd3be618b617980e5",
+          "size": 5366,
+          "excerpts": {
+            "5": "contract FrxUSD is ERC20PermitPermissionedOptiMintable {"
+          }
+        },
+        "src/contracts/fraxtal/fpi/FPI.sol": {
+          "url": "https://github.com/FraxFinance/frax-tokens/blob/7f652a4cee786ac24feff242a05df88a981391e4/src/contracts/fraxtal/fpi/FPI.sol",
+          "git_blob": "843e831755422a132574dd3ef778397b51911475",
+          "sha256": "bb1eca371550d909ed58e4bbbd04438d64f993dfc64c9191bf07e3956be4cd89",
+          "size": 794,
+          "excerpts": {
+            "5": "contract FPI is ERC20PermitPermissionedOptiMintable {"
+          }
+        },
+        "src/contracts/fraxtal/frxBTC/FrxBTC.sol": {
+          "url": "https://github.com/FraxFinance/frax-tokens/blob/7f652a4cee786ac24feff242a05df88a981391e4/src/contracts/fraxtal/frxBTC/FrxBTC.sol",
+          "git_blob": "92aa64fd28605924d95f48734508ec9c29963ae1",
+          "sha256": "215413da133605a6144630a0e18d3530e456d55b391412a56af3f765eef07a2d",
+          "size": 796,
+          "excerpts": {
+            "5": "contract FrxBTC is ERC20PermitPermissionedOptiMintable {"
+          }
+        },
+        "src/contracts/fraxtal/sfrxETH/SfrxETH.sol": {
+          "url": "https://github.com/FraxFinance/frax-tokens/blob/7f652a4cee786ac24feff242a05df88a981391e4/src/contracts/fraxtal/sfrxETH/SfrxETH.sol",
+          "git_blob": "dd17ab0622a6aa3b5e8793a19c11d64bb76c0339",
+          "sha256": "d2b4ac8aa0fe1b965a79de22bb216b69c2d268deeb46d3f5be0899bf78606b67",
+          "size": 849,
+          "excerpts": {
+            "6": "contract SfrxETH is ERC20PermitPermissionedOptiMintable {"
+          }
+        }
+      }
+    },
+    "proposed_source": {
+      "commit": "a9c2cdd0d91e62f1c89ef00e3302f1ce2847714d",
+      "frxUSD": {
+        "url": "https://github.com/FraxFinance/frax-tokens/blob/a9c2cdd0d91e62f1c89ef00e3302f1ce2847714d/src/contracts/fraxtal/frxUSD/versioning/FrxUSD3.sol",
+        "git_blob": "fe60f7405ac284d100e6ef77ae962a214a728979",
+        "sha256": "27dafc121fdcc48d0bfdb97a4ea819c814159ea1d3a0694f6db92738f70c5897",
+        "size": 2096,
+        "excerpts": {
+          "12": "contract FrxUSD3 is FrxUSD2, EIP3009Module, PermitModule {",
+          "13": "function version() public pure override returns (string memory) {",
+          "14": "return \"3.0.0\";",
+          "17": "constructor() FrxUSD2() {}"
+        }
+      },
+      "frxUSD_base": {
+        "url": "https://github.com/FraxFinance/frax-tokens/blob/a9c2cdd0d91e62f1c89ef00e3302f1ce2847714d/src/contracts/fraxtal/frxUSD/versioning/FrxUSD2.sol",
+        "git_blob": "2b8e066f4a0b17394a98fc3376e6497ffdf148e0",
+        "sha256": "22ebd521f1fd1b2f4ff5a7942e096b857f3079d8bfd3a08cbfe28f4f4bdf60ea",
+        "size": 6212,
+        "excerpts": {
+          "5": "contract FrxUSD2 is ERC20PermitPermissionedNonBridgeableMintable {",
+          "17": "function version() public pure virtual override returns (string memory) {",
+          "18": "return \"2.1.0\";",
+          "21": "constructor() ERC20PermitPermissionedNonBridgeableMintable(\"Frax USD\", \"frxUSD\") {}"
+        }
+      },
+      "other_three": {
+        "url": "https://github.com/FraxFinance/frax-tokens/blob/a9c2cdd0d91e62f1c89ef00e3302f1ce2847714d/src/contracts/fraxtal/shared/ERC20PermitPermissionedNonBridgeableMintable.sol",
+        "git_blob": "9a79c4a5e8fa6a1e8402e7c4e244af2b6a605df3",
+        "sha256": "62ea057b52b35246310738bafbe8e79a807aea338a913afd3458342c94246043",
+        "size": 1121,
+        "excerpts": {
+          "8": "contract ERC20PermitPermissionedNonBridgeableMintable is ERC20PermitPermissionedOptiMintable {",
+          "9": "/// @custom:semver 1.0.0",
+          "10": "function version() public pure virtual override returns (string memory) {",
+          "11": "return \"1.0.0\";",
+          "14": "constructor("
+        }
+      }
+    },
+    "registry_2026_04_03": {
+      "constants": {
+        "url": "https://github.com/FraxFinance/frax-tokens/blob/42c7c1619e4be79b1581af99a4ddb33241f22679/scripts/constants/fraxtal-l2.ts",
+        "git_blob": "e69980e28de02d03c27a8da918eb454769c86081",
+        "sha256": "0924fdbdf0dbf72f01ab63c03b3be1d9a16afd6dcac4215ca71824449072d1a1",
+        "size": 13476,
+        "excerpts": {
+          "4": "export const FRXUSD = \"0xFc00000000000000000000000000000000000001\";",
+          "12": "export const FRXUSD_PROXY = FRXUSD;",
+          "22": "export const FRXUSD_IMPLEMENTATION = \"0x0000000048D2c8baf31742f6765383278BAda4d5\";"
+        }
+      },
+      "test": {
+        "url": "https://github.com/FraxFinance/frax-tokens/blob/42c7c1619e4be79b1581af99a4ddb33241f22679/src/test/FrxUSD/Fraxtal/ProxyRegistry.t.sol",
+        "git_blob": "f4900446c192fa82a4e96288b3c13dae43bc1a5f",
+        "sha256": "6088b8efe271f52640ddbc5e1ee55a1e522a764465967dccfc65398d78328688",
+        "size": 2483,
+        "excerpts": {
+          "27": "proxy: Constants.FraxtalL2.FRXUSD_PROXY,",
+          "30": "proxyImplementation: Constants.FraxtalL2.FRXUSD_IMPLEMENTATION,",
+          "31": "version: \"3.0.0\""
+        }
+      }
+    },
+    "registry_2026_04_07": {
+      "constants": {
+        "url": "https://github.com/FraxFinance/frax-tokens/blob/e16bfc3cb1826c4f0b828f40d7c7e5ad5af05f93/scripts/constants/fraxtal-l2.ts",
+        "git_blob": "256bb60fc15f37ed0ddbd54a3c21178d179b1404",
+        "sha256": "2e453977ad33c6a0dada60d1016d1e6685cdd99cdff3f9e313fe3ac29b6e2b4d",
+        "size": 13476,
+        "excerpts": {
+          "4": "export const FRXUSD = \"0xFc00000000000000000000000000000000000001\";",
+          "12": "export const FRXUSD_PROXY = FRXUSD;",
+          "22": "export const FRXUSD_IMPLEMENTATION = \"0x0000000083BDf23788585D499EAb0D92A8bEfB1D\";"
+        }
+      },
+      "test": {
+        "url": "https://github.com/FraxFinance/frax-tokens/blob/e16bfc3cb1826c4f0b828f40d7c7e5ad5af05f93/src/test/FrxUSD/Fraxtal/ProxyRegistry.t.sol",
+        "git_blob": "61a793adaa3f0b0c35bb1a3268f5c93b0ea5a49f",
+        "sha256": "d09ca96bb9f951db3cf4ea3960ead55ca48723d0542e1ac05ef5ca1ec19b653f",
+        "size": 2485,
+        "excerpts": {
+          "27": "proxy: Constants.FraxtalL2.FRXUSD_PROXY,",
+          "30": "proxyImplementation: Constants.FraxtalL2.FRXUSD_IMPLEMENTATION,",
+          "31": "version: \"3.0.0\""
+        }
+      }
+    },
+    "archive_master": {
+      "commit": "97eb4fa8c962729b2c399f7bc4ba40056c8f1cfa",
+      "constants": {
+        "url": "https://github.com/FraxFinance/frax-tokens/blob/97eb4fa8c962729b2c399f7bc4ba40056c8f1cfa/scripts/constants/fraxtal-l2.ts",
+        "git_blob": "256bb60fc15f37ed0ddbd54a3c21178d179b1404",
+        "sha256": "2e453977ad33c6a0dada60d1016d1e6685cdd99cdff3f9e313fe3ac29b6e2b4d",
+        "size": 13476,
+        "excerpts": {
+          "4": "export const FRXUSD = \"0xFc00000000000000000000000000000000000001\";",
+          "12": "export const FRXUSD_PROXY = FRXUSD;",
+          "22": "export const FRXUSD_IMPLEMENTATION = \"0x0000000083BDf23788585D499EAb0D92A8bEfB1D\";"
+        }
+      },
+      "test": {
+        "url": "https://github.com/FraxFinance/frax-tokens/blob/97eb4fa8c962729b2c399f7bc4ba40056c8f1cfa/src/test/FrxUSD/Fraxtal/ProxyRegistry.t.sol",
+        "git_blob": "61a793adaa3f0b0c35bb1a3268f5c93b0ea5a49f",
+        "sha256": "d09ca96bb9f951db3cf4ea3960ead55ca48723d0542e1ac05ef5ca1ec19b653f",
+        "size": 2485,
+        "excerpts": {
+          "27": "proxy: Constants.FraxtalL2.FRXUSD_PROXY,",
+          "30": "proxyImplementation: Constants.FraxtalL2.FRXUSD_IMPLEMENTATION,",
+          "31": "version: \"3.0.0\""
+        }
+      },
+      "frxUSD": {
+        "url": "https://github.com/FraxFinance/frax-tokens/blob/97eb4fa8c962729b2c399f7bc4ba40056c8f1cfa/src/contracts/fraxtal/frxUSD/versioning/FrxUSD3.sol",
+        "git_blob": "5d156a076e694bee1b6c82646bf69cb3dcd390c5",
+        "sha256": "43eaf2919ff63e0603169ff66a0f3061b839f3ce145148b2284ee57c50d1c904",
+        "size": 2178,
+        "excerpts": {
+          "12": "contract FrxUSD3 is FrxUSD2, EIP3009Module, PermitModule {",
+          "13": "function version() public pure override returns (string memory) {",
+          "14": "return \"3.0.0\";"
+        }
+      },
+      "frxUSD_base": {
+        "url": "https://github.com/FraxFinance/frax-tokens/blob/97eb4fa8c962729b2c399f7bc4ba40056c8f1cfa/src/contracts/fraxtal/frxUSD/versioning/FrxUSD2.sol",
+        "git_blob": "3de19479bf5db344889cb8b596f9f496adf5bec3",
+        "sha256": "5e609cfabfb1b9225da122a03b61ba32968e0ce3aef734953a7fb17a153c5e60",
+        "size": 6680,
+        "excerpts": {
+          "5": "contract FrxUSD2 is ERC20PermitPermissionedOptiMintable {",
+          "17": "function version() public pure virtual override returns (string memory) {",
+          "18": "return \"2.0.1\";"
+        }
+      },
+      "entries": {
+        "src/contracts/fraxtal/frxUSD/FrxUSD.sol": {
+          "url": "https://github.com/FraxFinance/frax-tokens/blob/97eb4fa8c962729b2c399f7bc4ba40056c8f1cfa/src/contracts/fraxtal/frxUSD/FrxUSD.sol",
+          "git_blob": "1e091540f69810533b6d55f3895ea9b3a07bba40",
+          "sha256": "4b07b3156f1b86d256bd835ae5da0608bc6684c2d9bf8ee1c5d1cfb56b78921b",
+          "size": 1084,
+          "excerpts": {
+            "19": "contract FrxUSD is FrxUSD3 {",
+            "20": "constructor(address _bridge, address _remoteToken) FrxUSD3(_bridge, _remoteToken) {}"
+          }
+        },
+        "src/contracts/fraxtal/fpi/FPI.sol": {
+          "url": "https://github.com/FraxFinance/frax-tokens/blob/97eb4fa8c962729b2c399f7bc4ba40056c8f1cfa/src/contracts/fraxtal/fpi/FPI.sol",
+          "git_blob": "843e831755422a132574dd3ef778397b51911475",
+          "sha256": "bb1eca371550d909ed58e4bbbd04438d64f993dfc64c9191bf07e3956be4cd89",
+          "size": 794,
+          "excerpts": {
+            "5": "contract FPI is ERC20PermitPermissionedOptiMintable {",
+            "10": "constructor("
+          }
+        },
+        "src/contracts/fraxtal/frxBTC/FrxBTC.sol": {
+          "url": "https://github.com/FraxFinance/frax-tokens/blob/97eb4fa8c962729b2c399f7bc4ba40056c8f1cfa/src/contracts/fraxtal/frxBTC/FrxBTC.sol",
+          "git_blob": "92aa64fd28605924d95f48734508ec9c29963ae1",
+          "sha256": "215413da133605a6144630a0e18d3530e456d55b391412a56af3f765eef07a2d",
+          "size": 796,
+          "excerpts": {
+            "5": "contract FrxBTC is ERC20PermitPermissionedOptiMintable {",
+            "10": "constructor("
+          }
+        },
+        "src/contracts/fraxtal/sfrxETH/SfrxETH.sol": {
+          "url": "https://github.com/FraxFinance/frax-tokens/blob/97eb4fa8c962729b2c399f7bc4ba40056c8f1cfa/src/contracts/fraxtal/sfrxETH/SfrxETH.sol",
+          "git_blob": "dd17ab0622a6aa3b5e8793a19c11d64bb76c0339",
+          "sha256": "d2b4ac8aa0fe1b965a79de22bb216b69c2d268deeb46d3f5be0899bf78606b67",
+          "size": 849,
+          "excerpts": {
+            "6": "contract SfrxETH is ERC20PermitPermissionedOptiMintable {",
+            "11": "constructor("
+          }
+        }
+      }
+    },
+    "notes": [
+      "v1.0.0 为仓库标签。原主档 FPI、frxBTC、sfrxETH 入口与该标签相同，拟升级版更换了父合约且构造参数不同。三者仍从父合约继承 1.0.0。",
+      "2026-04-03 的 Fraxtal 常量将 frxUSD 实现列为 0x0000000048D2c8baf31742f6765383278BAda4d5，04-07 改为 0x0000000083BDf23788585D499EAb0D92A8bEfB1D，两次测试预期均为 3.0.0。3 月拟升级版也声明 3.0.0，构造函数却不同。版本字符串不能唯一确认部署源码。"
+    ]
+  },
+  "publication_sources": {
+    "broadcast": {
+      "url": "https://github.com/FraxFinance/frax-tokens/blob/417220262e5ee62c93f424d6c41d9eb25f76ecdf/broadcast/DeprecateNativeBridging.s.sol/252/run-1774991610408.json",
+      "git_blob": "65d876017e2e2f1c70d1976f9e4472cb45622c1d",
+      "sha256": "14d647e3fed021cf77116530708899e102c181a78af0532f1117d5b26dec8ea9",
+      "size": 122722,
+      "utc": "2026-03-31T21:13:30.408000+00:00",
+      "commit_field": "a9c2cdd",
+      "same_blob_alias": "broadcast/DeprecateNativeBridging.s.sol/252/run-latest.json"
+    },
+    "earlier_run_without_receipts": {
+      "url": "https://github.com/FraxFinance/frax-tokens/blob/417220262e5ee62c93f424d6c41d9eb25f76ecdf/broadcast/DeprecateNativeBridging.s.sol/252/run-1774991144688.json",
+      "git_blob": "a2b452ba862290a1fcc71b077b4c9b910059060d",
+      "sha256": "ee5611bab006cb2d57a4d06454acb7292d6b11ffc6cd64ad8063cac495b75e86",
+      "size": 109391,
+      "utc": "2026-03-31T21:05:44.688000+00:00"
+    },
+    "proposed_safe_batch": {
+      "url": "https://github.com/FraxFinance/frax-tokens/blob/417220262e5ee62c93f424d6c41d9eb25f76ecdf/src/script/fraxtal/2025-12-02-deprecate-native-bridging/DeprecateNativeBridging.json",
+      "git_blob": "a0e58e3f2ef4c50a8d6ab6ef1bd4abaa14c34852",
+      "sha256": "d0192cd588971c9120950c6d14c713e4e045ad34b4d9aaf029c41e753553cfd5",
+      "size": 2928
+    },
+    "earlier_batch_without_execution_evidence": {
+      "url": "https://github.com/FraxFinance/frax-tokens/blob/8f2399a673886c538a88be3118c16f4ca65c8254/src/script/fraxtal/2025-12-02-deprecate-native-bridging/DeprecateNativeBridging.json",
+      "git_blob": "c910109f5a5e69f5a566ece0fb58cdd9b2ea75c8",
+      "sha256": "390e97155f3f0ebd33a47f94dd1f3b891c328fba33d17378e2f19fa485d64539",
+      "size": 2928
+    },
+    "script": {
+      "url": "https://github.com/FraxFinance/frax-tokens/blob/417220262e5ee62c93f424d6c41d9eb25f76ecdf/src/script/fraxtal/2025-12-02-deprecate-native-bridging/DeprecateNativeBridging.s.sol",
+      "git_blob": "aa804f32da5d4e1d7abdbcdc525383e96a77b4ec",
+      "sha256": "74cad337c230e90c833fdbbbc7087a28ff8524c34b4787dfaeac05f5415926c7",
+      "size": 5229,
+      "excerpts": {
+        "9": "import { FrxUSD } from \"src/contracts/fraxtal/frxUSD/FrxUSD.sol\";",
+        "11": "import { FPI } from \"src/contracts/fraxtal/fpi/FPI.sol\";",
+        "12": "import { FrxBTC } from \"src/contracts/fraxtal/frxBTC/FrxBTC.sol\";",
+        "14": "import { SfrxETH } from \"src/contracts/fraxtal/sfrxETH/SfrxETH.sol\";",
+        "18": "address constant FRXUSD_PROXY = 0xFc00000000000000000000000000000000000001;",
+        "20": "address constant FPI_PROXY = 0xFc00000000000000000000000000000000000003;",
+        "21": "address constant FRXBTC_PROXY = 0xfC00000000000000000000000000000000000007;",
+        "23": "address constant SFRXETH_PROXY = 0xFC00000000000000000000000000000000000005;",
+        "46": "deployAndUpgradeFrxUsd();",
+        "48": "deployAndUpgradeFpi();",
+        "49": "deployAndUpgradeFrxBtc();",
+        "51": "deployAndUpgradeSfrxEth();",
+        "53": "if (!isTest) generateMsigTx();",
+        "63": "implementation = address(new FrxUSD());",
+        "67": "upgrade(FRXUSD_PROXY);",
+        "81": "implementation = address(new FPI());",
+        "85": "upgrade(FPI_PROXY);",
+        "90": "implementation = address(new FrxBTC());",
+        "94": "upgrade(FRXBTC_PROXY);",
+        "108": "implementation = address(new SfrxETH());",
+        "112": "upgrade(SFRXETH_PROXY);",
+        "119": "bytes memory upgradeData = abi.encodeCall(",
+        "120": "ProxyAdmin.upgradeAndCall,",
+        "121": "(ITransparentUpgradeableProxy(payable(proxy)), implementation, initializeData)",
+        "123": "vm.prank(owner);",
+        "124": "(bool success, ) = proxyAdmin.call(upgradeData);",
+        "127": "txs.push(SafeTx({ name: \"upgrade\", to: proxyAdmin, value: 0, data: upgradeData }));",
+        "139": "txHelper.writeTxs(txs, filename);"
+      }
+    },
+    "source_commit_script": {
+      "url": "https://github.com/FraxFinance/frax-tokens/blob/a9c2cdd0d91e62f1c89ef00e3302f1ce2847714d/src/script/fraxtal/2025-12-02-deprecate-native-bridging/DeprecateNativeBridging.s.sol",
+      "git_blob": "7c42f20d42cc1595d076aad6798ee714fa884b07",
+      "sha256": "523b3fa35194c4f4424ad3caff0235f35ccf925dc977a71c8a7e975876b739b6",
+      "size": 5151,
+      "excerpts": {
+        "62": "vm.startBroadcast(deployer);",
+        "80": "vm.startBroadcast(deployer);",
+        "89": "vm.startBroadcast(deployer);",
+        "107": "vm.startBroadcast(deployer);"
+      }
+    }
+  },
+  "notes": [
+    "2026-03-31 分支提交收录目标创建输入、创建回执及拟升级 Safe 批次。四个 CREATE 地址均与发布表、对应批次一致。按发送方与 nonce 独立复算地址，不以此代替交易回执。",
+    "只有 frxUSD 的创建哈希和地址对应同一成功回执。其他三项发布记录的交易哈希和地址无法对应同一回执。按两个键分别摘录原始字段，未将不同回执合并。",
+    "脚本在广播段构造实现，停止广播后模拟升级并生成多签文件。批次不含实际执行凭据。所录实现地址均为该批次拟升级目标，无法确定实际升级及当前代理指向。",
+    "早期无回执的运行使用了不同地址，四份目标创建输入均与后一次相同，已按 SHA-256 去重。2025 年批次单独列出，仅有提议证据。",
+    "本索引核对官方历史 Git 对象及本地旧表，未访问链上，未执行项目代码。源码与字节码的复编结论应以另附的独立复编记录为准。"
+  ]
+}

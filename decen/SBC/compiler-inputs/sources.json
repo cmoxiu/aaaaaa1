@@ -1,0 +1,110 @@
+[
+  {
+    "path": "Ethereum/0xf9FB20B8E097904f0aB7d12e9DbeE88f2dcd0F16/@openzeppelin/contracts/access/Ownable.sol",
+    "archive": "1-0xf9FB20B8E097904f0aB7d12e9DbeE88f2dcd0F16.json",
+    "source": "@openzeppelin/contracts/access/Ownable.sol",
+    "sha256": "dc6ecf2fb375c223c78b1eecb52d9ddf2397a622af29aa39597bf9fa5e800ad4"
+  },
+  {
+    "path": "Ethereum/0xf9FB20B8E097904f0aB7d12e9DbeE88f2dcd0F16/@openzeppelin/contracts/proxy/beacon/BeaconProxy.sol",
+    "archive": "1-0xf9FB20B8E097904f0aB7d12e9DbeE88f2dcd0F16.json",
+    "source": "@openzeppelin/contracts/proxy/beacon/BeaconProxy.sol",
+    "sha256": "4f5a55924b1ed6d05bfd0bdee9f0741cd73a638dc6d6124cc840c7e831dcb663"
+  },
+  {
+    "path": "Ethereum/0xf9FB20B8E097904f0aB7d12e9DbeE88f2dcd0F16/@openzeppelin/contracts/proxy/beacon/UpgradeableBeacon.sol",
+    "archive": "1-0xf9FB20B8E097904f0aB7d12e9DbeE88f2dcd0F16.json",
+    "source": "@openzeppelin/contracts/proxy/beacon/UpgradeableBeacon.sol",
+    "sha256": "ff4b93b3233de0eef4403bac96698ca7d1874d01e8d1456c225c26a770c9d583"
+  },
+  {
+    "path": "Ethereum/0xf9FB20B8E097904f0aB7d12e9DbeE88f2dcd0F16/@openzeppelin/contracts/proxy/transparent/ProxyAdmin.sol",
+    "archive": "1-0xf9FB20B8E097904f0aB7d12e9DbeE88f2dcd0F16.json",
+    "source": "@openzeppelin/contracts/proxy/transparent/ProxyAdmin.sol",
+    "sha256": "5ff6b0158b0dae1d89d1bcb8e2b37ee80ef0a56e5fdbf9dfadb8e0c85e5c0def"
+  },
+  {
+    "path": "Ethereum/0xf9FB20B8E097904f0aB7d12e9DbeE88f2dcd0F16/@openzeppelin/contracts/proxy/transparent/TransparentUpgradeableProxy.sol",
+    "archive": "1-0xf9FB20B8E097904f0aB7d12e9DbeE88f2dcd0F16.json",
+    "source": "@openzeppelin/contracts/proxy/transparent/TransparentUpgradeableProxy.sol",
+    "sha256": "5789897d5cd1449f6d2a55e61cd99b6fede0379133c8f1a2026a81dd025d1d03"
+  },
+  {
+    "path": "Ethereum/0xf9FB20B8E097904f0aB7d12e9DbeE88f2dcd0F16/@openzeppelin/contracts/proxy/utils/UUPSUpgradeable.sol",
+    "archive": "1-0xf9FB20B8E097904f0aB7d12e9DbeE88f2dcd0F16.json",
+    "source": "@openzeppelin/contracts/proxy/utils/UUPSUpgradeable.sol",
+    "sha256": "10ad12722fee246d19e63f2a0faa35fb2ea3fb5f5bf0e338d4cbdff95366a8df"
+  },
+  {
+    "path": "Ethereum/0xf9FB20B8E097904f0aB7d12e9DbeE88f2dcd0F16/@openzeppelin/contracts/utils/Context.sol",
+    "archive": "1-0xf9FB20B8E097904f0aB7d12e9DbeE88f2dcd0F16.json",
+    "source": "@openzeppelin/contracts/utils/Context.sol",
+    "sha256": "543c46d0f81fd4e5d9d6a92beef3d2be18badb483b0b4718c819fe3dbbc37587"
+  },
+  {
+    "path": "Ethereum/0xf9FB20B8E097904f0aB7d12e9DbeE88f2dcd0F16/contracts/import.sol",
+    "archive": "1-0xf9FB20B8E097904f0aB7d12e9DbeE88f2dcd0F16.json",
+    "source": "contracts/import.sol",
+    "sha256": "fbd2dbc1a472e4e58973c7554b906b2fb5012114018ce69bf6f13a0de5b949fa"
+  },
+  {
+    "path": "Ethereum/0xf9FB20B8E097904f0aB7d12e9DbeE88f2dcd0F16/contracts/test/Proxiable.sol",
+    "archive": "1-0xf9FB20B8E097904f0aB7d12e9DbeE88f2dcd0F16.json",
+    "source": "contracts/test/Proxiable.sol",
+    "sha256": "21545a61f1d37b99c3300dcb39581002d0e30a313b3a7f6606e1a5d30038caa1"
+  },
+  {
+    "path": "Base/0xfdcC3dd6671eaB0709A4C0f3F53De9a333d80798/@openzeppelin/contracts/access/Ownable.sol",
+    "archive": "8453-0xfdcC3dd6671eaB0709A4C0f3F53De9a333d80798.json",
+    "source": "@openzeppelin/contracts/access/Ownable.sol",
+    "sha256": "9353af89436556f7ba8abb3f37a6677249aa4df6024fbfaa94f79ab2f44f3231"
+  },
+  {
+    "path": "Base/0xfdcC3dd6671eaB0709A4C0f3F53De9a333d80798/@openzeppelin/contracts/proxy/beacon/BeaconProxy.sol",
+    "archive": "8453-0xfdcC3dd6671eaB0709A4C0f3F53De9a333d80798.json",
+    "source": "@openzeppelin/contracts/proxy/beacon/BeaconProxy.sol",
+    "sha256": "96140d8378a174f30d2a36859f63c39b331a91e3f59b330d9516530f5eca85ed"
+  },
+  {
+    "path": "Base/0xfdcC3dd6671eaB0709A4C0f3F53De9a333d80798/@openzeppelin/contracts/proxy/beacon/UpgradeableBeacon.sol",
+    "archive": "8453-0xfdcC3dd6671eaB0709A4C0f3F53De9a333d80798.json",
+    "source": "@openzeppelin/contracts/proxy/beacon/UpgradeableBeacon.sol",
+    "sha256": "62837cd05e75f09d5b7c02faf786032cafd749375f9bd710106fec84d77be149"
+  },
+  {
+    "path": "Base/0xfdcC3dd6671eaB0709A4C0f3F53De9a333d80798/@openzeppelin/contracts/proxy/transparent/ProxyAdmin.sol",
+    "archive": "8453-0xfdcC3dd6671eaB0709A4C0f3F53De9a333d80798.json",
+    "source": "@openzeppelin/contracts/proxy/transparent/ProxyAdmin.sol",
+    "sha256": "e1f18ca464715b24fa20b49ca2b75aff9084a96bd7e726ace63097270719433b"
+  },
+  {
+    "path": "Base/0xfdcC3dd6671eaB0709A4C0f3F53De9a333d80798/@openzeppelin/contracts/proxy/transparent/TransparentUpgradeableProxy.sol",
+    "archive": "8453-0xfdcC3dd6671eaB0709A4C0f3F53De9a333d80798.json",
+    "source": "@openzeppelin/contracts/proxy/transparent/TransparentUpgradeableProxy.sol",
+    "sha256": "be83b87e6f2dbc5d0dea923bb45092689382f1580893dfda28438452ffa10e88"
+  },
+  {
+    "path": "Base-Sepolia/0xf9FB20B8E097904f0aB7d12e9DbeE88f2dcd0F16/@openzeppelin/contracts/proxy/beacon/BeaconProxy.sol",
+    "archive": "lookup-84532-0xf9FB20B8E097904f0aB7d12e9DbeE88f2dcd0F16-etherscan.json",
+    "source": "@openzeppelin/contracts/proxy/beacon/BeaconProxy.sol",
+    "sha256": "12873ed28845bbc2c3a17926c17ed8b36fac3d3b22f53a2f3dd7beaff1c721a6"
+  },
+  {
+    "path": "Base-Sepolia/0xf9FB20B8E097904f0aB7d12e9DbeE88f2dcd0F16/@openzeppelin/contracts/proxy/beacon/UpgradeableBeacon.sol",
+    "archive": "lookup-84532-0xf9FB20B8E097904f0aB7d12e9DbeE88f2dcd0F16-etherscan.json",
+    "source": "@openzeppelin/contracts/proxy/beacon/UpgradeableBeacon.sol",
+    "sha256": "26dda9d5bb961b3df26602d49f9f5a0647cfdb78b63cc253aed8527030a64f25"
+  },
+  {
+    "path": "Base-Sepolia/0xf9FB20B8E097904f0aB7d12e9DbeE88f2dcd0F16/@openzeppelin/contracts/proxy/transparent/ProxyAdmin.sol",
+    "archive": "lookup-84532-0xf9FB20B8E097904f0aB7d12e9DbeE88f2dcd0F16-etherscan.json",
+    "source": "@openzeppelin/contracts/proxy/transparent/ProxyAdmin.sol",
+    "sha256": "29419f1bd5a3ca58870e7aee3bb2b658f1f31986975844c8f09146179985778b"
+  },
+  {
+    "path": "Base-Sepolia/0xf9FB20B8E097904f0aB7d12e9DbeE88f2dcd0F16/@openzeppelin/contracts/proxy/transparent/TransparentUpgradeableProxy.sol",
+    "archive": "lookup-84532-0xf9FB20B8E097904f0aB7d12e9DbeE88f2dcd0F16-etherscan.json",
+    "source": "@openzeppelin/contracts/proxy/transparent/TransparentUpgradeableProxy.sol",
+    "sha256": "eca2efb275f85f4440db6d4dd2086be0700082e6caea8f5995b7da0446a622f6"
+  }
+]

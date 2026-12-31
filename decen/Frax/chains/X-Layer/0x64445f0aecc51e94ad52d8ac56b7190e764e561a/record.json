@@ -1,0 +1,28 @@
+{
+  "chain": "X-Layer",
+  "chainId": 196,
+  "address": "0x64445f0aecC51E94aD52d8AC56b7190e764E561a",
+  "names": [
+    "OFT / WFRAX"
+  ],
+  "references": [
+    "crosschain_addresses.mdx#L52"
+  ],
+  "role": "documented",
+  "path": "chains/X-Layer/0x64445f0aecc51e94ad52d8ac56b7190e764e561a",
+  "files": 0,
+  "referenceSource": "official-source/frax-oft-upgradeable/contracts/WFRAXTokenOFTUpgradeable.sol",
+  "note": "另存官方发布资料，见 releaseEvidence。实现创建与代理升级分开核实，未独立确认当前指向。",
+  "status": "official_reference",
+  "releaseEvidence": [
+    {
+      "release": "OFT-1.2.0",
+      "role": "subject",
+      "implementation": "0xdaaf922a398bf17c335248c376c289b69dfa2095",
+      "path": "releases/OFT-1.2.0/chains/X-Layer/0xdaaf922a398bf17c335248c376c289b69dfa2095",
+      "creation_match": true,
+      "receipt": "success",
+      "current_pointer_verified": false
+    }
+  ]
+}

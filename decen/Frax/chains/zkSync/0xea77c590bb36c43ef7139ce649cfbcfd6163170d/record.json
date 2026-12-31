@@ -1,0 +1,30 @@
+{
+  "chain": "zkSync",
+  "chainId": 324,
+  "address": "0xEa77c590Bb36c43ef7139cE649cFBCFD6163170d",
+  "names": [
+    "OFT / frxUSD",
+    "frxUSD"
+  ],
+  "references": [
+    "crosschain_addresses.mdx#L48",
+    "frxusd-frxusd-contracts.mdx#L41"
+  ],
+  "role": "documented",
+  "path": "chains/zkSync/0xea77c590bb36c43ef7139ce649cfbcfd6163170d",
+  "files": 0,
+  "referenceSource": "official-source/frax-oft-upgradeable/contracts/frxUsd/FrxUSDOFTUpgradeable.sol",
+  "note": "另存官方发布资料，见 releaseEvidence。实现创建与代理升级分开核实，未独立确认当前指向。",
+  "status": "official_reference",
+  "releaseEvidence": [
+    {
+      "release": "OFT-1.2.0",
+      "role": "subject",
+      "implementation": "0x1231bca48c801da6ed8cc417f3a6e97b5a2dd380",
+      "path": "releases/OFT-1.2.0/chains/zkSync/0x1231bca48c801da6ed8cc417f3a6e97b5a2dd380",
+      "creation_match": false,
+      "receipt": null,
+      "current_pointer_verified": false
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "repository": "https://github.com/FraxFinance/fraxtal-lz-hop",
+  "branch": "master",
+  "commit": "174d23e362b53262fec0f1c0f06fb8c87a37e65e",
+  "collected": "2026-12-31",
+  "deployment_match": "unverified",
+  "source_counts": {
+    "solidity": 10,
+    "rust": 0
+  },
+  "package_json_license": "ISC",
+  "per_source_file_license_markers": {
+    "UNLICENSED": 1,
+    "MIT": 9
+  },
+  "external_solidity_imports": [
+    "@fraxfinance/layerzero-v2-upgradeable/oapp/contracts/oapp/libs/OptionsBuilder.sol",
+    "@fraxfinance/layerzero-v2-upgradeable/oapp/contracts/oft/interfaces/IOFT.sol",
+    "@layerzerolabs/oapp-evm/contracts/oapp/interfaces/IOAppComposer.sol",
+    "@layerzerolabs/oft-evm/contracts/libs/OFTComposeMsgCodec.sol",
+    "@openzeppelin/contracts/access/Ownable2Step.sol",
+    "@openzeppelin/contracts/token/ERC20/IERC20.sol",
+    "@openzeppelin/contracts/token/ERC20/utils/SafeERC20.sol",
+    "@openzeppelin/contracts/utils/math/SafeCast.sol",
+    "tempo-std/StdPrecompiles.sol",
+    "tempo-std/StdTokens.sol"
+  ],
+  "upstream_files": [
+    {
+      "path": "foundry.toml",
+      "bytes": 2395,
+      "git_blob": "7d2feb69e0cb0ba121e2cf351148c79ce27eb46f",
+      "sha256": "6979157e415caae1b2b6b99d33e9e8f0a6639246fa99139475a7a2c39478259b"
+    },
+    {
+      "path": "package.json",
+      "bytes": 2179,
+      "git_blob": "6e7e5328e9246182e13cd627a2be00fe140e94e5",
+      "sha256": "c084a591d158f13b8c504e08d6851458446553423c6f687675cba7400a19e2c2"
+    },
+    {
+      "path": "remappings.txt",
+      "bytes": 1390,
+      "git_blob": "0d71fa44c3d7e39f51b25cc5e34d8b34eba78a6b",
+      "sha256": "9ffd399da103fa3340313b3dc33074d705a0be908e9ff6693a4c204414a0bafe"
+    },
+    {
+      "path": "src/contracts/base/TempoGasTokenBase.sol",
+      "bytes": 12591,
+      "git_blob": "87d0c011f076bc9e142da39f487f7c62b133b453",
+      "sha256": "66b7f4bb0886579d1b6c6c5d9219621b742a90a18c3c7a2b5cc0f8b131bc9f23"
+    },
+    {
+      "path": "src/contracts/hop/FraxtalMintRedeemHop.sol",
+      "bytes": 8754,
+      "git_blob": "2f214fa09adae95b6d2009f6e5acf2efc861e1fb",
+      "sha256": "e252056f31f2f9170db0ca2d239cdb2f673a78a9814243be95eefb2c0d7e217c"
+    },
+    {
+      "path": "src/contracts/hop/RemoteMintRedeemHop.sol",
+      "bytes": 7153,
+      "git_blob": "62ebd6f8e989cf9fb465ce094b229a521a9d1860",
+      "sha256": "9e67830bdcfb413e8fd95b6f2bbccf104f7f59e0adc9dd2a341d0d4310dc1d11"
+    },
+    {
+      "path": "src/contracts/hop/RemoteMintRedeemHopTempo.sol",
+      "bytes": 12576,
+      "git_blob": "0d85b1e5aade42bc51c7b51fe7373b6fcf8986d8",
+      "sha256": "eb692e5e018bc64ab22bcf2207b5fbc88ea1aaa0a2fe684d1dd8f90a4a329d41"
+    },
+    {
+      "path": "src/contracts/hop/interfaces/IExecutor.sol",
+      "bytes": 848,
+      "git_blob": "ffb5c836e4c6c27acfd24759170808fe187bed34",
+      "sha256": "fe45ec37831ced4ed6cefea7d9ea80cd4c79e9c171eecbf58f2d608007239409"
+    },
+    {
+      "path": "src/contracts/hop/interfaces/ILayerZeroDVN.sol",
+      "bytes": 580,
+      "git_blob": "3dc90f74bf619a768a3cd827ed76e25036c1cf8c",
+      "sha256": "470254687b829f3a516925ee09f0d98d37c4582569645fa2ce50b45501c23696"
+    },
+    {
+      "path": "src/contracts/hop/interfaces/ILayerZeroTreasury.sol",
+      "bytes": 263,
+      "git_blob": "7fbdfe265949afc0d4b37c361216d2c3c9d307a1",
+      "sha256": "d92616e61bf13628ea0330a01743b425b8e306061310d8bfb4152e31f6390964"
+    },
+    {
+      "path": "src/contracts/hop/interfaces/IOFT2.sol",
+      "bytes": 147,
+      "git_blob": "41398484bed9fb1d3ba0d774f0ae5b4d63a8e5f4",
+      "sha256": "5dcaebfcebdd1c406ac6474bfad0b8529aee16db0888ee92c4466d8de057b015"
+    },
+    {
+      "path": "src/contracts/interfaces/IFraxtalERC4626MintRedeemer.sol",
+      "bytes": 372,
+      "git_blob": "19ae4c788f6cccfad0d3d57cba9e411eb56bef09",
+      "sha256": "508ac8106603347d6808bc35d4ae57eab824fed27a5057e0225fe3576af1694a"
+    },
+    {
+      "path": "src/contracts/interfaces/vendor/layerzero/ILZEndpointDollar.sol",
+      "bytes": 1744,
+      "git_blob": "62634e4e02ab2693cbe2078a76ac908b9eb75968",
+      "sha256": "f3d31d239a82fa9470d451df867ea16048d21946ffadaa7b904b19ea87ff7eb0"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "chain": "Stable",
+  "chainId": 988,
+  "address": "0x43eDD7f3831b08FE70B7555ddD373C8bF65a9050",
+  "names": [
+    "OFT / frxETH"
+  ],
+  "references": [
+    "crosschain_addresses.mdx#L50"
+  ],
+  "role": "documented",
+  "path": "chains/Stable/0x43edd7f3831b08fe70b7555ddd373c8bf65a9050",
+  "files": 9,
+  "provider": "Sourcify",
+  "contract": "TransparentUpgradeableProxy",
+  "proxy": true,
+  "match": "exact_match",
+  "runtimeMatch": "exact_match",
+  "implementations": [
+    {
+      "address": "0xe70c5fdD87C69e06aCff6761928548c18e154834",
+      "basis": "Sourcify",
+      "files": 62,
+      "path": "chains/Stable/0xe70c5fdd87c69e06acff6761928548c18e154834"
+    }
+  ],
+  "status": "proxy_and_implementation",
+  "published_source_files": 17
+}

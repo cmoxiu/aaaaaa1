@@ -1,0 +1,28 @@
+{
+  "chain": "Sei",
+  "chainId": 1329,
+  "address": "0xB05db828c8499a0eC42778422aAeA49C37C7A7b1",
+  "names": [
+    "Implementation / OFT / frxUSD"
+  ],
+  "references": [],
+  "role": "implementation",
+  "implementationFor": [
+    "0x80Eede496655FB9047dd39d9f418d5483ED600df"
+  ],
+  "path": "chains/Sei/0xb05db828c8499a0ec42778422aaea49c37c7a7b1",
+  "files": 0,
+  "referenceSource": "official-source/frax-oft-upgradeable/contracts/frxUsd/FrxUSDOFTUpgradeable.sol",
+  "status": "official_reference",
+  "releaseEvidence": [
+    {
+      "release": "OFT-1.2.0",
+      "role": "implementation",
+      "implementation": "0xb05db828c8499a0ec42778422aaea49c37c7a7b1",
+      "path": "releases/OFT-1.2.0/chains/Sei/0xb05db828c8499a0ec42778422aaea49c37c7a7b1",
+      "creation_match": true,
+      "receipt": "success",
+      "current_pointer_verified": false
+    }
+  ]
+}

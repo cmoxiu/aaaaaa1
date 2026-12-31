@@ -1,0 +1,72 @@
+{
+  "compiler": "0.8.22+commit.4fc1097e",
+  "target": {
+    "contracts/frxUsd/FrxUSDPolicyAdminTempo.sol": "FrxUSDPolicyAdminTempo"
+  },
+  "settings": {
+    "viaIR": false,
+    "metadata": {
+      "appendCBOR": true,
+      "bytecodeHash": "ipfs",
+      "useLiteralContent": false
+    },
+    "libraries": {},
+    "optimizer": {
+      "runs": 200,
+      "enabled": true
+    },
+    "evmVersion": "shanghai",
+    "remappings": [
+      "ds-test/=node_modules/@layerzerolabs/toolbox-foundry/lib/ds-test/",
+      "forge-std/=node_modules/@layerzerolabs/toolbox-foundry/lib/forge-std/",
+      "@layerzerolabs/=node_modules/@layerzerolabs/",
+      "frax-std/=node_modules/frax-standard-solidity/src/",
+      "@tempo/=node_modules/tempo/docs/specs/src/",
+      "tempo-std/=node_modules/tempoxyz/tempo-std/src/",
+      "@fraxfinance/=node_modules/@fraxfinance/",
+      "@openzeppelin-5/=node_modules/@openzeppelin-5/",
+      "@openzeppelin/=node_modules/@openzeppelin/",
+      "frax-standard-solidity/=node_modules/frax-standard-solidity/",
+      "frax-template/=node_modules/frax-template/",
+      "hardhat-deploy/=node_modules/hardhat-deploy/",
+      "hardhat/=node_modules/hardhat/",
+      "solady/=node_modules/solady/",
+      "solidity-bytes-utils/=node_modules/solidity-bytes-utils/",
+      "tempo/=node_modules/tempo/",
+      "tempoxyz/=node_modules/tempoxyz/"
+    ],
+    "outputSelection": {
+      "contracts/frxUsd/FrxUSDPolicyAdminTempo.sol": {
+        "FrxUSDPolicyAdminTempo": [
+          "abi",
+          "metadata",
+          "evm.bytecode.object",
+          "evm.bytecode.linkReferences",
+          "evm.deployedBytecode.object",
+          "evm.deployedBytecode.linkReferences",
+          "evm.deployedBytecode.immutableReferences"
+        ]
+      }
+    }
+  },
+  "sources_sha256": {
+    "contracts/frxUsd/FrxUSDPolicyAdminTempo.sol": "92cf1f94b08467eb407a0e33b22a009d984e78a592f08b3b27d4c457e6c8d482",
+    "node_modules/@openzeppelin/contracts-upgradeable/access/Ownable2StepUpgradeable.sol": "5b09a7e7eff282611c720db320b07279eeb8093f3e03df65c011c727d5c3bfaa",
+    "node_modules/@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol": "2d9e57d2a4b0775334be2968019c1939377d45b69e8b724fe6bb80af47e28419",
+    "node_modules/@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol": "a2c4e5c274a586f145d278293ae33198cd8f412ab7e6d26f2394c8949b32b24b",
+    "node_modules/@openzeppelin/contracts-upgradeable/utils/AddressUpgradeable.sol": "db92fc1b515decad3a783b1422190877d2d70b907c6e36fb0998d9465aee42db",
+    "node_modules/@openzeppelin/contracts-upgradeable/utils/ContextUpgradeable.sol": "2d3d7dc6e116cb8ebb8517208141cb3d0950b337a285f15f8476ec3df29d824e",
+    "node_modules/tempoxyz/tempo-std/src/StdPrecompiles.sol": "70b0a4095cf43e6b1fb1d542ebe4a1f9d367f54069653624e4cc7282bd11cdcd",
+    "node_modules/tempoxyz/tempo-std/src/interfaces/IAccountKeychain.sol": "b4345e6ac1d717ce51dbb7bc350538f8fd778c69446e89fff78a3c58598e4aa9",
+    "node_modules/tempoxyz/tempo-std/src/interfaces/IFeeAMM.sol": "72187dada46df4431dba5b089cd9b902a3ca5bb16d5081edbf5fdd1e0545ceeb",
+    "node_modules/tempoxyz/tempo-std/src/interfaces/IFeeManager.sol": "236c4a2c79115ffd7b7081d38d478b63aa8ece2c09950c4ba451793749ac2b91",
+    "node_modules/tempoxyz/tempo-std/src/interfaces/INonce.sol": "3c98cfa683ca35fc852415d04962baf379bf518e700021bdd5f2cd5b40bc6dae",
+    "node_modules/tempoxyz/tempo-std/src/interfaces/IStablecoinDEX.sol": "9c3120dc5cfa36700ea7875a6282b9d05592bb81cfe90c2a7ecc5410d053e0c7",
+    "node_modules/tempoxyz/tempo-std/src/interfaces/ITIP20.sol": "fdd9b3fdc8371dc5839bc083ef62b35b84b7d4b6280651562695ee3a31514075",
+    "node_modules/tempoxyz/tempo-std/src/interfaces/ITIP20Factory.sol": "e7b2c6333f49334392100066f1c6625d9e526d8e8cf9a090aa1de7cc4734b334",
+    "node_modules/tempoxyz/tempo-std/src/interfaces/ITIP20RewardsRegistry.sol": "100745762bd5122f282d926999c9d4662993df62af99cd035d4ef5bcba48513b",
+    "node_modules/tempoxyz/tempo-std/src/interfaces/ITIP403Registry.sol": "809b0b756666339a71b3947e624f70f2cbe8ba1eeca8c48d8f954ec75606af04",
+    "node_modules/tempoxyz/tempo-std/src/interfaces/IValidatorConfig.sol": "a51ad7ac04e31f3829eee46106ef8e90880f4c85e836d7d3ab78cb1f1999ddc7"
+  },
+  "source_root": "../sources"
+}

@@ -1,0 +1,21 @@
+{
+  "chain": "Ethereum",
+  "chainId": 1,
+  "address": "0x4DB9c0e8893B565f7419cf3886062845a8CBc529",
+  "names": [
+    "Implementation / frxUSD-WTGXX Custodian Proxy"
+  ],
+  "references": [],
+  "role": "implementation",
+  "implementationFor": [
+    "0x860Cc723935FC9A15fF8b1A94237a711DFeF7857"
+  ],
+  "path": "chains/Ethereum/0x4db9c0e8893b565f7419cf3886062845a8cbc529",
+  "files": 24,
+  "provider": "Sourcify",
+  "contract": "FrxUSDCustodianWithReceiver",
+  "proxy": false,
+  "match": "match",
+  "runtimeMatch": "match",
+  "status": "address_source"
+}

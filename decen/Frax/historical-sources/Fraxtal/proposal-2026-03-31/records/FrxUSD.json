@@ -1,0 +1,116 @@
+{
+  "key": "252-0xfc00000000000000000000000000000000000001",
+  "chain_id": 252,
+  "proxy": "0xfc00000000000000000000000000000000000001",
+  "name": "frxUSD",
+  "entry": "source-a9c2cdd/src/contracts/fraxtal/frxUSD/FrxUSD.sol",
+  "contract": "FrxUSD",
+  "source_ref": "a9c2cdd0d91e62f1c89ef00e3302f1ce2847714d",
+  "published_in": "417220262e5ee62c93f424d6c41d9eb25f76ecdf",
+  "source_declared_version": "3.0.0",
+  "prior_record": "04-05-Frax/chains/Fraxtal/0xfc00000000000000000000000000000000000001/record.json",
+  "prior_archive_implementation": "0x0000000083BDf23788585D499EAb0D92A8bEfB1D",
+  "round_5_assessment": "已知代理及实现地址，3.0.0 只有测试预期，未锁定实现版本",
+  "proposal": {
+    "index": 0,
+    "chain_id": 252,
+    "created_at_utc": "2026-03-31T21:10:01+00:00",
+    "proxy": "0xfc00000000000000000000000000000000000001",
+    "implementation_proposed": "0xedc3c7ee4570e61950acd5c8a0aefb3b5c3c3dc5",
+    "original": {
+      "data": "0x9623609d000000000000000000000000fc00000000000000000000000000000000000001000000000000000000000000edc3c7ee4570e61950acd5c8a0aefb3b5c3c3dc50000000000000000000000000000000000000000000000000000000000000060000000000000000000000000000000000000000000000000000000000000000418160ddd00000000000000000000000000000000000000000000000000000000",
+      "operation": 0,
+      "to": "0xfC0000000000000000000000000000000000000a",
+      "value": "0"
+    }
+  },
+  "earlier_2025_proposal_only": {
+    "index": 0,
+    "chain_id": 252,
+    "created_at_utc": "2025-12-02T19:13:27+00:00",
+    "proxy": "0xfc00000000000000000000000000000000000001",
+    "implementation_proposed": "0x6550284ea5dcb134a45a6f3c80afa2b30bc56fe9",
+    "original": {
+      "data": "0x9623609d000000000000000000000000fc000000000000000000000000000000000000010000000000000000000000006550284ea5dcb134a45a6f3c80afa2b30bc56fe90000000000000000000000000000000000000000000000000000000000000060000000000000000000000000000000000000000000000000000000000000000418160ddd00000000000000000000000000000000000000000000000000000000",
+      "operation": 0,
+      "to": "0xfC0000000000000000000000000000000000000a",
+      "value": "0"
+    }
+  },
+  "script_lines": [
+    9,
+    18,
+    46,
+    63,
+    67
+  ],
+  "transaction_index": 0,
+  "transaction_fields": {
+    "hash": "0x1f0a52239622a064fdbe8b00ce45f8df9255869987125ca1d686d9b69527ab92",
+    "transactionType": "CREATE",
+    "contractName": "FrxUSD",
+    "contractAddress": "0xedc3c7ee4570e61950acd5c8a0aefb3b5c3c3dc5",
+    "function": null,
+    "arguments": null,
+    "additionalContracts": [],
+    "isFixedGasLimit": false
+  },
+  "transaction_without_input": {
+    "from": "0x54f9b12743a7deec0ea48721683cbebedc6e17bc",
+    "gas": "0x33a075",
+    "value": "0x0",
+    "nonce": "0x1c",
+    "chainId": "0xfc"
+  },
+  "creation_input": {
+    "path": "creation-inputs/26c471afdb54594e94f5556a289d82e13c860f6ac010dc55a23504e761e0b23a.bin",
+    "sha256": "26c471afdb54594e94f5556a289d82e13c860f6ac010dc55a23504e761e0b23a",
+    "bytes": 12577,
+    "constructor_arguments": [],
+    "constructor_abi_suffix": "0x",
+    "original_arguments_field": null
+  },
+  "earlier_run": {
+    "index": 0,
+    "contract_address": "0x5b73c5498c1e3b4dba84de0f1833c4a029d90519",
+    "transaction_hash": null,
+    "receipt_count": 0,
+    "identical_input": true
+  },
+  "computed_create_address": "0xedc3c7ee4570e61950acd5c8a0aefb3b5c3c3dc5",
+  "receipt_by_transaction_hash": {
+    "index": 0,
+    "fields": {
+      "transactionHash": "0x1f0a52239622a064fdbe8b00ce45f8df9255869987125ca1d686d9b69527ab92",
+      "transactionIndex": "0x1",
+      "contractAddress": "0xedc3c7ee4570e61950acd5c8a0aefb3b5c3c3dc5",
+      "status": "0x1",
+      "blockHash": "0xf756f1e67d240671f584279d38d8e044df141179a86b7d599df83a36be5ac943",
+      "blockNumber": "0x2082d72",
+      "from": "0x54f9b12743a7deec0ea48721683cbebedc6e17bc",
+      "to": null,
+      "gasUsed": "0x27b682",
+      "type": "0x2"
+    }
+  },
+  "receipt_by_contract_address": {
+    "index": 0,
+    "fields": {
+      "transactionHash": "0x1f0a52239622a064fdbe8b00ce45f8df9255869987125ca1d686d9b69527ab92",
+      "transactionIndex": "0x1",
+      "contractAddress": "0xedc3c7ee4570e61950acd5c8a0aefb3b5c3c3dc5",
+      "status": "0x1",
+      "blockHash": "0xf756f1e67d240671f584279d38d8e044df141179a86b7d599df83a36be5ac943",
+      "blockNumber": "0x2082d72",
+      "from": "0x54f9b12743a7deec0ea48721683cbebedc6e17bc",
+      "to": null,
+      "gasUsed": "0x27b682",
+      "type": "0x2"
+    }
+  },
+  "receipt_hash_and_address_same_record": true,
+  "classification": "published_creation_receipt_consistent",
+  "safe_execution_proven": false,
+  "current_implementation_proven": false,
+  "notes": "创建交易哈希和实现地址对应同一成功回执。此拟升级地址与主档所列 frxUSD 实现不同。"
+}

@@ -1,0 +1,20 @@
+{
+  "chain": "Ethereum",
+  "chainId": 1,
+  "address": "0xA663B02CF0a4b149d2aD41910CB81e23e1c41c32",
+  "names": [
+    "sFRAX"
+  ],
+  "references": [
+    "frax-tokens.mdx#L22"
+  ],
+  "role": "documented",
+  "path": "chains/Ethereum/0xa663b02cf0a4b149d2ad41910cb81e23e1c41c32",
+  "files": 12,
+  "provider": "Sourcify",
+  "contract": "StakedFrax",
+  "proxy": false,
+  "match": "match",
+  "runtimeMatch": "match",
+  "status": "address_source"
+}

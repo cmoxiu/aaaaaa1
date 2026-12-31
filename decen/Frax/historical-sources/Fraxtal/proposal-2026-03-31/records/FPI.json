@@ -1,0 +1,116 @@
+{
+  "key": "252-0xfc00000000000000000000000000000000000003",
+  "chain_id": 252,
+  "proxy": "0xfc00000000000000000000000000000000000003",
+  "name": "FPI",
+  "entry": "source-a9c2cdd/src/contracts/fraxtal/fpi/FPI.sol",
+  "contract": "FPI",
+  "source_ref": "a9c2cdd0d91e62f1c89ef00e3302f1ce2847714d",
+  "published_in": "417220262e5ee62c93f424d6c41d9eb25f76ecdf",
+  "source_declared_version": "1.0.0",
+  "prior_record": "04-05-Frax/chains/Fraxtal/0xfc00000000000000000000000000000000000003/record.json",
+  "prior_archive_implementation": null,
+  "round_5_assessment": "有历史代理壳和仓库参考，未确认实现地址",
+  "proposal": {
+    "index": 2,
+    "chain_id": 252,
+    "created_at_utc": "2026-03-31T21:10:01+00:00",
+    "proxy": "0xfc00000000000000000000000000000000000003",
+    "implementation_proposed": "0xc43b147bf863779693cd5d92afd5c143c79e91e8",
+    "original": {
+      "data": "0x9623609d000000000000000000000000fc00000000000000000000000000000000000003000000000000000000000000c43b147bf863779693cd5d92afd5c143c79e91e80000000000000000000000000000000000000000000000000000000000000060000000000000000000000000000000000000000000000000000000000000000418160ddd00000000000000000000000000000000000000000000000000000000",
+      "operation": 0,
+      "to": "0xfC0000000000000000000000000000000000000a",
+      "value": "0"
+    }
+  },
+  "earlier_2025_proposal_only": {
+    "index": 2,
+    "chain_id": 252,
+    "created_at_utc": "2025-12-02T19:13:27+00:00",
+    "proxy": "0xfc00000000000000000000000000000000000003",
+    "implementation_proposed": "0xdc3369c18ff9c077b803c98b6260a186ade9a426",
+    "original": {
+      "data": "0x9623609d000000000000000000000000fc00000000000000000000000000000000000003000000000000000000000000dc3369c18ff9c077b803c98b6260a186ade9a4260000000000000000000000000000000000000000000000000000000000000060000000000000000000000000000000000000000000000000000000000000000418160ddd00000000000000000000000000000000000000000000000000000000",
+      "operation": 0,
+      "to": "0xfC0000000000000000000000000000000000000a",
+      "value": "0"
+    }
+  },
+  "script_lines": [
+    11,
+    20,
+    48,
+    81,
+    85
+  ],
+  "transaction_index": 2,
+  "transaction_fields": {
+    "hash": "0x76deca8ce89dfd63b0d26405f18cd18260e8915cf56747465bc18b46e79681f8",
+    "transactionType": "CREATE",
+    "contractName": "FPI",
+    "contractAddress": "0xc43b147bf863779693cd5d92afd5c143c79e91e8",
+    "function": null,
+    "arguments": null,
+    "additionalContracts": [],
+    "isFixedGasLimit": false
+  },
+  "transaction_without_input": {
+    "from": "0x54f9b12743a7deec0ea48721683cbebedc6e17bc",
+    "gas": "0x1ea2cb",
+    "value": "0x0",
+    "nonce": "0x1e",
+    "chainId": "0xfc"
+  },
+  "creation_input": {
+    "path": "creation-inputs/5223e092ac77a245dbf0e7326c9f3361fa84dca70755ea966dad998733e50f8d.bin",
+    "sha256": "5223e092ac77a245dbf0e7326c9f3361fa84dca70755ea966dad998733e50f8d",
+    "bytes": 7688,
+    "constructor_arguments": [],
+    "constructor_abi_suffix": "0x",
+    "original_arguments_field": null
+  },
+  "earlier_run": {
+    "index": 2,
+    "contract_address": "0x34a1d3fff3958843c43ad80f30b94c510645c316",
+    "transaction_hash": null,
+    "receipt_count": 0,
+    "identical_input": true
+  },
+  "computed_create_address": "0xc43b147bf863779693cd5d92afd5c143c79e91e8",
+  "receipt_by_transaction_hash": {
+    "index": 1,
+    "fields": {
+      "transactionHash": "0x76deca8ce89dfd63b0d26405f18cd18260e8915cf56747465bc18b46e79681f8",
+      "transactionIndex": "0x2",
+      "contractAddress": "0x1d57a0ff1725cd61c6aed396b64f65aa9d6b6565",
+      "status": "0x1",
+      "blockHash": "0xf756f1e67d240671f584279d38d8e044df141179a86b7d599df83a36be5ac943",
+      "blockNumber": "0x2082d72",
+      "from": "0x54f9b12743a7deec0ea48721683cbebedc6e17bc",
+      "to": null,
+      "gasUsed": "0x1f638b",
+      "type": "0x2"
+    }
+  },
+  "receipt_by_contract_address": {
+    "index": 2,
+    "fields": {
+      "transactionHash": "0x33a3db0da26c547666d2fcbe608278fe8a7211baeab1d27201145a91e562404b",
+      "transactionIndex": "0x3",
+      "contractAddress": "0xc43b147bf863779693cd5d92afd5c143c79e91e8",
+      "status": "0x1",
+      "blockHash": "0xf756f1e67d240671f584279d38d8e044df141179a86b7d599df83a36be5ac943",
+      "blockNumber": "0x2082d72",
+      "from": "0x54f9b12743a7deec0ea48721683cbebedc6e17bc",
+      "to": null,
+      "gasUsed": "0x1790eb",
+      "type": "0x2"
+    }
+  },
+  "receipt_hash_and_address_same_record": false,
+  "classification": "published_creation_receipt_conflict",
+  "safe_execution_proven": false,
+  "current_implementation_proven": false,
+  "notes": "按交易哈希与按创建地址分别找到不同回执。两者分列，均不据此认定该笔创建交易已确认。"
+}

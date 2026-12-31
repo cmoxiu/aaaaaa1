@@ -1,0 +1,34 @@
+{
+  "key": "252-0xfc00000000000000000000000000000000000002",
+  "chain": "Fraxtal",
+  "chain_id": 252,
+  "address": "0xfc00000000000000000000000000000000000002",
+  "name": "WFRAX",
+  "primary": "04-05-Frax/chains/Fraxtal/0xfc00000000000000000000000000000000000002/record.json",
+  "historical_proxy": "04-05-Frax/chains/Fraxtal/0xfc00000000000000000000000000000000000001/sources/node_modules/@openzeppelin-4/contracts/proxy/transparent/TransparentUpgradeableProxy.sol",
+  "shell_build": "shell",
+  "current_pointer_verified": false,
+  "genesis_business_runtime_matched": true,
+  "genesis_shell_runtime_matched": false,
+  "latest_implementation_verified": false,
+  "historical_proxy_basis": "official_migration_rule_and_genesis_template",
+  "migration": {
+    "chain_id": 252,
+    "address": "0xfc00000000000000000000000000000000000002",
+    "transition": "Holocene",
+    "time_utc": "2025-04-07T19:00:01+00:00",
+    "rule_initial_implementation": "0xfcc0d30000000000000000000000000000000002",
+    "shell_template_key": "252-0xfc0000000000000000000000000000000000000a",
+    "current_pointer_verified": false,
+    "activation_observed": false
+  },
+  "genesis_entry": "04-05-Frax/historical-sources/Fraxtal/genesis/src/contracts/Fraxtal/universal/vanity/Fxs.sol",
+  "genesis_build": "genesis-2",
+  "genesis_runtime": {
+    "sha256": "9b08fb391e7445818ad66b3c39f6b875d749f304d0388a2216d1c6f1789aec05",
+    "bytes": 14014,
+    "path": "复核/第九轮/genesis-code/9b08fb391e7445818ad66b3c39f6b875d749f304d0388a2216d1c6f1789aec05.bin",
+    "genesis_key": "fc00000000000000000000000000000000000002"
+  },
+  "note": "创世版本使用官方源码，按编译器报告的不可变量位置核对。迁移时读取当时状态，未核实该区块的实际字节码或后续升级。"
+}

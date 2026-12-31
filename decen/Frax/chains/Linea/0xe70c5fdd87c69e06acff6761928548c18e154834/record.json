@@ -1,0 +1,28 @@
+{
+  "chain": "Linea",
+  "chainId": 59144,
+  "address": "0xe70c5fdD87C69e06aCff6761928548c18e154834",
+  "names": [
+    "Implementation / OFT / sfrxUSD"
+  ],
+  "references": [],
+  "role": "implementation",
+  "implementationFor": [
+    "0x592a48c0FB9c7f8BF1701cB0136b90DEa2A5B7B6"
+  ],
+  "path": "chains/Linea/0xe70c5fdd87c69e06acff6761928548c18e154834",
+  "files": 0,
+  "referenceSource": "official-source/frax-oft-upgradeable/contracts/frxUsd/SFrxUSDOFTUpgradeable.sol",
+  "status": "official_reference",
+  "releaseEvidence": [
+    {
+      "release": "OFT-1.2.0",
+      "role": "implementation",
+      "implementation": "0xe70c5fdd87c69e06acff6761928548c18e154834",
+      "path": "releases/OFT-1.2.0/chains/Linea/0xe70c5fdd87c69e06acff6761928548c18e154834",
+      "creation_match": true,
+      "receipt": "success",
+      "current_pointer_verified": false
+    }
+  ]
+}

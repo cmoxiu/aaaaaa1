@@ -1,0 +1,20 @@
+{
+  "chain": "Ethereum",
+  "chainId": 1,
+  "address": "0x2ec5D1C13fEF1C7029eE329a1D31B2180c9b3707",
+  "names": [
+    "frxusd / FXB 2026 Oracle"
+  ],
+  "references": [
+    "frxusd_addresses.mdx#L57"
+  ],
+  "role": "documented",
+  "path": "chains/Ethereum/0x2ec5d1c13fef1c7029ee329a1d31b2180c9b3707",
+  "files": 1,
+  "provider": "Sourcify",
+  "contract": "ExponentialPriceOracle",
+  "proxy": false,
+  "match": "match",
+  "runtimeMatch": "match",
+  "status": "address_source"
+}

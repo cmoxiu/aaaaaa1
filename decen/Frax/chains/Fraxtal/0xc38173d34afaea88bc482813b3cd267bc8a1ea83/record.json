@@ -1,0 +1,44 @@
+{
+  "chain": "Fraxtal",
+  "chainId": 252,
+  "address": "0xc38173D34afaEA88Bc482813B3CD267bc8A1EA83",
+  "names": [
+    "frxusd / FXB 2055 Token",
+    "fxb / December 31, 2055"
+  ],
+  "references": [
+    "frxusd_addresses.mdx#L88",
+    "fxb_addresses.mdx#L27"
+  ],
+  "role": "documented",
+  "path": "chains/Fraxtal/0xc38173d34afaea88bc482813b3cd267bc8a1ea83",
+  "files": 0,
+  "referenceSource": "versions/Fraxtal/v1-6910116b/src/contracts/FXB.sol",
+  "note": "原版 1.1.0 与拟升级版 1.2.0 已分开，缺代理壳和当前版本证明。原仓库 2.0.0 属于新工厂及新发行方案，未按该版本认定现有地址。",
+  "status": "official_reference",
+  "repositorySnapshot": "official-source/frax-bonds/src/contracts/FXB.sol",
+  "versionEvidence": {
+    "chain": "Fraxtal",
+    "chainId": 252,
+    "address": "0xc38173D34afaEA88Bc482813B3CD267bc8A1EA83",
+    "names": [
+      "frxusd / FXB 2055 Token",
+      "fxb / December 31, 2055"
+    ],
+    "record": "chains/Fraxtal/0xc38173d34afaea88bc482813b3cd267bc8a1ea83/record.json",
+    "original_reference": "official-source/frax-bonds/src/contracts/FXB.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "classification": "documented_historical_proxy_and_proposed_upgrade",
+    "evidence": "versions/Fraxtal/addresses.json",
+    "original_source": "versions/Fraxtal/v1-6910116b/src/contracts/FXB.sol",
+    "proposed_source": "versions/Fraxtal/proposed-4ef235e6/src/contracts/FXB_LFRAX.sol",
+    "proposed_implementation": "0xA7c3C04D0c762F7f3B8fdeeE195dB66160bdf2eB",
+    "historical_implementation": "0xfcc0d376af4c6a7ee966b14c810b772391e92153",
+    "upgrade_executed": null,
+    "result": "reference",
+    "assessment": "原版 1.1.0 与拟升级版 1.2.0 已分开，缺代理壳和当前版本证明",
+    "reference": "versions/Fraxtal/v1-6910116b/src/contracts/FXB.sol",
+    "qualification": "原仓库 2.0.0 属于新工厂及新发行方案，未按该版本认定现有地址。"
+  }
+}

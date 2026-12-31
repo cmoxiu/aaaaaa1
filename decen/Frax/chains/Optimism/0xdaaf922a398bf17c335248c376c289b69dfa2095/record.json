@@ -1,0 +1,22 @@
+{
+  "chain": "Optimism",
+  "chainId": 10,
+  "address": "0xdAaf922A398Bf17c335248c376C289B69dFa2095",
+  "names": [
+    "Implementation / OFT / frxETH"
+  ],
+  "references": [],
+  "role": "implementation",
+  "implementationFor": [
+    "0x43eDD7f3831b08FE70B7555ddD373C8bF65a9050",
+    "0x3Ec3849C33291a9eF4c5dB86De593EB4A37fDe45"
+  ],
+  "path": "chains/Optimism/0xdaaf922a398bf17c335248c376c289b69dfa2095",
+  "files": 62,
+  "provider": "Sourcify",
+  "contract": "FraxOFTUpgradeable",
+  "proxy": false,
+  "match": "match",
+  "runtimeMatch": "match",
+  "status": "address_source"
+}

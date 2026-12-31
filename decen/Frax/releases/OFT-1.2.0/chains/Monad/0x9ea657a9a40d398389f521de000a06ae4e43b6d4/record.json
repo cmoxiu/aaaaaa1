@@ -1,0 +1,48 @@
+{
+  "group": "OFT-1.2.0",
+  "chain": "Monad",
+  "chainId": 143,
+  "implementation": "0x9ea657a9a40d398389f521de000a06ae4e43b6d4",
+  "contract": "SFrxUSDOFTUpgradeable",
+  "build": "OFT-1.2.0/SFrxUSDOFTUpgradeable",
+  "entry": "releases/OFT-1.2.0/sources/contracts/frxUsd/SFrxUSDOFTUpgradeable.sol",
+  "path": "releases/OFT-1.2.0/chains/Monad/0x9ea657a9a40d398389f521de000a06ae4e43b6d4",
+  "targets": [
+    {
+      "key": "143-0x137643f7b2c189173867b3391f6629cab46f0f1a",
+      "proxy": "0x137643f7b2c189173867b3391f6629cab46f0f1a",
+      "existing_basis": null,
+      "pin_file": "scripts/ops/V120/implementations/143.json",
+      "pin_positions": [
+        1
+      ],
+      "batch_file": "scripts/ops/V120/destinations/txs/UpgradeV120-143.json",
+      "batch_index": 1,
+      "activation_confirmed": false
+    }
+  ],
+  "creation": {
+    "build": "OFT-1.2.0/SFrxUSDOFTUpgradeable",
+    "address": "0x9ea657a9a40d398389f521de000a06ae4e43b6d4",
+    "source": "broadcast/UpgradeV120Destination.s.sol/143/run-latest.json",
+    "commit_field": "b32cf29c",
+    "transaction_index": 6,
+    "transaction_hash": "0x610ac6b828212ff52f74d623d1a121605a305ac72415473e1dfb3dffb678fd7d",
+    "creation_type": "CREATE",
+    "prefix_bytes": 0,
+    "constructor_arguments_hex": "0000000000000000000000006f475642a6e85809b1c36fa62763669b1b48dd5b",
+    "libraries": {
+      "contracts/libraries/EIP3009Lib.sol:EIP3009Lib": "1539635f803c448b7fbeebe09dd94e17c33fae8e",
+      "contracts/libraries/EIP712Lib.sol:EIP712Lib": "7ea2f53bbd489ebc0195f3edb99ac4a87083ff55",
+      "contracts/libraries/PermitLib.sol:PermitLib": "24b8d15113493aed8f556df3d4ecc3842d3b39f8",
+      "contracts/libraries/RateLimiterLib.sol:RateLimiterLib": "3612e32988ca4db94b562d6341ce28f1299393f0"
+    },
+    "input_sha256": "3c1da341f859cc1e93f709f826d591ad4c2a5f7cadb6b289a0e0771e3e8e9a52",
+    "creation_code_sha256": "fbded475970f60e845e094b6b95a7f7629168215bfdb9d1f81d475b727891082",
+    "receipt": "success",
+    "block": 116688915,
+    "comparison": "exact_creation_input"
+  },
+  "detail": "official_pin_and_upgrade_batch",
+  "current_pointer_verified": false
+}

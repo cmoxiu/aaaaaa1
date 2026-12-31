@@ -1,0 +1,44 @@
+{
+  "chain": "Monad",
+  "chainId": 143,
+  "address": "0x92e6892706053ee85fc1178affcb3803118d2c4f",
+  "names": [
+    "MintRedeemHop"
+  ],
+  "references": [
+    "stake.mdx#L59"
+  ],
+  "role": "documented",
+  "path": "chains/Monad/0x92e6892706053ee85fc1178affcb3803118d2c4f",
+  "files": 0,
+  "referenceSource": "versions/Hop/fraxtal-lz-hop/9a194d00a4/src/contracts/hop/RemoteMintRedeemHop.sol",
+  "note": "历史源码复现创建输入，附一致成功回执。",
+  "status": "official_reference",
+  "repositorySnapshot": "official-source/fraxtal-lz-hop/src/contracts/hop/RemoteMintRedeemHop.sol",
+  "versionEvidence": {
+    "chain": "Monad",
+    "chainId": 143,
+    "address": "0x92e6892706053ee85fc1178affcb3803118d2c4f",
+    "names": [
+      "MintRedeemHop"
+    ],
+    "record": "chains/Monad/0x92e6892706053ee85fc1178affcb3803118d2c4f/record.json",
+    "original_reference": "official-source/fraxtal-lz-hop/src/contracts/hop/RemoteMintRedeemHop.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "publication_status": "create_address_receipt",
+    "evidence": "../复核/第五轮/hop5.json",
+    "commit": "9a194d00a479de344663d10c6c2bb50015fedf3b",
+    "historical_source": "versions/Hop/fraxtal-lz-hop/9a194d00a4/src/contracts/hop/RemoteMintRedeemHop.sol",
+    "build": "05f2b3a8a23fb2b05a0a7941143a3545cafb672d29097af85cebee9f4ab9cce2",
+    "input_matches": true,
+    "receipt_consistent": true,
+    "entry_same_as_snapshot": false,
+    "publication": "broadcast/DeployRemoteHopMonad.sol/143/run-latest.json",
+    "argument_basis": "transactions.arguments",
+    "result": "success",
+    "assessment": "历史源码复现创建输入，附一致成功回执",
+    "reference": "versions/Hop/fraxtal-lz-hop/9a194d00a4/src/contracts/hop/RemoteMintRedeemHop.sol",
+    "qualification": ""
+  }
+}

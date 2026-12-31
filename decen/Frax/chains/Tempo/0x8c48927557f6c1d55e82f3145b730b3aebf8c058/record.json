@@ -1,0 +1,28 @@
+{
+  "chain": "Tempo",
+  "chainId": 4217,
+  "address": "0x8c48927557F6c1D55E82f3145b730b3AEBf8C058",
+  "names": [
+    "Implementation / HopV2"
+  ],
+  "references": [],
+  "role": "implementation",
+  "implementationFor": [
+    "0x0000006D38568b00B457580b734e0076C62de659"
+  ],
+  "path": "chains/Tempo/0x8c48927557f6c1d55e82f3145b730b3aebf8c058",
+  "files": 0,
+  "referenceSource": "official-source/hop-v2/src/contracts/hop/RemoteHopV201Tempo.sol",
+  "status": "official_reference",
+  "releaseEvidence": [
+    {
+      "release": "Hop-2.0.2",
+      "role": "implementation",
+      "implementation": "0x8c48927557f6c1d55e82f3145b730b3aebf8c058",
+      "path": "releases/Hop-2.0.2/chains/Tempo/0x8c48927557f6c1d55e82f3145b730b3aebf8c058",
+      "creation_match": true,
+      "receipt": "success",
+      "current_pointer_verified": false
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "chain": "Ethereum",
+  "chainId": 1,
+  "address": "0x43eC799eAdd63848443E2347C49f5f52e8Fe0F6f",
+  "names": [
+    "fraxswap / Factory"
+  ],
+  "references": [
+    "fraxswap_addresses.mdx#L16"
+  ],
+  "role": "documented",
+  "path": "chains/Ethereum/0x43ec799eadd63848443e2347c49f5f52e8fe0f6f",
+  "files": 1,
+  "provider": "Sourcify",
+  "contract": "FraxswapFactory",
+  "proxy": false,
+  "match": "match",
+  "runtimeMatch": "match",
+  "status": "address_source"
+}

@@ -1,0 +1,44 @@
+{
+  "chain": "Unichain",
+  "chainId": 130,
+  "address": "0x983aF86c94Fe3963989c22CeeEb6eA8Eac32D263",
+  "names": [
+    "MintRedeemHop"
+  ],
+  "references": [
+    "stake.mdx#L69"
+  ],
+  "role": "documented",
+  "path": "chains/Unichain/0x983af86c94fe3963989c22ceeeb6ea8eac32d263",
+  "files": 0,
+  "referenceSource": "versions/Hop/fraxtal-lz-hop/6a446c0d4b/src/contracts/hop/RemoteMintRedeemHop.sol",
+  "note": "历史源码复现创建输入，附一致成功回执。",
+  "status": "official_reference",
+  "repositorySnapshot": "official-source/fraxtal-lz-hop/src/contracts/hop/RemoteMintRedeemHop.sol",
+  "versionEvidence": {
+    "chain": "Unichain",
+    "chainId": 130,
+    "address": "0x983aF86c94Fe3963989c22CeeEb6eA8Eac32D263",
+    "names": [
+      "MintRedeemHop"
+    ],
+    "record": "chains/Unichain/0x983af86c94fe3963989c22ceeeb6ea8eac32d263/record.json",
+    "original_reference": "official-source/fraxtal-lz-hop/src/contracts/hop/RemoteMintRedeemHop.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "publication_status": "create_address_receipt",
+    "evidence": "../复核/第五轮/hop5.json",
+    "commit": "6a446c0d4be5e0afdc123606d3e9f02084ae500a",
+    "historical_source": "versions/Hop/fraxtal-lz-hop/6a446c0d4b/src/contracts/hop/RemoteMintRedeemHop.sol",
+    "build": "3025aa78984f250a5a3add494d35856edd66190a72e0de217b2d923bbb511d11",
+    "input_matches": true,
+    "receipt_consistent": true,
+    "entry_same_as_snapshot": false,
+    "publication": "broadcast/DeployRemoteHopUnichain.sol/130/run-latest.json",
+    "argument_basis": "transactions.arguments",
+    "result": "success",
+    "assessment": "历史源码复现创建输入，附一致成功回执",
+    "reference": "versions/Hop/fraxtal-lz-hop/6a446c0d4b/src/contracts/hop/RemoteMintRedeemHop.sol",
+    "qualification": ""
+  }
+}

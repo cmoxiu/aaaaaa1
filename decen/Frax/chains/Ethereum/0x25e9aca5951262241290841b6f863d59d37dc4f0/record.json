@@ -1,0 +1,20 @@
+{
+  "chain": "Ethereum",
+  "chainId": 1,
+  "address": "0x25e9acA5951262241290841b6f863d59D37DC4f0",
+  "names": [
+    "fraxswap / Router(Multihop)"
+  ],
+  "references": [
+    "fraxswap_addresses.mdx#L18"
+  ],
+  "role": "documented",
+  "path": "chains/Ethereum/0x25e9aca5951262241290841b6f863d59d37dc4f0",
+  "files": 1,
+  "provider": "Sourcify",
+  "contract": "FraxswapRouterMultihop",
+  "proxy": false,
+  "match": "match",
+  "runtimeMatch": "match",
+  "status": "address_source"
+}

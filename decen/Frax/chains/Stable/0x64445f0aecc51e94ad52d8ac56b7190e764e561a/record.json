@@ -1,0 +1,29 @@
+{
+  "chain": "Stable",
+  "chainId": 988,
+  "address": "0x64445f0aecC51E94aD52d8AC56b7190e764E561a",
+  "names": [
+    "OFT / WFRAX"
+  ],
+  "references": [
+    "crosschain_addresses.mdx#L52"
+  ],
+  "role": "documented",
+  "path": "chains/Stable/0x64445f0aecc51e94ad52d8ac56b7190e764e561a",
+  "files": 9,
+  "provider": "Sourcify",
+  "contract": "TransparentUpgradeableProxy",
+  "proxy": true,
+  "match": "exact_match",
+  "runtimeMatch": "exact_match",
+  "implementations": [
+    {
+      "address": "0x4818AAB499EC0F5d816968899Bf69ECD5c39F354",
+      "basis": "Sourcify",
+      "files": 62,
+      "path": "chains/Stable/0x4818aab499ec0f5d816968899bf69ecd5c39f354"
+    }
+  ],
+  "status": "proxy_and_implementation",
+  "published_source_files": 17
+}

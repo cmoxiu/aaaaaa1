@@ -1,0 +1,33 @@
+{
+  "chain": "Tempo",
+  "chainId": 4217,
+  "address": "0x2cfcA4A7ecE48860bfb78B7BD7Bd8CC9Ef75DaA3",
+  "names": [
+    "TempoFeeInclusiveWrapper"
+  ],
+  "references": [
+    "crosschain_tempo.mdx#L47"
+  ],
+  "role": "documented",
+  "path": "chains/Tempo/0x2cfca4a7ece48860bfb78b7bd7bd8cc9ef75daa3",
+  "files": 0,
+  "referenceSource": "official-source/hop-v2/src/contracts/hop/TempoFeeInclusiveWrapper.sol",
+  "note": "仓库入口可编译，未确认部署版本。",
+  "status": "official_reference",
+  "versionEvidence": {
+    "chain": "Tempo",
+    "chainId": 4217,
+    "address": "0x2cfcA4A7ecE48860bfb78B7BD7Bd8CC9Ef75DaA3",
+    "names": [
+      "TempoFeeInclusiveWrapper"
+    ],
+    "record": "chains/Tempo/0x2cfca4a7ece48860bfb78b7bd7bd8cc9ef75daa3/record.json",
+    "original_reference": "official-source/hop-v2/src/contracts/hop/TempoFeeInclusiveWrapper.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "result": "reference",
+    "assessment": "仓库入口可编译，未确认部署版本",
+    "reference": "official-source/hop-v2/src/contracts/hop/TempoFeeInclusiveWrapper.sol",
+    "qualification": ""
+  }
+}

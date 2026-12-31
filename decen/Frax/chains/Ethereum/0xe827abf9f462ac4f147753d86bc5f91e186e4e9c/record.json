@@ -1,0 +1,28 @@
+{
+  "chain": "Ethereum",
+  "chainId": 1,
+  "address": "0xe827abf9f462ac4f147753d86bc5f91e186e4e9c",
+  "names": [
+    "frxUSD-BUIDL Custodian Proxy"
+  ],
+  "references": [
+    "fraxnet-addresses-fraxnet-custodians.mdx#L18"
+  ],
+  "role": "documented",
+  "path": "chains/Ethereum/0xe827abf9f462ac4f147753d86bc5f91e186e4e9c",
+  "files": 12,
+  "provider": "Sourcify",
+  "contract": "TransparentUpgradeableProxy",
+  "proxy": true,
+  "match": "match",
+  "runtimeMatch": "match",
+  "implementations": [
+    {
+      "address": "0xBcCD08e2996a5c748E01FDE3FecA959dEe24276b",
+      "basis": "Sourcify",
+      "files": 32,
+      "path": "chains/Ethereum/0xbccd08e2996a5c748e01fde3feca959dee24276b"
+    }
+  ],
+  "status": "proxy_and_implementation"
+}

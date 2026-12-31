@@ -1,0 +1,142 @@
+{
+  "repository": "https://github.com/FraxFinance/hop-v2",
+  "branch": "master",
+  "commit": "58b6d128ec5b2b2db07f6d773f57f9d672fb4457",
+  "collected": "2026-12-31",
+  "deployment_match": "unverified",
+  "source_counts": {
+    "solidity": 15,
+    "rust": 0
+  },
+  "package_json_license": "ISC",
+  "per_source_file_license_markers": {
+    "no file-level SPDX": 3,
+    "UNLICENSED": 1,
+    "MIT": 11
+  },
+  "external_solidity_imports": [
+    "@fraxfinance/layerzero-v2-upgradeable/oapp/contracts/oapp/libs/OptionsBuilder.sol",
+    "@fraxfinance/layerzero-v2-upgradeable/oapp/contracts/oft/interfaces/IOFT.sol",
+    "@layerzerolabs/lz-evm-protocol-v2/contracts/interfaces/IMessagingComposer.sol",
+    "@layerzerolabs/oapp-evm/contracts/oapp/interfaces/IOAppComposer.sol",
+    "@layerzerolabs/oft-evm/contracts/libs/OFTComposeMsgCodec.sol",
+    "@openzeppelin/contracts-upgradeable/access/extensions/AccessControlEnumerableUpgradeable.sol",
+    "@openzeppelin/contracts/token/ERC20/IERC20.sol",
+    "@openzeppelin/contracts/token/ERC20/utils/SafeERC20.sol",
+    "@openzeppelin/contracts/utils/ReentrancyGuard.sol",
+    "@openzeppelin/contracts/utils/math/SafeCast.sol",
+    "@tempo/interfaces/ITIP20.sol",
+    "tempo-std/StdPrecompiles.sol",
+    "tempo-std/StdTokens.sol"
+  ],
+  "upstream_files": [
+    {
+      "path": "foundry.toml",
+      "bytes": 2877,
+      "git_blob": "8c8a438b3e24f4180a0a4f27fb0e9b3755e34ba2",
+      "sha256": "c24c3fb6cd990efec4f5cc3f9b6e7aacbf2922e0ab6d10892200b6d4347a2e63"
+    },
+    {
+      "path": "package.json",
+      "bytes": 2740,
+      "git_blob": "0b017a245a7b2062207ddee271046495d7f531c5",
+      "sha256": "fac8eefc228308a1910225b3e90c55ebe27803777477a1b2c9152e32a80c183c"
+    },
+    {
+      "path": "remappings.txt",
+      "bytes": 1426,
+      "git_blob": "00319169a82a300c6b4b598056be536f7c90486d",
+      "sha256": "b58d89501b45be69c14d8f358a9e56686bbe7170bffead61fb25216cebef3fb4"
+    },
+    {
+      "path": "src/contracts/RemoteAdmin.sol",
+      "bytes": 1573,
+      "git_blob": "cedce58f00e8ec7d0c65f799bd9d54eccc4954e0",
+      "sha256": "1d6f476b4b671cd0a977fb6067e0814a1a6a3491d2071f3b7bb4951590e4ddbd"
+    },
+    {
+      "path": "src/contracts/base/TempoGasTokenBase.sol",
+      "bytes": 13690,
+      "git_blob": "16ae89afa76b520a25e465d236702f1a50c3d33e",
+      "sha256": "33c23b8a740e6ffe6a6903cbd5d87fdef45781cfec7a0788eaef371138ad47eb"
+    },
+    {
+      "path": "src/contracts/hop/FraxtalHopV201.sol",
+      "bytes": 6497,
+      "git_blob": "0d1349a9a0bf62ff9552123b571e64246199f054",
+      "sha256": "501ba0670669795cd40bfa399d08b54f49aef97779f209375e32ef5af1cdf8f6"
+    },
+    {
+      "path": "src/contracts/hop/HopV201.sol",
+      "bytes": 23491,
+      "git_blob": "75decbe19a62faa5b3a02246bf2ee12b0d1792f8",
+      "sha256": "a0000550f606fa57ca260cd4e47ea95d99cf0c3111889df3a73a2f1f60173af5"
+    },
+    {
+      "path": "src/contracts/hop/HopV201Tempo.sol",
+      "bytes": 24114,
+      "git_blob": "8ac9ef095f51fbfe7b8135dde9cd9debaabb08f1",
+      "sha256": "51b65db0c2f4072e47f706e5d6652759ed1cba538956222d5f7661b05490e389"
+    },
+    {
+      "path": "src/contracts/hop/RemoteHopV201.sol",
+      "bytes": 5113,
+      "git_blob": "d3bc6fa7755ee53ad61f13d24f926b7ea0f00ed8",
+      "sha256": "3f87873ec9988d69d7853d34744e4227d8a1a8f339fc8fd5535395cb51875c94"
+    },
+    {
+      "path": "src/contracts/hop/RemoteHopV201Tempo.sol",
+      "bytes": 16998,
+      "git_blob": "30c31e68a26bc2aaad0c29f190ec591a7ef7f316",
+      "sha256": "0d3c2c6cfd8fcb24abc34151932aca5a460a198d8e1ee395117e6e9ef8090768"
+    },
+    {
+      "path": "src/contracts/hop/TempoFeeInclusiveWrapper.sol",
+      "bytes": 19310,
+      "git_blob": "972d6803b9e55e7651f792a4ea0bfe7834644ae9",
+      "sha256": "6e8379ae85b5aeb51326c28ef211c383e10eaa62cfca8e0ebbbadd90cb531c5a"
+    },
+    {
+      "path": "src/contracts/interfaces/IExecutor.sol",
+      "bytes": 848,
+      "git_blob": "ffb5c836e4c6c27acfd24759170808fe187bed34",
+      "sha256": "fe45ec37831ced4ed6cefea7d9ea80cd4c79e9c171eecbf58f2d608007239409"
+    },
+    {
+      "path": "src/contracts/interfaces/IHopComposer.sol",
+      "bytes": 202,
+      "git_blob": "3100f7e1938730438137e88c5dad81a97b6eecd3",
+      "sha256": "f1a4bcb675f401613cd1a480afc1be988344306d556088af0995d9ea76eef8dc"
+    },
+    {
+      "path": "src/contracts/interfaces/IHopV201.sol",
+      "bytes": 2853,
+      "git_blob": "1d80ca10ebab3614658c4f6faba02acf5889aea5",
+      "sha256": "f9edc81a3151a3cabc09fe9e68f2c1b316a3f4337850a2568d57093101565634"
+    },
+    {
+      "path": "src/contracts/interfaces/ILayerZeroDVN.sol",
+      "bytes": 580,
+      "git_blob": "3dc90f74bf619a768a3cd827ed76e25036c1cf8c",
+      "sha256": "470254687b829f3a516925ee09f0d98d37c4582569645fa2ce50b45501c23696"
+    },
+    {
+      "path": "src/contracts/interfaces/ILayerZeroTreasury.sol",
+      "bytes": 263,
+      "git_blob": "7fbdfe265949afc0d4b37c361216d2c3c9d307a1",
+      "sha256": "d92616e61bf13628ea0330a01743b425b8e306061310d8bfb4152e31f6390964"
+    },
+    {
+      "path": "src/contracts/interfaces/IOFT2.sol",
+      "bytes": 147,
+      "git_blob": "41398484bed9fb1d3ba0d774f0ae5b4d63a8e5f4",
+      "sha256": "5dcaebfcebdd1c406ac6474bfad0b8529aee16db0888ee92c4466d8de057b015"
+    },
+    {
+      "path": "src/contracts/interfaces/vendor/layerzero/ILZEndpointDollar.sol",
+      "bytes": 1744,
+      "git_blob": "62634e4e02ab2693cbe2078a76ac908b9eb75968",
+      "sha256": "f3d31d239a82fa9470d451df867ea16048d21946ffadaa7b904b19ea87ff7eb0"
+    }
+  ]
+}

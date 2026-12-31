@@ -1,0 +1,39 @@
+{
+  "chain": "Fraxtal",
+  "chainId": 252,
+  "address": "0xff000000000000000000000000000000000001Fd",
+  "names": [
+    "LFRAX"
+  ],
+  "references": [
+    "frax-tokens.mdx#L21"
+  ],
+  "role": "documented",
+  "path": "chains/Fraxtal/0xff000000000000000000000000000000000001fd",
+  "files": 0,
+  "note": "已确认代理类型，候选地址角色表述冲突，当前实现未核实。常量和批次指向 LFRAX_IMPL，官方说明将同一地址写在工厂名称后。批次链号不符且未附执行回执。",
+  "status": "official_type_only",
+  "originalStatus": "no_source",
+  "referenceSource": "official-source/fraxtal-contracts/src/contracts/Fraxtal/universal/OptimismMintablePermitERC20.sol",
+  "versionEvidence": {
+    "chain": "Fraxtal",
+    "chainId": 252,
+    "address": "0xff000000000000000000000000000000000001Fd",
+    "names": [
+      "LFRAX"
+    ],
+    "record": "chains/Fraxtal/0xff000000000000000000000000000000000001fd/record.json",
+    "original_reference": null,
+    "original_reference_group": false,
+    "current_pointer_verified": false,
+    "classification": "documented_proxy_type_with_inconsistent_candidate_role",
+    "evidence": "versions/Fraxtal/addresses.json",
+    "type_reference": "official-source/fraxtal-contracts/src/contracts/Fraxtal/universal/OptimismMintablePermitERC20.sol",
+    "candidate_role_ambiguous": true,
+    "proposed_implementation": "0x17FdBAdAc06C76C73Ea73b834341b02779C36AA0",
+    "result": "type_only",
+    "assessment": "已确认代理类型，候选地址角色表述冲突，当前实现未核实",
+    "reference": "official-source/fraxtal-contracts/src/contracts/Fraxtal/universal/OptimismMintablePermitERC20.sol",
+    "qualification": "常量和批次指向 LFRAX_IMPL，官方说明将同一地址写在工厂名称后。批次链号不符且未附执行回执。"
+  }
+}

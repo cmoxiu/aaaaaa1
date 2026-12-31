@@ -1,0 +1,21 @@
+{
+  "chain": "Stable",
+  "chainId": 988,
+  "address": "0xdAaf922A398Bf17c335248c376C289B69dFa2095",
+  "names": [
+    "Implementation / OFT / frxUSD"
+  ],
+  "references": [],
+  "role": "implementation",
+  "implementationFor": [
+    "0x80Eede496655FB9047dd39d9f418d5483ED600df"
+  ],
+  "path": "chains/Stable/0xdaaf922a398bf17c335248c376c289b69dfa2095",
+  "files": 67,
+  "provider": "Sourcify",
+  "contract": "FrxUSDOFTUpgradeable",
+  "proxy": false,
+  "match": "match",
+  "runtimeMatch": "match",
+  "status": "address_source"
+}

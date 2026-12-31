@@ -1,0 +1,23 @@
+{
+  "chain": "Ethereum",
+  "chainId": 1,
+  "address": "0x941bE12d710f6333ffc8C8e1Eded53b329FD3EE7",
+  "names": [
+    "RWARedemptionCoordinator Impl"
+  ],
+  "references": [
+    "fraxnet-addresses-fraxnet-deposit.mdx#L21"
+  ],
+  "role": "documented",
+  "implementationFor": [
+    "0x19D7Df1387e7722FcCcE2aab4B7FfC72e6592934"
+  ],
+  "path": "chains/Ethereum/0x941be12d710f6333ffc8c8e1eded53b329fd3ee7",
+  "files": 34,
+  "provider": "Sourcify",
+  "contract": "RWARedemptionCoordinator",
+  "proxy": false,
+  "match": "match",
+  "runtimeMatch": "match",
+  "status": "address_source"
+}

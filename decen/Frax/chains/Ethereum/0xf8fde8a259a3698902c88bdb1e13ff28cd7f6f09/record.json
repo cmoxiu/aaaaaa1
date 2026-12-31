@@ -1,0 +1,20 @@
+{
+  "chain": "Ethereum",
+  "chainId": 1,
+  "address": "0xF8FDe8A259A3698902C88bdB1E13Ff28Cd7f6F09",
+  "names": [
+    "frxusd / FXB 2024 Token"
+  ],
+  "references": [
+    "frxusd_addresses.mdx#L33"
+  ],
+  "role": "documented",
+  "path": "chains/Ethereum/0xf8fde8a259a3698902c88bdb1e13ff28cd7f6f09",
+  "files": 21,
+  "provider": "Sourcify",
+  "contract": "FXB",
+  "proxy": false,
+  "match": "exact_match",
+  "runtimeMatch": "exact_match",
+  "status": "address_source"
+}

@@ -1,0 +1,20 @@
+{
+  "chain": "Sei",
+  "chainId": 1329,
+  "address": "0x0255a172d0a060F2bEab3e7c12334dD73cCC26ba",
+  "names": [
+    "MintRedeemHop"
+  ],
+  "references": [
+    "stake.mdx#L64"
+  ],
+  "role": "documented",
+  "path": "chains/Sei/0x0255a172d0a060f2beab3e7c12334dd73ccc26ba",
+  "files": 32,
+  "provider": "Sourcify",
+  "contract": "RemoteMintRedeemHop",
+  "proxy": false,
+  "match": "match",
+  "runtimeMatch": "match",
+  "status": "address_source"
+}

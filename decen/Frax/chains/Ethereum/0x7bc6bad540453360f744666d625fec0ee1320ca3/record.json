@@ -1,0 +1,20 @@
+{
+  "chain": "Ethereum",
+  "chainId": 1,
+  "address": "0x7Bc6bad540453360F744666D625fec0ee1320cA3",
+  "names": [
+    "frxeth / FraxEtherMinter (V2)"
+  ],
+  "references": [
+    "frxeth_addresses.mdx#L33"
+  ],
+  "role": "documented",
+  "path": "chains/Ethereum/0x7bc6bad540453360f744666d625fec0ee1320ca3",
+  "files": 46,
+  "provider": "Sourcify",
+  "contract": "FraxEtherMinter",
+  "proxy": false,
+  "match": "exact_match",
+  "runtimeMatch": "exact_match",
+  "status": "address_source"
+}

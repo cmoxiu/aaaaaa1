@@ -1,0 +1,28 @@
+{
+  "chain": "Fraxtal",
+  "chainId": 252,
+  "address": "0x190738266d9f8e71Efb71357B294D713Af650026",
+  "names": [
+    "Implementation / HopV2"
+  ],
+  "references": [],
+  "role": "implementation",
+  "implementationFor": [
+    "0x00000000e18aFc20Afe54d4B2C8688bB60c06B36"
+  ],
+  "path": "chains/Fraxtal/0x190738266d9f8e71efb71357b294d713af650026",
+  "files": 0,
+  "referenceSource": "official-source/hop-v2/src/contracts/hop/FraxtalHopV201.sol",
+  "status": "official_reference",
+  "releaseEvidence": [
+    {
+      "release": "Hop-2.0.2",
+      "role": "implementation",
+      "implementation": "0x190738266d9f8e71efb71357b294d713af650026",
+      "path": "releases/Hop-2.0.2/chains/Fraxtal/0x190738266d9f8e71efb71357b294d713af650026",
+      "creation_match": true,
+      "receipt": "success",
+      "current_pointer_verified": false
+    }
+  ]
+}

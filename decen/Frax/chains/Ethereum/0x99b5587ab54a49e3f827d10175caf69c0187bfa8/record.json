@@ -1,0 +1,20 @@
+{
+  "chain": "Ethereum",
+  "chainId": 1,
+  "address": "0x99b5587ab54a49e3f827d10175caf69c0187bfa8",
+  "names": [
+    "MintRedeemHop"
+  ],
+  "references": [
+    "stake.mdx#L49"
+  ],
+  "role": "documented",
+  "path": "chains/Ethereum/0x99b5587ab54a49e3f827d10175caf69c0187bfa8",
+  "files": 32,
+  "provider": "Sourcify",
+  "contract": "RemoteMintRedeemHop",
+  "proxy": false,
+  "match": "match",
+  "runtimeMatch": "match",
+  "status": "address_source"
+}

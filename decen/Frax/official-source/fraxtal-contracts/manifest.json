@@ -1,0 +1,56 @@
+{
+  "repository": "https://github.com/FraxFinance/fraxtal-contracts",
+  "commit": "7bfce185a306c96170e03fdbd65ae4a1a3e6cb1c",
+  "branch": "master",
+  "version_note": "官方 Fraxtal 仓库 master 快照。Flox 文档直接点名 FloxIncentivesDistributor，当前公开源码文件标注 @version 0.2.8。该目录各文件均列明 MIT，未发现仓库根许可证文本。",
+  "verified_against_deployment": false,
+  "files": [
+    {
+      "file": "src/contracts/VestedFXS-and-Flox/Flox/FloxIncentivesDistributor.sol",
+      "sha256": "daa5fcc271da86c9fee8314c3c1c5096dc26f099f859e5bc587202d21015805d",
+      "spdx": "MIT",
+      "url": "https://github.com/FraxFinance/fraxtal-contracts/blob/7bfce185a306c96170e03fdbd65ae4a1a3e6cb1c/src/contracts/VestedFXS-and-Flox/Flox/FloxIncentivesDistributor.sol"
+    },
+    {
+      "file": "src/contracts/VestedFXS-and-Flox/interfaces/IVestedFXS.sol",
+      "sha256": "012aa7179653940201fefe6a374e03367954d9010967d6cdf223b624fa3f2aca",
+      "spdx": "MIT",
+      "url": "https://github.com/FraxFinance/fraxtal-contracts/blob/7bfce185a306c96170e03fdbd65ae4a1a3e6cb1c/src/contracts/VestedFXS-and-Flox/interfaces/IVestedFXS.sol"
+    },
+    {
+      "file": "src/contracts/VestedFXS-and-Flox/VestedFXS/IveFXSStructs.sol",
+      "sha256": "d22a4aa306a96f4d7823c852daaa8de405a4adf1107118728656231697eec9bc",
+      "spdx": "MIT",
+      "url": "https://github.com/FraxFinance/fraxtal-contracts/blob/7bfce185a306c96170e03fdbd65ae4a1a3e6cb1c/src/contracts/VestedFXS-and-Flox/VestedFXS/IveFXSStructs.sol"
+    },
+    {
+      "file": "src/contracts/VestedFXS-and-Flox/Flox/IFloxStructs.sol",
+      "sha256": "ccfc9b8e63b1dc6b40a10eee8b84a17e1bbebb8a9845bd4ed73978100c037c95",
+      "spdx": "MIT",
+      "url": "https://github.com/FraxFinance/fraxtal-contracts/blob/7bfce185a306c96170e03fdbd65ae4a1a3e6cb1c/src/contracts/VestedFXS-and-Flox/Flox/IFloxStructs.sol"
+    },
+    {
+      "file": "src/contracts/VestedFXS-and-Flox/Flox/IFloxEvents.sol",
+      "sha256": "cf89759ba224c7e57364b402db488b0bdb68283e27fa910d5168162b08166a44",
+      "spdx": "MIT",
+      "url": "https://github.com/FraxFinance/fraxtal-contracts/blob/7bfce185a306c96170e03fdbd65ae4a1a3e6cb1c/src/contracts/VestedFXS-and-Flox/Flox/IFloxEvents.sol"
+    },
+    {
+      "file": "src/contracts/Fraxtal/universal/OptimismMintablePermitERC20.sol",
+      "sha256": "85ee90d253060627c2f9d32fcab0e68471157aaf34ee2830ff90486bb60b0e94",
+      "git_blob": "3ce1a7763713102119efb9e3f1187da975880021",
+      "spdx": "MIT",
+      "url": "https://github.com/FraxFinance/fraxtal-contracts/blob/7bfce185a306c96170e03fdbd65ae4a1a3e6cb1c/src/contracts/Fraxtal/universal/OptimismMintablePermitERC20.sol",
+      "role": "LFRAX type reference only"
+    }
+  ],
+  "external_imports": [
+    "@eth-optimism/contracts-bedrock/src/universal/interfaces/ILegacyMintableERC20.sol",
+    "@eth-optimism/contracts-bedrock/src/universal/interfaces/IOptimismMintableERC20.sol",
+    "@eth-optimism/contracts-bedrock/src/universal/interfaces/ISemver.sol",
+    "@openzeppelin-4/contracts/token/ERC20/IERC20.sol",
+    "@openzeppelin-4/contracts/utils/introspection/IERC165.sol",
+    "@openzeppelin-5/contracts/token/ERC20/extensions/ERC20Permit.sol",
+    "forge-std/console2.sol"
+  ]
+}

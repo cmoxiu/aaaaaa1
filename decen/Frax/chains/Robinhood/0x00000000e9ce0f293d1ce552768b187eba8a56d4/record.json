@@ -1,0 +1,28 @@
+{
+  "chain": "Robinhood",
+  "chainId": 4663,
+  "address": "0x00000000E9CE0f293D1Ce552768b187eBA8a56D4",
+  "names": [
+    "OFT / WFRAX"
+  ],
+  "references": [
+    "crosschain_addresses.mdx#L68"
+  ],
+  "role": "documented",
+  "path": "chains/Robinhood/0x00000000e9ce0f293d1ce552768b187eba8a56d4",
+  "files": 9,
+  "provider": "Sourcify",
+  "contract": "TransparentUpgradeableProxy",
+  "proxy": true,
+  "match": "exact_match",
+  "runtimeMatch": "exact_match",
+  "implementations": [
+    {
+      "address": "0xb14B7F37ff0b2a2adbF90a0409A8fBFb32a8Eca6",
+      "basis": "Sourcify",
+      "files": 62,
+      "path": "chains/Robinhood/0xb14b7f37ff0b2a2adbf90a0409a8fbfb32a8eca6"
+    }
+  ],
+  "status": "proxy_and_implementation"
+}

@@ -1,0 +1,23 @@
+{
+  "chain": "Ethereum",
+  "chainId": 1,
+  "address": "0x3A15E62E990e44AD1ec22AA0BCb8989712A9D3ef",
+  "names": [
+    "FraxNetDepositFactory Impl"
+  ],
+  "references": [
+    "fraxnet-addresses-fraxnet-deposit.mdx#L16"
+  ],
+  "role": "documented",
+  "implementationFor": [
+    "0xA3D62f83C433e2A56Af392E08a705A52DEd63696"
+  ],
+  "path": "chains/Ethereum/0x3a15e62e990e44ad1ec22aa0bcb8989712a9d3ef",
+  "files": 24,
+  "provider": "Sourcify",
+  "contract": "FraxNetDepositFactory",
+  "proxy": false,
+  "match": "match",
+  "runtimeMatch": "match",
+  "status": "address_source"
+}

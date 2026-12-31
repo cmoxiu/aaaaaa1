@@ -1,0 +1,47 @@
+{
+  "key": "4217-0x2cfca4a7ece48860bfb78b7bd7bd8cc9ef75daa3",
+  "chain": "Tempo",
+  "chain_id": 4217,
+  "address": "0x2cfcA4A7ecE48860bfb78B7BD7Bd8CC9Ef75DaA3",
+  "name": "TempoFeeInclusiveWrapper",
+  "role": "contract",
+  "classification": "exact",
+  "primary_record": "04-05-Frax/chains/Tempo/0x2cfca4a7ece48860bfb78b7bd7bd8cc9ef75daa3/record.json",
+  "source": "04-05-Frax/creation-archive/sources/tempo/src/contracts/hop/TempoFeeInclusiveWrapper.sol",
+  "build": "04-05-Frax/creation-archive/builds/TempoFeeInclusiveWrapper.json",
+  "contract": "TempoFeeInclusiveWrapper",
+  "compiler": "0.8.23+commit.f704f362",
+  "creation_template_match": true,
+  "creation_code_sha256": "add332437bc4bf0b2497fef952f19e502503b39dad92db9828652b00b87af80a",
+  "constructor_matches": true,
+  "arguments": [
+    "0x0000006D38568b00B457580b734e0076C62de659"
+  ],
+  "recorded_address_recomputed": true,
+  "receipt_status": "success",
+  "receipt": {
+    "transactionHash": "0x48155f68e5cfc796b2ae872ffcf9ba08b02d7a74a1805bfb9f0a117359ea73f7",
+    "blockHash": "0x493c8e1a15c27e4eff16add363927c79cad5f983aa1aebade80f7c923893a3db",
+    "blockNumber": "0x2bce530",
+    "status": "0x1",
+    "from": "0x54f9b12743a7deec0ea48721683cbebedc6e17bc",
+    "to": null,
+    "contractAddress": "0x2cfca4a7ece48860bfb78b7bd7bd8cc9ef75daa3"
+  },
+  "broadcast": "hop-v2/broadcast/DeployTempoFeeInclusiveWrapper.s.sol/4217/run-1792993950019.json",
+  "broadcast_url": "https://github.com/FraxFinance/hop-v2/blob/58b6d128ec5b2b2db07f6d773f57f9d672fb4457/broadcast/DeployTempoFeeInclusiveWrapper.s.sol/4217/run-1792993950019.json",
+  "source_revision": "43f99bc4926aba594cef8c139e756e50f1b3400d",
+  "transaction_index": 0,
+  "transaction_type": "CREATE",
+  "transaction_hash": "0x48155f68e5cfc796b2ae872ffcf9ba08b02d7a74a1805bfb9f0a117359ea73f7",
+  "transaction": {
+    "from": "0x54f9b12743a7deec0ea48721683cbebedc6e17bc",
+    "to": null,
+    "nonce": "0x7e",
+    "chainId": "0x1079"
+  },
+  "input_sha256": "6b87c320641fc85425f9b2e8893179984318941df399c01497ec6da371c251b5",
+  "input_bytes": 3635,
+  "current_onchain_state_verified": false,
+  "build_note": "来源提交声明 Cancun，归档用 solc 0.8.23、Shanghai、viaIR 和优化 200 次，关闭 CBOR 后复现完整创建输入。构建设置并非唯一。"
+}

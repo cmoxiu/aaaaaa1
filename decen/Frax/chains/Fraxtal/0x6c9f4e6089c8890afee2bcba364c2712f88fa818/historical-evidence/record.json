@@ -1,0 +1,29 @@
+{
+  "key": "252-0x6c9f4e6089c8890afee2bcba364c2712f88fa818",
+  "chain": "Fraxtal",
+  "chain_id": 252,
+  "address": "0x6c9f4E6089c8890AfEE2bcBA364C2712f88fA818",
+  "name": "frxusd / FXB 2027 Token",
+  "primary": "04-05-Frax/chains/Fraxtal/0x6c9f4e6089c8890afee2bcba364c2712f88fa818/record.json",
+  "historical_proxy": "04-05-Frax/chains/Fraxtal/0xfc00000000000000000000000000000000000001/sources/node_modules/@openzeppelin-4/contracts/proxy/transparent/TransparentUpgradeableProxy.sol",
+  "shell_build": "shell",
+  "current_pointer_verified": false,
+  "genesis_business_runtime_matched": false,
+  "genesis_shell_runtime_matched": false,
+  "latest_implementation_verified": false,
+  "historical_proxy_basis": "official_migration_rule_and_genesis_template",
+  "migration": {
+    "chain_id": 252,
+    "address": "0x6c9f4e6089c8890afee2bcba364c2712f88fa818",
+    "transition": "Holocene",
+    "time_utc": "2025-04-07T19:00:01+00:00",
+    "rule_initial_implementation": "0xfcc0d36089c8890afee2bcba364c2712f88fa818",
+    "shell_template_key": "252-0xfc0000000000000000000000000000000000000a",
+    "current_pointer_verified": false,
+    "activation_observed": false,
+    "documented_shared_implementation": "0xfcc0d376af4c6a7ee966b14c810b772391e92153",
+    "agrees_with_documented_shared_address": false
+  },
+  "original_fxb_reference": "04-05-Frax/versions/Fraxtal/v1-6910116b/src/contracts/FXB.sol",
+  "note": "客户端规定的初始实现与项目说明中列出的共用实现分别保存。未证实该地址当时或当前运行的业务代码。"
+}

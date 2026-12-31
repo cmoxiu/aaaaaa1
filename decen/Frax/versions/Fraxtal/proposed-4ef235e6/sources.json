@@ -1,0 +1,194 @@
+{
+  "commit": "4ef235e68c8277ad3dbc676762fffe663c9896fc",
+  "author_timestamp": "2025-07-09T10:50:54-06:00",
+  "git_tree": "5b951072c20249a60a581f10b89b0acde2849f04",
+  "subject": "Merge pull request #5 from FraxFinance/travis",
+  "commit_url": "https://github.com/FraxFinance/frax-bonds/commit/4ef235e68c8277ad3dbc676762fffe663c9896fc",
+  "entries": [
+    "src/contracts/FXB_LFRAX.sol"
+  ],
+  "source_files": [
+    {
+      "repository_path": "src/contracts/FXB_LFRAX.sol",
+      "url": "https://github.com/FraxFinance/frax-bonds/blob/4ef235e68c8277ad3dbc676762fffe663c9896fc/src/contracts/FXB_LFRAX.sol",
+      "git_blob": "2c3d483afaf289ff459d1a6c55502be4d1b4e04b",
+      "sha256": "2b210dc9232d5ae32807d0913b6a5e9c6be8e4be56f5e18fa12970050a794f51",
+      "bytes": 15234,
+      "saved_as": "proposed-4ef235e6/src/contracts/FXB_LFRAX.sol",
+      "spdx": "ISC",
+      "pragma": "^0.8.0",
+      "imports": [
+        "@openzeppelin/contracts/token/ERC20/ERC20.sol",
+        "@openzeppelin/contracts/utils/cryptography/ECDSA.sol",
+        "src/contracts/utils/EIP712StoragePad.sol",
+        "@openzeppelin/contracts/token/ERC20/extensions/ERC20Permit.sol",
+        "@openzeppelin/contracts-upgradeable-5/proxy/utils/Initializable.sol",
+        "@openzeppelin/contracts/token/ERC20/extensions/IERC20Permit.sol",
+        "src/contracts/interfaces/IERC20PermitPermissionedOptiMintable.sol",
+        "@openzeppelin/contracts/interfaces/IERC5267.sol",
+        "@openzeppelin/contracts/utils/cryptography/MessageHashUtils.sol",
+        "@openzeppelin/contracts/utils/Nonces.sol",
+        "@openzeppelin/contracts/utils/ShortStrings.sol",
+        "frax-std/access-control/v2/Timelock2Step.sol"
+      ]
+    },
+    {
+      "repository_path": "src/contracts/interfaces/IERC20PermitPermissionedOptiMintable.sol",
+      "url": "https://github.com/FraxFinance/frax-bonds/blob/4ef235e68c8277ad3dbc676762fffe663c9896fc/src/contracts/interfaces/IERC20PermitPermissionedOptiMintable.sol",
+      "git_blob": "03cbe0a36166a1ad3e3daa66c438658f9612eee8",
+      "sha256": "2fff5cebbeb32c0bd30dbcf71ef3d542d2cfc757707e904f4a0fdfd4459cf704",
+      "bytes": 4458,
+      "saved_as": "proposed-4ef235e6/src/contracts/interfaces/IERC20PermitPermissionedOptiMintable.sol",
+      "spdx": "MIT",
+      "pragma": "^0.8.0",
+      "imports": []
+    },
+    {
+      "repository_path": "src/contracts/utils/EIP712StoragePad.sol",
+      "url": "https://github.com/FraxFinance/frax-bonds/blob/4ef235e68c8277ad3dbc676762fffe663c9896fc/src/contracts/utils/EIP712StoragePad.sol",
+      "git_blob": "a3447253529db96801ba17764cec54c1474acd82",
+      "sha256": "8620947e25358eae13433bf2583acadfe283cae6b57e6d42b84dd24fe9fa4feb",
+      "bytes": 1245,
+      "saved_as": "proposed-4ef235e6/src/contracts/utils/EIP712StoragePad.sol",
+      "spdx": "GPL-3.0",
+      "pragma": "^0.8.0",
+      "imports": []
+    }
+  ],
+  "external_imports_not_copied": [
+    "@openzeppelin/contracts-upgradeable-5/proxy/utils/Initializable.sol",
+    "@openzeppelin/contracts/interfaces/IERC5267.sol",
+    "@openzeppelin/contracts/token/ERC20/ERC20.sol",
+    "@openzeppelin/contracts/token/ERC20/extensions/ERC20Permit.sol",
+    "@openzeppelin/contracts/token/ERC20/extensions/IERC20Permit.sol",
+    "@openzeppelin/contracts/utils/Nonces.sol",
+    "@openzeppelin/contracts/utils/ShortStrings.sol",
+    "@openzeppelin/contracts/utils/cryptography/ECDSA.sol",
+    "@openzeppelin/contracts/utils/cryptography/MessageHashUtils.sol",
+    "frax-std/access-control/v2/Timelock2Step.sol"
+  ],
+  "original_metadata": [
+    {
+      "repository_path": "foundry.toml",
+      "url": "https://github.com/FraxFinance/frax-bonds/blob/4ef235e68c8277ad3dbc676762fffe663c9896fc/foundry.toml",
+      "git_blob": "92176a0d9e9b2e9b9abc18b7335b9b58b1dcc674",
+      "sha256": "22a6c6d9f74c009f2e1bb730428c3bd53ae886dac0a713db4203dead404983a7",
+      "bytes": 2091,
+      "saved_as": "proposed-4ef235e6/foundry.toml"
+    },
+    {
+      "repository_path": "remappings.txt",
+      "url": "https://github.com/FraxFinance/frax-bonds/blob/4ef235e68c8277ad3dbc676762fffe663c9896fc/remappings.txt",
+      "git_blob": "18b865b49a2e90382e4b83ff46e8f2815dd5cb0c",
+      "sha256": "918dfdf29f8e50d64c8140a28f20e3450f4c262f02cd31b08353fc52fa108b5a",
+      "bytes": 247,
+      "saved_as": "proposed-4ef235e6/remappings.txt"
+    },
+    {
+      "repository_path": "package.json",
+      "url": "https://github.com/FraxFinance/frax-bonds/blob/4ef235e68c8277ad3dbc676762fffe663c9896fc/package.json",
+      "git_blob": "bffde928d4abbab099ec3b3d6306fa69329c5e7c",
+      "sha256": "43fe1b1b13cc71f6320f5524670c464f9b6bd98b31e932485c14150986f2fac6",
+      "bytes": 1675,
+      "saved_as": "proposed-4ef235e6/package.json"
+    },
+    {
+      "repository_path": "LICENSE",
+      "url": "https://github.com/FraxFinance/frax-bonds/blob/4ef235e68c8277ad3dbc676762fffe663c9896fc/LICENSE",
+      "git_blob": "7ee3a5d745893cb28331261cbc9b34bb26d5a20c",
+      "sha256": "55a2f9e22e851376c3e1ce36a2c8f4dd44e5db4dd680995799f70af0f74ed72c",
+      "bytes": 741,
+      "saved_as": "proposed-4ef235e6/LICENSE"
+    }
+  ],
+  "locks_metadata_and_relevant_excerpts": {
+    "package-lock.json": {
+      "repository_path": "package-lock.json",
+      "url": "https://github.com/FraxFinance/frax-bonds/blob/4ef235e68c8277ad3dbc676762fffe663c9896fc/package-lock.json",
+      "git_blob": "df926b46b4f046a6f0fd843ff654befea525faa0",
+      "sha256": "4475530e188f6b9bf790f806fe93d8d275c87425397babeff30c11dc03bb7430",
+      "bytes": 123872,
+      "selected_direct_packages": {
+        "@openzeppelin/contracts": {
+          "version": "5.3.0",
+          "resolved": "https://registry.npmjs.org/@openzeppelin/contracts/-/contracts-5.3.0.tgz",
+          "integrity": "sha512-zj/KGoW7zxWUE8qOI++rUM18v+VeLTTzKs/DJFkSzHpQFPD/jKKF0TrMxBfGLl3kpdELCNccvB3zmofSzm4nlA=="
+        },
+        "@openzeppelin/contracts-upgradeable": {
+          "version": "5.3.0",
+          "resolved": "https://registry.npmjs.org/@openzeppelin/contracts-upgradeable/-/contracts-upgradeable-5.3.0.tgz",
+          "integrity": "sha512-yVzSSyTMWO6rapGI5tuqkcLpcGGXA0UA1vScyV5EhE5yw8By3Ewex9rDUw8lfVw0iTkvR/egjfcW5vpk03lqZg=="
+        },
+        "@openzeppelin/contracts-upgradeable-5": {
+          "version": "5.3.0",
+          "resolved": "https://registry.npmjs.org/@openzeppelin/contracts-upgradeable/-/contracts-upgradeable-5.3.0.tgz",
+          "integrity": "sha512-yVzSSyTMWO6rapGI5tuqkcLpcGGXA0UA1vScyV5EhE5yw8By3Ewex9rDUw8lfVw0iTkvR/egjfcW5vpk03lqZg=="
+        },
+        "frax-std": {
+          "version": "1.0.0",
+          "resolved": "git+ssh://git@github.com/fraxfinance/frax-standard-solidity.git#1080f31f064b7db869f09eb77e78377cfbd42756"
+        },
+        "solc": {
+          "version": "0.8.29",
+          "resolved": "https://registry.npmjs.org/solc/-/solc-0.8.29.tgz",
+          "integrity": "sha512-M1hmcsejAtT1RWC+wy45Oi8a82nSnDl65wDzA3/8uWTC7R7VcnrMVIHv6/LHqnQPZ7OM2RIeKh3zpNo4E5lYbw=="
+        }
+      }
+    },
+    "pnpm-lock.yaml": {
+      "repository_path": "pnpm-lock.yaml",
+      "url": "https://github.com/FraxFinance/frax-bonds/blob/4ef235e68c8277ad3dbc676762fffe663c9896fc/pnpm-lock.yaml",
+      "git_blob": "34e4e05b9c6ab6351d5b308711b027df8b6d0c97",
+      "sha256": "b96155f83713d1de36a371bc0cd662a059361541d79d35c20cffbeee39d21418",
+      "bytes": 109625,
+      "selected_direct_packages": {
+        "@openzeppelin/contracts": {
+          "specifier": "^5.3.0",
+          "version": "5.3.0"
+        },
+        "@openzeppelin/contracts-upgradeable": {
+          "specifier": "^5.3.0",
+          "version": "5.3.0(@openzeppelin/contracts@5.3.0)"
+        },
+        "@openzeppelin/contracts-upgradeable-5": null,
+        "frax-std": {
+          "specifier": "github:fraxfinance/frax-standard-solidity",
+          "version": "frax-standard-solidity@https://codeload.github.com/fraxfinance/frax-standard-solidity/tar.gz/355b4ada763cc22203506e8afe276d78bfc1679d(ethers@5.7.2)"
+        },
+        "solc": {
+          "specifier": "^0.8.19",
+          "version": "0.8.19"
+        }
+      }
+    }
+  },
+  "profile_default": {
+    "src": "src/contracts",
+    "test": "src/test",
+    "out": "out",
+    "script": "src/script",
+    "libs": [
+      "node_modules",
+      "lib"
+    ],
+    "optimizer": true,
+    "optimizer_runs": 200,
+    "via_ir": false,
+    "bytecode_hash": "none",
+    "cbor_metadata": false,
+    "fs_permissions": [
+      {
+        "access": "read-write",
+        "path": "src/script/LFRAX_FXB_Upgrade/JSONs/"
+      }
+    ]
+  },
+  "profile_deploy": {
+    "src": "_",
+    "test": "_",
+    "optimizer": true,
+    "optimizer_runs": 1000000,
+    "via_ir": true
+  },
+  "notes": "Only internal Solidity imports are included. The source pragma, package locks and Foundry profiles do not attest to the production build. No project code ran."
+}

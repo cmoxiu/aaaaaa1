@@ -1,0 +1,31 @@
+{
+  "chain": "Stable",
+  "chainId": 988,
+  "address": "0x80Eede496655FB9047dd39d9f418d5483ED600df",
+  "names": [
+    "OFT / frxUSD",
+    "frxUSD"
+  ],
+  "references": [
+    "crosschain_addresses.mdx#L48",
+    "frxusd-frxusd-contracts.mdx#L36"
+  ],
+  "role": "documented",
+  "path": "chains/Stable/0x80eede496655fb9047dd39d9f418d5483ed600df",
+  "files": 9,
+  "provider": "Sourcify",
+  "contract": "TransparentUpgradeableProxy",
+  "proxy": true,
+  "match": "exact_match",
+  "runtimeMatch": "exact_match",
+  "implementations": [
+    {
+      "address": "0xdAaf922A398Bf17c335248c376C289B69dFa2095",
+      "basis": "Sourcify",
+      "files": 67,
+      "path": "chains/Stable/0xdaaf922a398bf17c335248c376c289b69dfa2095"
+    }
+  ],
+  "status": "proxy_and_implementation",
+  "published_source_files": 17
+}

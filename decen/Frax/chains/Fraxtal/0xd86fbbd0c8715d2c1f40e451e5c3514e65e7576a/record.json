@@ -1,0 +1,28 @@
+{
+  "chain": "Fraxtal",
+  "chainId": 252,
+  "address": "0xd86fBBd0c8715d2C1f40e451e5C3514e65E7576A",
+  "names": [
+    "Lockbox / WFRAX"
+  ],
+  "references": [
+    "crosschain_addresses.mdx#L100"
+  ],
+  "role": "documented",
+  "path": "chains/Fraxtal/0xd86fbbd0c8715d2c1f40e451e5c3514e65e7576a",
+  "files": 0,
+  "referenceSource": "official-source/frax-oft-upgradeable/contracts/FraxOFTAdapterUpgradeable.sol",
+  "note": "另存官方发布资料，见 releaseEvidence。实现创建与代理升级分开核实，未独立确认当前指向。",
+  "status": "official_reference",
+  "releaseEvidence": [
+    {
+      "release": "OFT-1.2.0",
+      "role": "subject",
+      "implementation": "0xb05db828c8499a0ec42778422aaea49c37c7a7b1",
+      "path": "releases/OFT-1.2.0/chains/Fraxtal/0xb05db828c8499a0ec42778422aaea49c37c7a7b1",
+      "creation_match": true,
+      "receipt": "success",
+      "current_pointer_verified": false
+    }
+  ]
+}

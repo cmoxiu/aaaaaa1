@@ -1,0 +1,5 @@
+{
+  "status": "dev-only",
+  "warning": "Single-contributor test SRS. Not for mainnet. See circuits/README.md.",
+  "ceremony": "TRUSTED-SETUP-DEV-ONLY"
+}

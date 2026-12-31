@@ -1,0 +1,45 @@
+{
+  "chain": "Tempo",
+  "chainId": 4217,
+  "address": "0x05b4a311Aac6658C0FA1e0247Be898aae8a8581f",
+  "names": [
+    "RemoteAdmin"
+  ],
+  "references": [
+    "crosschain_addresses.mdx#L180",
+    "crosschain_tempo.mdx#L45"
+  ],
+  "role": "documented",
+  "path": "chains/Tempo/0x05b4a311aac6658c0fa1e0247be898aae8a8581f",
+  "files": 0,
+  "referenceSource": "versions/Hop/hop-v2/6afcfaa209/src/contracts/RemoteAdmin.sol",
+  "note": "历史源码复现创建输入，附一致成功回执。原记录未给出参数列表。三个地址按构造函数签名从输入末尾还原。",
+  "status": "official_reference",
+  "repositorySnapshot": "official-source/hop-v2/src/contracts/RemoteAdmin.sol",
+  "versionEvidence": {
+    "chain": "Tempo",
+    "chainId": 4217,
+    "address": "0x05b4a311Aac6658C0FA1e0247Be898aae8a8581f",
+    "names": [
+      "RemoteAdmin"
+    ],
+    "record": "chains/Tempo/0x05b4a311aac6658c0fa1e0247be898aae8a8581f/record.json",
+    "original_reference": "official-source/hop-v2/src/contracts/RemoteAdmin.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "publication_status": "create_address_receipt",
+    "evidence": "../复核/第五轮/hop5.json",
+    "commit": "6afcfaa20976aa78bf88c8ebdd4c170f21aee97f",
+    "historical_source": "versions/Hop/hop-v2/6afcfaa209/src/contracts/RemoteAdmin.sol",
+    "build": "39340fc033e21dea67caef84ea9341d2aa6153cb0bfffc60adce13ff59618725",
+    "input_matches": true,
+    "receipt_consistent": true,
+    "entry_same_as_snapshot": true,
+    "publication": "broadcast/FixRemoteAdminTempo.s.sol/4217/run-latest.json",
+    "argument_basis": "inferred_last_3_address_words",
+    "result": "success",
+    "assessment": "历史源码复现创建输入，附一致成功回执",
+    "reference": "versions/Hop/hop-v2/6afcfaa209/src/contracts/RemoteAdmin.sol",
+    "qualification": "原记录未给出参数列表。三个地址按构造函数签名从输入末尾还原。"
+  }
+}

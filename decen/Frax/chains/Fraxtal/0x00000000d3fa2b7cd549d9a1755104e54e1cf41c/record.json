@@ -1,0 +1,35 @@
+{
+  "chain": "Fraxtal",
+  "chainId": 252,
+  "address": "0x00000000d3FA2B7Cd549d9A1755104E54E1CF41c",
+  "names": [
+    "fraxswap / Router(Multihop)"
+  ],
+  "references": [
+    "fraxswap_addresses.mdx#L21"
+  ],
+  "role": "documented",
+  "path": "chains/Fraxtal/0x00000000d3fa2b7cd549d9a1755104e54e1cf41c",
+  "files": 0,
+  "referenceSource": "official-source/frax-solidity-router/src/hardhat/contracts/Fraxswap/periphery/FraxswapRouterMultihop.sol",
+  "note": "只有类型参考，未找到地址相符的发布记录。",
+  "status": "official_reference",
+  "versionEvidence": {
+    "chain": "Fraxtal",
+    "chainId": 252,
+    "address": "0x00000000d3FA2B7Cd549d9A1755104E54E1CF41c",
+    "names": [
+      "fraxswap / Router(Multihop)"
+    ],
+    "record": "chains/Fraxtal/0x00000000d3fa2b7cd549d9a1755104e54e1cf41c/record.json",
+    "original_reference": "official-source/frax-solidity-router/src/hardhat/contracts/Fraxswap/periphery/FraxswapRouterMultihop.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "classification": "reference_type_only_no_address_match_in_checked_release_files",
+    "evidence": "versions/Fraxtal/addresses.json",
+    "result": "reference",
+    "assessment": "只有类型参考，未找到地址相符的发布记录",
+    "reference": "official-source/frax-solidity-router/src/hardhat/contracts/Fraxswap/periphery/FraxswapRouterMultihop.sol",
+    "qualification": ""
+  }
+}

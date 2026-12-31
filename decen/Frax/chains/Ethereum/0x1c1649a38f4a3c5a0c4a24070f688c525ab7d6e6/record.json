@@ -1,0 +1,29 @@
+{
+  "chain": "Ethereum",
+  "chainId": 1,
+  "address": "0x1c1649A38f4A3c5A0c4a24070f688C525AB7D6E6",
+  "names": [
+    "Lockbox / frxETH"
+  ],
+  "references": [
+    "crosschain_addresses.mdx#L98"
+  ],
+  "role": "documented",
+  "path": "chains/Ethereum/0x1c1649a38f4a3c5a0c4a24070f688c525ab7d6e6",
+  "files": 9,
+  "provider": "Sourcify",
+  "contract": "TransparentUpgradeableProxy",
+  "proxy": true,
+  "match": "exact_match",
+  "runtimeMatch": "exact_match",
+  "implementations": [
+    {
+      "address": "0xa9D8C167bf89be571A8c5125AE49fE2C0B3e58D5",
+      "basis": "Sourcify",
+      "files": 41,
+      "path": "chains/Ethereum/0xa9d8c167bf89be571a8c5125ae49fe2c0b3e58d5"
+    }
+  ],
+  "status": "proxy_and_implementation",
+  "published_source_files": 17
+}

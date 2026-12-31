@@ -1,0 +1,21 @@
+{
+  "chain": "Fraxtal",
+  "chainId": 252,
+  "address": "0xc13d8E8668f5b54d492f5c3E37cf772206f7D0A6",
+  "names": [
+    "Implementation / frxUSD Stake & Unstake"
+  ],
+  "references": [],
+  "role": "implementation",
+  "implementationFor": [
+    "0xBFc4D34Db83553725eC6c768da71D2D9c1456B55"
+  ],
+  "path": "chains/Fraxtal/0xc13d8e8668f5b54d492f5c3e37cf772206f7d0a6",
+  "files": 11,
+  "provider": "Sourcify",
+  "contract": "FraxtalERC4626MintRedeemer",
+  "proxy": false,
+  "match": "exact_match",
+  "runtimeMatch": "exact_match",
+  "status": "address_source"
+}

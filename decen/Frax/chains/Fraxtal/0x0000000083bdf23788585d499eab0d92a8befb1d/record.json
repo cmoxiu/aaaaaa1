@@ -1,0 +1,19 @@
+{
+  "chain": "Fraxtal",
+  "chainId": 252,
+  "address": "0x0000000083BDf23788585D499EAb0D92A8bEfB1D",
+  "names": [
+    "Implementation / frxusd / frxUSD"
+  ],
+  "references": [],
+  "role": "implementation",
+  "implementationFor": [
+    "0xfc00000000000000000000000000000000000001"
+  ],
+  "path": "chains/Fraxtal/0x0000000083bdf23788585d499eab0d92a8befb1d",
+  "files": 0,
+  "referenceSource": "official-source/frax-tokens/src/contracts/fraxtal/frxUSD/FrxUSD.sol",
+  "status": "official_reference",
+  "note": "官方测试将该地址对与预期版本 3.0.0 关联。未取得该实现的匹配创建记录，未确认部署提交。",
+  "versionEvidence": "复核/第四轮/frxusd.json"
+}

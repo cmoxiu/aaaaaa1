@@ -1,0 +1,36 @@
+{
+  "key": "252-0xfc00000000000000000000000000000000000008",
+  "chain": "Fraxtal",
+  "chain_id": 252,
+  "address": "0xfc00000000000000000000000000000000000008",
+  "name": "frxusd / sfrxUSD",
+  "primary": "04-05-Frax/chains/Fraxtal/0xfc00000000000000000000000000000000000008/record.json",
+  "historical_proxy": "04-05-Frax/chains/Fraxtal/0xfc00000000000000000000000000000000000001/sources/node_modules/@openzeppelin-4/contracts/proxy/transparent/TransparentUpgradeableProxy.sol",
+  "shell_build": "shell",
+  "current_pointer_verified": false,
+  "genesis_business_runtime_matched": true,
+  "genesis_shell_runtime_matched": false,
+  "latest_implementation_verified": false,
+  "historical_proxy_basis": "official_migration_rule_and_genesis_template",
+  "migration": {
+    "chain_id": 252,
+    "address": "0xfc00000000000000000000000000000000000008",
+    "transition": "Granite",
+    "time_utc": "2025-02-07T20:00:01+00:00",
+    "rule_initial_implementation": "0xfcc0d30000000000000000000000000000000008",
+    "shell_template_key": "252-0xfc0000000000000000000000000000000000000a",
+    "current_pointer_verified": false,
+    "activation_observed": false,
+    "remote_token_immutable_matches_migration_positions": true,
+    "genesis_code_unchanged_after_transition": false
+  },
+  "genesis_entry": "04-05-Frax/historical-sources/Fraxtal/genesis/src/contracts/Fraxtal/universal/vanity/sFrax.sol",
+  "genesis_build": "genesis-8",
+  "genesis_runtime": {
+    "sha256": "65e3c64727d0c20d8f9bde79a35a0c4e5c6b5546d052559efb1d9f6b3c6dc1cf",
+    "bytes": 14014,
+    "path": "复核/第九轮/genesis-code/65e3c64727d0c20d8f9bde79a35a0c4e5c6b5546d052559efb1d9f6b3c6dc1cf.bin",
+    "genesis_key": "fc00000000000000000000000000000000000008"
+  },
+  "note": "创世版本使用官方源码，按编译器报告的不可变量位置核对。迁移时读取当时状态，未核实该区块的实际字节码或后续升级。"
+}

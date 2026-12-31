@@ -1,0 +1,20 @@
+{
+  "chain": "Avalanche",
+  "chainId": 43114,
+  "address": "0x5977b16AA9aBC4D1281058C73B789C65Bf9ab3d3",
+  "names": [
+    "fraxswap / Router"
+  ],
+  "references": [
+    "fraxswap_addresses.mdx#L25"
+  ],
+  "role": "documented",
+  "path": "chains/Avalanche/0x5977b16aa9abc4d1281058c73b789c65bf9ab3d3",
+  "files": 1,
+  "provider": "Sourcify",
+  "contract": "FraxswapRouter",
+  "proxy": false,
+  "match": "match",
+  "runtimeMatch": "match",
+  "status": "address_source"
+}

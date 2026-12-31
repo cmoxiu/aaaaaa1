@@ -1,0 +1,21 @@
+{
+  "chain": "Celo",
+  "chainId": 42220,
+  "address": "0xD2B51b417B184a1c0C197EC653FC9601b50F2FbB",
+  "names": [
+    "Implementation / OFT / sfrxUSD"
+  ],
+  "references": [],
+  "role": "implementation",
+  "implementationFor": [
+    "0x00000000fD8C4B8A413A06821456801295921a71"
+  ],
+  "path": "chains/Celo/0xd2b51b417b184a1c0c197ec653fc9601b50f2fbb",
+  "files": 62,
+  "provider": "Sourcify",
+  "contract": "SFrxUSDOFTUpgradeable",
+  "proxy": false,
+  "match": "match",
+  "runtimeMatch": "match",
+  "status": "address_source"
+}

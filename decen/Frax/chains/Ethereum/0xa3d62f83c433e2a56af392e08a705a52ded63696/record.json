@@ -1,0 +1,23 @@
+{
+  "chain": "Ethereum",
+  "chainId": 1,
+  "address": "0xA3D62f83C433e2A56Af392E08a705A52DEd63696",
+  "names": [
+    "FraxNetDepositFactory Proxy"
+  ],
+  "references": [
+    "fraxnet-addresses-fraxnet-deposit.mdx#L15"
+  ],
+  "role": "documented",
+  "path": "chains/Ethereum/0xa3d62f83c433e2a56af392e08a705a52ded63696",
+  "files": 0,
+  "implementations": [
+    {
+      "address": "0x3A15E62E990e44AD1ec22AA0BCb8989712A9D3ef",
+      "basis": "Frax docs",
+      "files": 24,
+      "path": "chains/Ethereum/0x3a15e62e990e44ad1ec22aa0bcb8989712a9d3ef"
+    }
+  ],
+  "status": "implementation_only"
+}

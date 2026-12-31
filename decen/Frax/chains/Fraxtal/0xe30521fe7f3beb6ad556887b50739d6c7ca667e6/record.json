@@ -1,0 +1,22 @@
+{
+  "chain": "Fraxtal",
+  "chainId": 252,
+  "address": "0xE30521fe7f3bEB6Ad556887b50739d6C7CA667E6",
+  "names": [
+    "bamm / Fraxswap Factory",
+    "fraxswap / Factory"
+  ],
+  "references": [
+    "bamm_addresses.mdx#L20",
+    "fraxswap_addresses.mdx#L19"
+  ],
+  "role": "documented",
+  "path": "chains/Fraxtal/0xe30521fe7f3beb6ad556887b50739d6c7ca667e6",
+  "files": 14,
+  "provider": "Sourcify",
+  "contract": "FraxswapFactory",
+  "proxy": false,
+  "match": "match",
+  "runtimeMatch": "match",
+  "status": "address_source"
+}

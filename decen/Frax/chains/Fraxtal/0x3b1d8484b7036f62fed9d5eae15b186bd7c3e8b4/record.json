@@ -1,0 +1,35 @@
+{
+  "chain": "Fraxtal",
+  "chainId": 252,
+  "address": "0x3B1d8484b7036f62feD9D5EaE15B186Bd7C3E8b4",
+  "names": [
+    "bamm / FraxswapOracle"
+  ],
+  "references": [
+    "bamm_addresses.mdx#L18"
+  ],
+  "role": "documented",
+  "path": "chains/Fraxtal/0x3b1d8484b7036f62fed9d5eae15b186bd7c3e8b4",
+  "files": 0,
+  "referenceSource": "official-source/public-frax-bamm/src/contracts/FraxswapOracle.sol",
+  "note": "官方测试引用地址和类型，缺部署版本证明。",
+  "status": "official_reference",
+  "versionEvidence": {
+    "chain": "Fraxtal",
+    "chainId": 252,
+    "address": "0x3B1d8484b7036f62feD9D5EaE15B186Bd7C3E8b4",
+    "names": [
+      "bamm / FraxswapOracle"
+    ],
+    "record": "chains/Fraxtal/0x3b1d8484b7036f62fed9d5eae15b186bd7c3e8b4/record.json",
+    "original_reference": "official-source/public-frax-bamm/src/contracts/FraxswapOracle.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "classification": "official_fork_test_type_only",
+    "evidence": "versions/Fraxtal/addresses.json",
+    "result": "reference",
+    "assessment": "官方测试引用地址和类型，缺部署版本证明",
+    "reference": "official-source/public-frax-bamm/src/contracts/FraxswapOracle.sol",
+    "qualification": ""
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "group": "OFT-1.2.0",
+  "chain": "Avalanche",
+  "chainId": 43114,
+  "implementation": "0xe70c5fdd87c69e06acff6761928548c18e154834",
+  "contract": "SFrxUSDOFTUpgradeable",
+  "build": "OFT-1.2.0/SFrxUSDOFTUpgradeable",
+  "entry": "releases/OFT-1.2.0/sources/contracts/frxUsd/SFrxUSDOFTUpgradeable.sol",
+  "path": "releases/OFT-1.2.0/chains/Avalanche/0xe70c5fdd87c69e06acff6761928548c18e154834",
+  "targets": [
+    {
+      "key": "43114-0x5bff88ca1442c2496f7e475e9e7786383bc070c0",
+      "proxy": "0x5Bff88cA1442c2496f7E475E9e7786383Bc070c0",
+      "existing_basis": "Sourcify"
+    }
+  ],
+  "creation": {
+    "build": "OFT-1.2.0/SFrxUSDOFTUpgradeable",
+    "address": "0xe70c5fdd87c69e06acff6761928548c18e154834",
+    "source": "broadcast/UpgradeV120Destination.s.sol/43114/run-latest.json",
+    "commit_field": "b32cf29c",
+    "transaction_index": 6,
+    "transaction_hash": "0x576ef19cbf1c019be35454a2cdef832e8ac220e93c5a9d1981d76456b915df64",
+    "creation_type": "CREATE",
+    "prefix_bytes": 0,
+    "constructor_arguments_hex": "0000000000000000000000001a44076050125825900e736c501f859c50fe728c",
+    "libraries": {
+      "contracts/libraries/EIP3009Lib.sol:EIP3009Lib": "1539635f803c448b7fbeebe09dd94e17c33fae8e",
+      "contracts/libraries/EIP712Lib.sol:EIP712Lib": "7ea2f53bbd489ebc0195f3edb99ac4a87083ff55",
+      "contracts/libraries/PermitLib.sol:PermitLib": "24b8d15113493aed8f556df3d4ecc3842d3b39f8",
+      "contracts/libraries/RateLimiterLib.sol:RateLimiterLib": "3612e32988ca4db94b562d6341ce28f1299393f0"
+    },
+    "input_sha256": "97c0ab55ab138becf9a1310166f812564f91ed2af1df20ac510c0bd8bc8c5538",
+    "creation_code_sha256": "fbded475970f60e845e094b6b95a7f7629168215bfdb9d1f81d475b727891082",
+    "receipt": "success",
+    "block": 98582749,
+    "comparison": "exact_creation_input"
+  },
+  "detail": "avalanche_exact_runtime_after_deployment_bindings",
+  "current_pointer_verified": false
+}

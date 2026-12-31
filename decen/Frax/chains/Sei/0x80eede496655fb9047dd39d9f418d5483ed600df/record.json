@@ -1,0 +1,43 @@
+{
+  "chain": "Sei",
+  "chainId": 1329,
+  "address": "0x80Eede496655FB9047dd39d9f418d5483ED600df",
+  "names": [
+    "OFT / frxUSD",
+    "frxUSD"
+  ],
+  "references": [
+    "crosschain_addresses.mdx#L48",
+    "frxusd-frxusd-contracts.mdx#L32"
+  ],
+  "role": "documented",
+  "path": "chains/Sei/0x80eede496655fb9047dd39d9f418d5483ed600df",
+  "files": 9,
+  "provider": "Sourcify",
+  "contract": "TransparentUpgradeableProxy",
+  "proxy": true,
+  "match": "match",
+  "runtimeMatch": "match",
+  "implementations": [
+    {
+      "address": "0xB05db828c8499a0eC42778422aAeA49C37C7A7b1",
+      "basis": "Sourcify",
+      "files": 0,
+      "path": "chains/Sei/0xb05db828c8499a0ec42778422aaea49c37c7a7b1"
+    }
+  ],
+  "referenceSource": "official-source/frax-oft-upgradeable/contracts/frxUsd/FrxUSDOFTUpgradeable.sol",
+  "note": "另存官方发布资料，见 releaseEvidence。实现创建与代理升级分开核实，未独立确认当前指向。",
+  "status": "official_reference",
+  "releaseEvidence": [
+    {
+      "release": "OFT-1.2.0",
+      "role": "subject",
+      "implementation": "0xb05db828c8499a0ec42778422aaea49c37c7a7b1",
+      "path": "releases/OFT-1.2.0/chains/Sei/0xb05db828c8499a0ec42778422aaea49c37c7a7b1",
+      "creation_match": true,
+      "receipt": "success",
+      "current_pointer_verified": false
+    }
+  ]
+}

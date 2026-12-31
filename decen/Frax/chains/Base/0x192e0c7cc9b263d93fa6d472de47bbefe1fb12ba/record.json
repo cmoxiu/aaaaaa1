@@ -1,0 +1,42 @@
+{
+  "chain": "Base",
+  "chainId": 8453,
+  "address": "0x192e0C7Cc9B263D93fa6d472De47bBefe1Fb12bA",
+  "names": [
+    "OFT / sfrxETH"
+  ],
+  "references": [
+    "crosschain_addresses.mdx#L51"
+  ],
+  "role": "documented",
+  "path": "chains/Base/0x192e0c7cc9b263d93fa6d472de47bbefe1fb12ba",
+  "files": 9,
+  "provider": "Sourcify",
+  "contract": "TransparentUpgradeableProxy",
+  "proxy": true,
+  "match": "exact_match",
+  "runtimeMatch": "exact_match",
+  "implementations": [
+    {
+      "address": "0x05a4a277866db17f20A118630FdE7C35e0da2112",
+      "basis": "Sourcify",
+      "files": 0,
+      "path": "chains/Base/0x05a4a277866db17f20a118630fde7c35e0da2112"
+    }
+  ],
+  "referenceSource": "official-source/frax-oft-upgradeable/contracts/FraxOFTUpgradeable.sol",
+  "note": "另存官方发布资料，见 releaseEvidence。实现创建与代理升级分开核实，未独立确认当前指向。",
+  "status": "official_reference",
+  "published_source_files": 17,
+  "releaseEvidence": [
+    {
+      "release": "OFT-1.2.0",
+      "role": "subject",
+      "implementation": "0x05a4a277866db17f20a118630fde7c35e0da2112",
+      "path": "releases/OFT-1.2.0/chains/Base/0x05a4a277866db17f20a118630fde7c35e0da2112",
+      "creation_match": true,
+      "receipt": "success",
+      "current_pointer_verified": false
+    }
+  ]
+}

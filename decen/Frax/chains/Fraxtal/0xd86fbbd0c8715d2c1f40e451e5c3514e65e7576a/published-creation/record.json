@@ -1,0 +1,55 @@
+{
+  "key": "252-0xd86fbbd0c8715d2c1f40e451e5c3514e65e7576a",
+  "chain": "Fraxtal",
+  "chain_id": 252,
+  "address": "0xd86fBBd0c8715d2C1f40e451e5C3514e65E7576A",
+  "name": "Lockbox / WFRAX",
+  "role": "proxy",
+  "classification": "metadata_difference",
+  "primary_record": "04-05-Frax/chains/Fraxtal/0xd86fbbd0c8715d2c1f40e451e5c3514e65e7576a/record.json",
+  "source": "04-05-Frax/creation-archive/sources/oft/node_modules/@fraxfinance/layerzero-v2-upgradeable/messagelib/contracts/upgradeable/proxy/TransparentUpgradeableProxy.sol",
+  "build": "04-05-Frax/creation-archive/builds/760bdf57e.json",
+  "contract": "TransparentUpgradeableProxy",
+  "compiler": "0.8.22+commit.4fc1097e",
+  "creation_template_match": false,
+  "creation_code_sha256": "010484f0742e16d3fc555f006bebbc16ac91941bb83f20e56371409379facd53",
+  "constructor_matches": true,
+  "arguments": [
+    "0x8f1B9c1fd67136D525E14D96Efb3887a33f16250",
+    "0x0990be6dB8c785FBbF9deD8bAEc612A10CaE814b",
+    "0x"
+  ],
+  "recorded_address_recomputed": true,
+  "receipt_status": "success",
+  "receipt": {
+    "transactionHash": "0x9202b2d064c141739d12a7febf287170a6e6b1085ecf3c7f2727f1f03c9a7ee8",
+    "blockHash": "0xac5d8c0ddefa008ed55c3dbffd018979d0d8170e814fd417eaecf8261661df9c",
+    "blockNumber": "0xef7b16",
+    "status": "0x1",
+    "from": "0x0990be6db8c785fbbf9ded8baec612a10cae814b",
+    "to": null,
+    "contractAddress": "0xd86fbbd0c8715d2c1f40e451e5c3514e65e7576a"
+  },
+  "broadcast": "frax-oft-upgradeable/broadcast/1_DeployFraxtalLockboxes.s.sol/252/run-1738200127.json",
+  "broadcast_url": "https://github.com/FraxFinance/frax-oft-upgradeable/blob/e9531acd21df724211455f20e049651670e6a70a/broadcast/1_DeployFraxtalLockboxes.s.sol/252/run-1738200127.json",
+  "source_revision": "499720e904da30dd132b32fb662de14c4d6d030a",
+  "transaction_index": 9,
+  "transaction_type": "CREATE",
+  "transaction_hash": "0x9202b2d064c141739d12a7febf287170a6e6b1085ecf3c7f2727f1f03c9a7ee8",
+  "transaction": {
+    "from": "0x0990be6db8c785fbbf9ded8baec612a10cae814b",
+    "to": null,
+    "nonce": "0x160",
+    "chainId": "0xfc"
+  },
+  "input_sha256": "547d3c5c1138d0318574031078d18a7aae96d043d66c7f46655d6d6d171f7439",
+  "input_bytes": 2962,
+  "current_onchain_state_verified": false,
+  "metadata_difference": {
+    "part": "CBOR ipfs digest",
+    "offset": 2791,
+    "length": 32,
+    "archived": "94b9c551d5826ed3f797e8f488b491b77719329be394bcfb20d29ccb443ada0a",
+    "compiled": "2081f65857b1036c9a0c601b54354208e98409d643df5444b1065a1c18c507a3"
+  }
+}

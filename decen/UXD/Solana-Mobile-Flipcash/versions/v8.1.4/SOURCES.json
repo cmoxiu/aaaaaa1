@@ -1,0 +1,397 @@
+{
+  "commit": "4a4d8b7ff1f5a7645cfe630913dcc75990d266e5",
+  "source_prefix": "https://github.com/UXDProtocol/uxd-program/blob/4a4d8b7ff1f5a7645cfe630913dcc75990d266e5/",
+  "role": "Official historical mainnet release record, no live deployment hash match claimed.",
+  "files": [
+    {
+      "path": "Anchor.toml",
+      "git_blob": "479b2a05df5a80ec9d9c61ce4377945a32559021",
+      "sha256": "9965b7a08a0de0a5b4e2b976d6b8bf33375b3f80aac8ee297f83088ed51e0f64",
+      "bytes": 824
+    },
+    {
+      "path": "Cargo.lock",
+      "git_blob": "85164474dc3413fae7067f46637181dee30d17e9",
+      "sha256": "9b453c1d540e22a7ccce31348a3018ed06cd15af1c5b836784716bfffacd128d",
+      "bytes": 138479
+    },
+    {
+      "path": "Cargo.toml",
+      "git_blob": "62631f349bbbc83556251de5567d7834ec406eda",
+      "sha256": "d918e93ae2ab22607ecdd16c7b301b223ac7262ea67c829df940ca03144625f9",
+      "bytes": 304
+    },
+    {
+      "path": "LICENSE",
+      "git_blob": "5d934792c831a7e79586b8356312ab8930a90d9b",
+      "sha256": "87b62ac6975edd19c12d2086e43f9b9370ed12aaeb96105162d17841e0605281",
+      "bytes": 4001
+    },
+    {
+      "path": "README.md",
+      "git_blob": "b8f33d8249c917b7017436a816e315c87107efa7",
+      "sha256": "bbba66334f064d70500ed57da7f80647f19f9655244a2d7b6ec7a689b684a5d8",
+      "bytes": 6342
+    },
+    {
+      "path": "SECURITY.md",
+      "git_blob": "64bb10304ab38cdd308147c0ebd094ebb0689d1b",
+      "sha256": "26455b01ee5063e44f460dfd0962faa6848f26ae2f03b041ec717d5e0594d23b",
+      "bytes": 1263
+    },
+    {
+      "path": "programs/uxd/Cargo.toml",
+      "git_blob": "d32611e008de43703eea6c74d0f8c6612d0da909",
+      "sha256": "a9d70b08e3a68782f9cc3f730350f4e88e9c197d99b9423c2d6509c2b2e9cacc",
+      "bytes": 1363
+    },
+    {
+      "path": "programs/uxd/Xargo.toml",
+      "git_blob": "475fb71ed15ac290627b732b78c87efc41c8026d",
+      "sha256": "815f2dfb6197712a703a8e1f75b03c6991721e9eb7c40dfaec8b0b49da4aa629",
+      "bytes": 62
+    },
+    {
+      "path": "programs/uxd/src/error.rs",
+      "git_blob": "9e7605240d149996d732abc1403a05253839edae",
+      "sha256": "d7bfd3608cb120c131dd03119aa8fe559afc8cda223c9ea5dcff196a5b90dfe1",
+      "bytes": 6627
+    },
+    {
+      "path": "programs/uxd/src/events.rs",
+      "git_blob": "fa26e3dbbb1ee40c4b963998b92e4eeb545e10f6",
+      "sha256": "8767b8eeb756a77076673d6c06ac8f3bebf10fd4d3a1e76a57be36d8745f2412",
+      "bytes": 9624
+    },
+    {
+      "path": "programs/uxd/src/instructions/credix_lp/collect_profits_of_credix_lp_depository.rs",
+      "git_blob": "5a94251a9a7181c5bb546af896c74f8d7b7347a2",
+      "sha256": "c63171758c3b84cce441d9a0edc56d457d68ead42d35d26667b9ab8b43ee526c",
+      "bytes": 18418
+    },
+    {
+      "path": "programs/uxd/src/instructions/credix_lp/edit_credix_lp_depository.rs",
+      "git_blob": "85c6b228ca2484851f308ec8dd8cad4bab562eb5",
+      "sha256": "06c1352ef1793da6e5e3baa871ffd77594d820e663566758233b25a5c4e7533c",
+      "bytes": 5407
+    },
+    {
+      "path": "programs/uxd/src/instructions/credix_lp/mint_with_credix_lp_depository.rs",
+      "git_blob": "5ef2c782ec29b8e347d8890b553a1f7f77d788f6",
+      "sha256": "54fb2165a588887f03bc2fb77b1497737c39dd16bc4029f367ad9dcc7ca7d0de",
+      "bytes": 19505
+    },
+    {
+      "path": "programs/uxd/src/instructions/credix_lp/mod.rs",
+      "git_blob": "10f503f9c5fb7a0a724fa0f9c651535a92694816",
+      "sha256": "8f6368c2cb97b0b022114e6b398489db8b93185cfc3f2b74e6372190a61aa7b0",
+      "bytes": 708
+    },
+    {
+      "path": "programs/uxd/src/instructions/credix_lp/rebalance_create_withdraw_request_from_credix_lp_depository.rs",
+      "git_blob": "d04f2d2d17b015bae2dba3718407b74811c03a42",
+      "sha256": "c78262ad6e7ce84de727481b7864c87507f64ee31040ff2a6fe7fdff16c1a235",
+      "bytes": 11444
+    },
+    {
+      "path": "programs/uxd/src/instructions/credix_lp/rebalance_redeem_withdraw_request_from_credix_lp_depository.rs",
+      "git_blob": "5a2f9de2c26c69861c95682d8d58596f04d61035",
+      "sha256": "8da3983ec7f8f7c1922152b12f32cbbffebd2052c6122abbcaf8a1cb1d3960ad",
+      "bytes": 27872
+    },
+    {
+      "path": "programs/uxd/src/instructions/credix_lp/redeem_from_credix_lp_depository.rs",
+      "git_blob": "60d797bebb6a6fe1b549dcbc55e63876434d9da5",
+      "sha256": "6cd000b488cd670e9bad69df47e37b45968916d21726bbc08b4726da20443e5b",
+      "bytes": 19750
+    },
+    {
+      "path": "programs/uxd/src/instructions/credix_lp/register_credix_lp_depository.rs",
+      "git_blob": "45750c7e0946e7e28e774aa7901b351d27e09db6",
+      "sha256": "429cf5c0e30d6f1601b8444563124a131a41f191331b005df70cc71992a49e6e",
+      "bytes": 6288
+    },
+    {
+      "path": "programs/uxd/src/instructions/edit_controller.rs",
+      "git_blob": "77599f2f51ce4a2fad318db6b4f888c9984e16d3",
+      "sha256": "32afd831e96c94dbe05f9d0f4ab7309ba5556abfcfcf5111d17214a6e75ba1c0",
+      "bytes": 8532
+    },
+    {
+      "path": "programs/uxd/src/instructions/edit_identity_depository.rs",
+      "git_blob": "7e70ed5b4223a26f7944df6124bae4567276255d",
+      "sha256": "a2dcc46f3ac001e212bf9ca7e8117d3b9ca8ca7e9261362cb0bb71e90fb681bc",
+      "bytes": 3006
+    },
+    {
+      "path": "programs/uxd/src/instructions/edit_mercurial_vault_depository.rs",
+      "git_blob": "0ddefb488632424ece68aac2e7efd1658192bafc",
+      "sha256": "67b2e0b3352de2cb31ded28465a1c43df74dad060421d3a92cbeddded2f59584",
+      "bytes": 5590
+    },
+    {
+      "path": "programs/uxd/src/instructions/freeze_program.rs",
+      "git_blob": "030a8cf1517692045467b696da045e63cf7d248b",
+      "sha256": "967e7b8248e1bcefa6a3ef0eb126fdf5bf9cd696acc6b24461a54eaf4c333e16",
+      "bytes": 1243
+    },
+    {
+      "path": "programs/uxd/src/instructions/initialize_controller.rs",
+      "git_blob": "a9bb07f46b7f97a96511c291fa28b6013583ebc0",
+      "sha256": "7beeea1045c4ece6bbc2aeba8c226f47d145eed2c765b2e65980bdf6161fb722",
+      "bytes": 3841
+    },
+    {
+      "path": "programs/uxd/src/instructions/initialize_identity_depository.rs",
+      "git_blob": "3e7cc704b99608fcc77c7e97ae5a1d92ff713465",
+      "sha256": "07e58350f6416110323cd781b54ac7b97c741f99143c248afc6f3f65199264e6",
+      "bytes": 4747
+    },
+    {
+      "path": "programs/uxd/src/instructions/mercurial/collect_profits_of_mercurial_vault_depository.rs",
+      "git_blob": "fc2691f45accb88ee6afdce4c90dd49c9ea338db",
+      "sha256": "d45a9157fe2e85474a0121ae45e768f574c5f76e222d0eda4dc73ffc73646058",
+      "bytes": 10587
+    },
+    {
+      "path": "programs/uxd/src/instructions/mercurial/mint_with_mercurial_vault_depository.rs",
+      "git_blob": "b854fa716ac77418d5f01d47924176431dd6af24",
+      "sha256": "e845705d233cea1886f9a0bdacd9587c4c728921f85d23979999ad0acf506a78",
+      "bytes": 11156
+    },
+    {
+      "path": "programs/uxd/src/instructions/mercurial/mod.rs",
+      "git_blob": "4816cf1499c1ff70de02b31fea2f02919b2d2a13",
+      "sha256": "7b4f72448db503446237f49f6688b91adc1261aa7881e0d85616aa0264681a66",
+      "bytes": 308
+    },
+    {
+      "path": "programs/uxd/src/instructions/mercurial/redeem_from_mercurial_vault_depository.rs",
+      "git_blob": "8b95cf88cec8af91f92d7e6c67fde53a52eb4869",
+      "sha256": "c64afdadf8b960679f8ab92918c2ea0436d022d71de3fe665f4ba0d6e51d19ae",
+      "bytes": 11800
+    },
+    {
+      "path": "programs/uxd/src/instructions/mint.rs",
+      "git_blob": "b90fb6095886884acd09c33801ec74fc7f3e4449",
+      "sha256": "847baebf549db4b486778669d4355f9ba59b8dabf56209fe5de8d1e446b643d5",
+      "bytes": 20511
+    },
+    {
+      "path": "programs/uxd/src/instructions/mint_with_identity_depository.rs",
+      "git_blob": "a300de67c67a20b1fc13b50f897bb8ddb3ea73d5",
+      "sha256": "c24be2963e2f23adc35d4d058bf7cae4bbc79872d7cb5a96330141e55f26f462",
+      "bytes": 7843
+    },
+    {
+      "path": "programs/uxd/src/instructions/mod.rs",
+      "git_blob": "ba04176d77c250cf70cb657ac6dd8a7cf4ced697",
+      "sha256": "b8a9478559e161b68090d9f499f916c84aff25816ec5fde6fafcf1bad88fa2f8",
+      "bytes": 816
+    },
+    {
+      "path": "programs/uxd/src/instructions/redeem.rs",
+      "git_blob": "a4a8b7a63a63806296061f2033f2422005214b76",
+      "sha256": "3d4b1baf96a094c69dcb4cc8a83ee92a8dd0b692093a47b7fc423e7dfdcb1987",
+      "bytes": 17718
+    },
+    {
+      "path": "programs/uxd/src/instructions/redeem_from_identity_depository.rs",
+      "git_blob": "99722f60d039084592ed034aa34d3bb217981ccf",
+      "sha256": "43db247cfcfa648d1aa09aa79bf45a7fe2f1eface9af84ede3a6bc7111828b85",
+      "bytes": 6807
+    },
+    {
+      "path": "programs/uxd/src/instructions/register_mercurial_vault_depository.rs",
+      "git_blob": "adcc0b6d2c531c21ad202f238cd15b2cf9d16f90",
+      "sha256": "94fe69ba5e52eb551f2d65c5e0ba0c62b518065dd33af1869e01ee4e7522d30a",
+      "bytes": 6771
+    },
+    {
+      "path": "programs/uxd/src/lib.rs",
+      "git_blob": "c64a292b2690eee58a0dda3f4a5114605c3d7655",
+      "sha256": "abae0ec7778a9f2acdcf50686982e1ecd7376a92f205996d3c1e67d342b57788",
+      "bytes": 11773
+    },
+    {
+      "path": "programs/uxd/src/mercurial_utils/calculate_lp_tokens_value.rs",
+      "git_blob": "d9895ea8408b8115b515368353c975e9dd4493f0",
+      "sha256": "2a8f6c3cdfb8e35b6ea6709dcadc9eaacc2f37f718f6f7f221269009157083df",
+      "bytes": 629
+    },
+    {
+      "path": "programs/uxd/src/mercurial_utils/calculate_possible_lp_token_precision_loss_collateral_value.rs",
+      "git_blob": "76e480b71db6555c92fc6b708193f10330dfd74d",
+      "sha256": "6c88094f972a5126be9396943eb14918b62ae15f269c7447a5f5b4ab87f5be5e",
+      "bytes": 975
+    },
+    {
+      "path": "programs/uxd/src/mercurial_utils/check_collateral_value_changed_to_match_target.rs",
+      "git_blob": "48545d350ef5bbf463db8ebfe2bfb70cda664f30",
+      "sha256": "7a4bb625fe668ee92848170e324091d1350aefd7cc144084c74c16bf3b9161de",
+      "bytes": 965
+    },
+    {
+      "path": "programs/uxd/src/mercurial_utils/mod.rs",
+      "git_blob": "8f819ede5aec350278c9f7fcc0558d1479860847",
+      "sha256": "9b0e2e6dcc26efe6fe82eb7cfbbba4bf385bf475beb3b0e71109352283fc73c4",
+      "bytes": 330
+    },
+    {
+      "path": "programs/uxd/src/state/controller.rs",
+      "git_blob": "2d87ba8cee5463c495af1ddc598f53a3de0f1cee",
+      "sha256": "18d8343359712ee158ca492f6f353e0ab7cfbb726413ee4ea7bb7937b11364d2",
+      "bytes": 6975
+    },
+    {
+      "path": "programs/uxd/src/state/credix_lp_depository.rs",
+      "git_blob": "c0ece461065656a94410700c7b79af5895ad2649",
+      "sha256": "01cb9e6553062088280086f1cedcf68129f45accb9d8359c258a80dcbde4b8d1",
+      "bytes": 5761
+    },
+    {
+      "path": "programs/uxd/src/state/identity_depository.rs",
+      "git_blob": "7d08c1492e09519b4641a265248c34373fcd7915",
+      "sha256": "03bd359a34dbe6fc1c0f81a9c4c5a6c3fb2002d1df095d9520c8d5d18e96c030",
+      "bytes": 2039
+    },
+    {
+      "path": "programs/uxd/src/state/mercurial_vault_depository.rs",
+      "git_blob": "b55deaeb384ac76907afb3ef94ad83fe6b92d818",
+      "sha256": "dc686034b1a5323fafa9205176443bfaaaf69c79801dccbd2a4dcd51425084ee",
+      "bytes": 5552
+    },
+    {
+      "path": "programs/uxd/src/state/mod.rs",
+      "git_blob": "13bf1426e4162837dfcc1f28a66858e05ad326d8",
+      "sha256": "212c275f91a577d021982c0998811283378943de7653fb8aea2b7e394dfa20c4",
+      "bytes": 243
+    },
+    {
+      "path": "programs/uxd/src/utils/calculate_amount_less_fees.rs",
+      "git_blob": "bb3c5e9112022e6eb59caab2fb38c728e94e8e87",
+      "sha256": "a47facf31a1135173d0e9d7dd40fac8060f368ed92605ae9314868e9bc937c23",
+      "bytes": 385
+    },
+    {
+      "path": "programs/uxd/src/utils/calculate_credix_lp_depository_target_amount.rs",
+      "git_blob": "05ba94e39301da5096cdac1c3b2b9fa050058865",
+      "sha256": "9f18681834043e716ddcffdc451079ec748b515b42b57e2e323d4bf7baf35b6b",
+      "bytes": 2007
+    },
+    {
+      "path": "programs/uxd/src/utils/calculate_depositories_mint_collateral_amount.rs",
+      "git_blob": "c6e773a60bf9266bc424ec502cfa497a9c678e9f",
+      "sha256": "10cfc28eff9b0a8e36b0ee6e3ec87dcadd52896dbdbd03cef8516f74b82187ac",
+      "bytes": 3370
+    },
+    {
+      "path": "programs/uxd/src/utils/calculate_depositories_redeemable_amount.rs",
+      "git_blob": "2bef7a8975aa0ff4f967b14ce462ee661ec0ca71",
+      "sha256": "14d45c0bd9d83004f7d71c50b017f130afce541bf90cf7fc625559ef69aa23b8",
+      "bytes": 8290
+    },
+    {
+      "path": "programs/uxd/src/utils/calculate_depositories_sum_value.rs",
+      "git_blob": "fcb6097bd5e4b891e2a6e45615e7c86c8547e93e",
+      "sha256": "3ec75a3060be7f740aef0b48dc44406b87f972f66e7e05b47fc16708b5e1440c",
+      "bytes": 657
+    },
+    {
+      "path": "programs/uxd/src/utils/calculate_depositories_target_redeemable_amount.rs",
+      "git_blob": "3961f37ef2b483d43b720f16b053aacbb0b00820",
+      "sha256": "9fb3ca15e6785b675f90cfe868c7aa18414917e8b1edca06bcca7f53693d7bd8",
+      "bytes": 6950
+    },
+    {
+      "path": "programs/uxd/src/utils/math/checked_add_u128_and_i128.rs",
+      "git_blob": "e28597c8828e858ff9309833099d00baf0a2cc46",
+      "sha256": "131c61ccf80384a31c7909203d6dbc343b659053bba0b6406e9938de75a2aa5a",
+      "bytes": 1142
+    },
+    {
+      "path": "programs/uxd/src/utils/math/compute_amount_fraction_ceil.rs",
+      "git_blob": "837df33eaa4797ff93d01e4c72d783d67f6e663e",
+      "sha256": "ff076cafdfaa1c85a01c61584483faf1c2eb6dfbbd70970043965be3a6da32ea",
+      "bytes": 1038
+    },
+    {
+      "path": "programs/uxd/src/utils/math/compute_amount_less_fraction_floor.rs",
+      "git_blob": "ea136b8ff33bea23cb66edb82abc9612c5ae76cc",
+      "sha256": "c855f4d6b02fa47ca3e645cd859e97168f27bd2fe82b295fae8efe6d9a6d2536",
+      "bytes": 959
+    },
+    {
+      "path": "programs/uxd/src/utils/math/compute_decrease.rs",
+      "git_blob": "5121c549ea0d2bbe016c4737872f1fd0f5b3e017",
+      "sha256": "6eb4e513c2534c1e1ebf6f9e844767f92ccfff3f31c5cbe706d15668809b8006",
+      "bytes": 191
+    },
+    {
+      "path": "programs/uxd/src/utils/math/compute_increase.rs",
+      "git_blob": "9d15bc155d001c033e1d7cef4b7381fddd17532b",
+      "sha256": "2a40d8eca23f5780d179fc16d36359ad9cd83567878e79a5a991a3c5403a4b5b",
+      "bytes": 191
+    },
+    {
+      "path": "programs/uxd/src/utils/math/compute_shares_amount_for_value_floor.rs",
+      "git_blob": "7d93dedb0cb4c5033755793098ad2769f4700e66",
+      "sha256": "f9e48564977a3de928c0c45300878ef06d00bdb089552df552e27e84e54a57d8",
+      "bytes": 934
+    },
+    {
+      "path": "programs/uxd/src/utils/math/compute_value_for_shares_amount_floor.rs",
+      "git_blob": "bdba47f0493739d7d1400a3260e9e4c012528ddf",
+      "sha256": "bda82dbe2f1d40779691f89092aa3cc243db3d26dddb58cb73c6e74d2e07c7ec",
+      "bytes": 939
+    },
+    {
+      "path": "programs/uxd/src/utils/math/compute_value_for_single_share_ceil.rs",
+      "git_blob": "c70ffba0f457517ffeb135006fe9a04ae17f1658",
+      "sha256": "cffa46f8b046e81361f4900b4c518f6259356f403975365539b349d9e23805e1",
+      "bytes": 676
+    },
+    {
+      "path": "programs/uxd/src/utils/math/is_within_range_inclusive.rs",
+      "git_blob": "75346bb2390f4e254967c22e7c2454475c21b56d",
+      "sha256": "922a7ad5d14d1e18d474e3dac64e9ccf726c81f105e836c09796386277ec9133",
+      "bytes": 224
+    },
+    {
+      "path": "programs/uxd/src/utils/math/mod.rs",
+      "git_blob": "891df9cbec7a75d0fe4b34d841bfdf1ce0125119",
+      "sha256": "57aa5484bac6d7f368adce156992bd21559203e7363d032920538d82e0d23040",
+      "bytes": 714
+    },
+    {
+      "path": "programs/uxd/src/utils/maths.rs",
+      "git_blob": "cedf27e61f69b26a9060db1cf150a9da4dd8d1de",
+      "sha256": "84b2d6be10152a788b323bc2c8646ad9e052038141b3aca9f5721c2e293d9a24",
+      "bytes": 11059
+    },
+    {
+      "path": "programs/uxd/src/utils/mod.rs",
+      "git_blob": "6ad7d3af4c335e3e6a5d92bf7ec3d54526e35d84",
+      "sha256": "d11947983fbac4b4e937f0246f09270e9e769adf2fcffc418e150c8e65129f6c",
+      "bytes": 902
+    },
+    {
+      "path": "programs/uxd/src/utils/validate_collateral_amount.rs",
+      "git_blob": "7fe3c3247ec7eeec8e615031f2c5923198e8edb1",
+      "sha256": "27123c89d0c4776c8d5c1567bcdf4276b8d91e6b1aff5d388d00be8400a2bb7d",
+      "bytes": 543
+    },
+    {
+      "path": "programs/uxd/src/utils/validate_collateral_mint_usdc.rs",
+      "git_blob": "15060cf2e87b4705300045faf2da10b1dc51cd29",
+      "sha256": "20cd2f89ceb0d2a9586a4b59592612bae53f8b8f3964c5b0a8271fb6e4d8cb7a",
+      "bytes": 1326
+    },
+    {
+      "path": "programs/uxd/src/utils/validate_redeemable_amount.rs",
+      "git_blob": "1f785d508dd9c528b874eb24f47bebec7bde2249",
+      "sha256": "2c632904533e4b3716f20f1cc9f598db94ed61be4a6370a73c9b913d2cb63d82",
+      "bytes": 543
+    }
+  ]
+}

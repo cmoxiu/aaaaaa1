@@ -1,0 +1,20 @@
+{
+  "chain": "Ethereum",
+  "chainId": 1,
+  "address": "0xEcb9bBb97BD3C23e8f176075EDB3c68B9a1869Ae",
+  "names": [
+    "frxeth / CurveLsdAmo"
+  ],
+  "references": [
+    "frxeth_addresses.mdx#L30"
+  ],
+  "role": "documented",
+  "path": "chains/Ethereum/0xecb9bbb97bd3c23e8f176075edb3c68b9a1869ae",
+  "files": 68,
+  "provider": "Sourcify",
+  "contract": "CurveLsdAmo",
+  "proxy": false,
+  "match": "exact_match",
+  "runtimeMatch": "exact_match",
+  "status": "address_source"
+}

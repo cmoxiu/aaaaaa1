@@ -1,0 +1,22 @@
+{
+  "chain": "Ethereum",
+  "chainId": 1,
+  "address": "0x76237BCfDbe8e06FB774663add96216961df4ff3",
+  "names": [
+    "frxusd / FXB 2026 Token",
+    "fxb / December 31, 2026"
+  ],
+  "references": [
+    "frxusd_addresses.mdx#L55",
+    "fxb_addresses.mdx#L24"
+  ],
+  "role": "documented",
+  "path": "chains/Ethereum/0x76237bcfdbe8e06fb774663add96216961df4ff3",
+  "files": 21,
+  "provider": "Sourcify",
+  "contract": "FXB",
+  "proxy": false,
+  "match": "exact_match",
+  "runtimeMatch": "exact_match",
+  "status": "address_source"
+}

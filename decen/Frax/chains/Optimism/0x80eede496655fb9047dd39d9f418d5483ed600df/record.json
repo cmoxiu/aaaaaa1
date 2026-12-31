@@ -1,0 +1,30 @@
+{
+  "chain": "Optimism",
+  "chainId": 10,
+  "address": "0x80Eede496655FB9047dd39d9f418d5483ED600df",
+  "names": [
+    "OFT / frxUSD",
+    "frxUSD"
+  ],
+  "references": [
+    "crosschain_addresses.mdx#L48",
+    "frxusd-frxusd-contracts.mdx#L28"
+  ],
+  "role": "documented",
+  "path": "chains/Optimism/0x80eede496655fb9047dd39d9f418d5483ed600df",
+  "files": 1,
+  "provider": "Sourcify",
+  "contract": "TransparentUpgradeableProxy",
+  "proxy": true,
+  "match": "match",
+  "runtimeMatch": "match",
+  "implementations": [
+    {
+      "address": "0xE7bFf72F843CC945a656e158696eb983dc1b3A66",
+      "basis": "Sourcify",
+      "files": 67,
+      "path": "chains/Optimism/0xe7bff72f843cc945a656e158696eb983dc1b3a66"
+    }
+  ],
+  "status": "proxy_and_implementation"
+}

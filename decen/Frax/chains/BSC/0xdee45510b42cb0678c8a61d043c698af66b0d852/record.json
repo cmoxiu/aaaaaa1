@@ -1,0 +1,20 @@
+{
+  "chain": "BSC",
+  "chainId": 56,
+  "address": "0xdee45510b42Cb0678C8A61D043C698aF66b0d852",
+  "names": [
+    "MintRedeemHop"
+  ],
+  "references": [
+    "stake.mdx#L53"
+  ],
+  "role": "documented",
+  "path": "chains/BSC/0xdee45510b42cb0678c8a61d043c698af66b0d852",
+  "files": 32,
+  "provider": "Sourcify",
+  "contract": "RemoteMintRedeemHop",
+  "proxy": false,
+  "match": "match",
+  "runtimeMatch": "match",
+  "status": "address_source"
+}

@@ -1,0 +1,21 @@
+{
+  "chain": "Robinhood",
+  "chainId": 4663,
+  "address": "0xb14B7F37ff0b2a2adbF90a0409A8fBFb32a8Eca6",
+  "names": [
+    "Implementation / OFT / WFRAX"
+  ],
+  "references": [],
+  "role": "implementation",
+  "implementationFor": [
+    "0x00000000E9CE0f293D1Ce552768b187eBA8a56D4"
+  ],
+  "path": "chains/Robinhood/0xb14b7f37ff0b2a2adbf90a0409a8fbfb32a8eca6",
+  "files": 62,
+  "provider": "Sourcify",
+  "contract": "WFRAXTokenOFTUpgradeable",
+  "proxy": false,
+  "match": "match",
+  "runtimeMatch": "match",
+  "status": "address_source"
+}

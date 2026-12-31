@@ -1,0 +1,28 @@
+{
+  "chain": "Ink",
+  "chainId": 57073,
+  "address": "0xcefA9C7FD4c9151D15019e7e3AEf1eB341e22b13",
+  "names": [
+    "Implementation / HopV2"
+  ],
+  "references": [],
+  "role": "implementation",
+  "implementationFor": [
+    "0x0000006D38568b00B457580b734e0076C62de659"
+  ],
+  "path": "chains/Ink/0xcefa9c7fd4c9151d15019e7e3aef1eb341e22b13",
+  "files": 0,
+  "referenceSource": "official-source/hop-v2/src/contracts/hop/RemoteHopV201.sol",
+  "status": "official_reference",
+  "releaseEvidence": [
+    {
+      "release": "Hop-2.0.2",
+      "role": "implementation",
+      "implementation": "0xcefa9c7fd4c9151d15019e7e3aef1eb341e22b13",
+      "path": "releases/Hop-2.0.2/chains/Ink/0xcefa9c7fd4c9151d15019e7e3aef1eb341e22b13",
+      "creation_match": true,
+      "receipt": "success",
+      "current_pointer_verified": false
+    }
+  ]
+}

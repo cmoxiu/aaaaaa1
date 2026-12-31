@@ -1,0 +1,20 @@
+{
+  "chain": "Polygon",
+  "chainId": 137,
+  "address": "0x5658e82E330e094627D9b362ed0E137eA06673C4",
+  "names": [
+    "MintRedeemHop"
+  ],
+  "references": [
+    "stake.mdx#L62"
+  ],
+  "role": "documented",
+  "path": "chains/Polygon/0x5658e82e330e094627d9b362ed0e137ea06673c4",
+  "files": 32,
+  "provider": "Sourcify",
+  "contract": "RemoteMintRedeemHop",
+  "proxy": false,
+  "match": "match",
+  "runtimeMatch": "match",
+  "status": "address_source"
+}

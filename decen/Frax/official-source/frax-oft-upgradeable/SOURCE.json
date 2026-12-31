@@ -1,0 +1,363 @@
+{
+  "repository": "https://github.com/FraxFinance/frax-oft-upgradeable",
+  "branch": "master",
+  "commit": "e9531acd21df724211455f20e049651670e6a70a",
+  "collected": "2026-12-31",
+  "deployment_match": "unverified",
+  "source_counts": {
+    "solidity": 26,
+    "rust": 20
+  },
+  "package_json_license": "MIT",
+  "per_source_file_license_markers": {
+    "UNLICENSED": 13,
+    "MIT": 3,
+    "no file-level SPDX": 30
+  },
+  "external_solidity_imports": [
+    "@fraxfinance/layerzero-v2-upgradeable/oapp/contracts/oft/OFTAdapterUpgradeable.sol",
+    "@fraxfinance/layerzero-v2-upgradeable/oapp/contracts/oft/OFTUpgradeable.sol",
+    "@fraxfinance/layerzero-v2-upgradeable/oapp/contracts/oft/interfaces/IOFT.sol",
+    "@layerzerolabs/lz-evm-protocol-v2/contracts/interfaces/ILayerZeroEndpointV2.sol",
+    "@openzeppelin/contracts-upgradeable/access/Ownable2StepUpgradeable.sol",
+    "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol",
+    "@openzeppelin/contracts-upgradeable/token/ERC20/ERC20Upgradeable.sol",
+    "@openzeppelin/contracts-upgradeable/utils/cryptography/ECDSAUpgradeable.sol",
+    "@openzeppelin/contracts/interfaces/IERC5267.sol",
+    "@openzeppelin/contracts/token/ERC20/IERC20.sol",
+    "@openzeppelin/contracts/token/ERC20/utils/SafeERC20.sol",
+    "@openzeppelin/contracts/utils/Counters.sol",
+    "@openzeppelin/contracts/utils/cryptography/SignatureChecker.sol",
+    "@openzeppelin/contracts/utils/structs/EnumerableSet.sol",
+    "@tempo/interfaces/ITIP20.sol",
+    "tempo-std/StdPrecompiles.sol",
+    "tempo-std/StdTokens.sol",
+    "tempo-std/interfaces/ITIP403Registry.sol"
+  ],
+  "upstream_files": [
+    {
+      "path": "Anchor.toml",
+      "bytes": 296,
+      "git_blob": "15026f62f572264ae0ee27b90f11adb543255977",
+      "sha256": "3531a5a64e545c14a20d470cb03265c6a70f9e0c92fbe48e316cd7a01d016262"
+    },
+    {
+      "path": "Cargo.lock",
+      "bytes": 67170,
+      "git_blob": "da79dc53b75a2c2c79475aa91422458b52c89338",
+      "sha256": "236754752eedd802cb5dde396693257a697b5b358f3768dc816714b325e83fbf"
+    },
+    {
+      "path": "Cargo.toml",
+      "bytes": 264,
+      "git_blob": "ae8c8729cacc301c09909822fbb14486ce995a2e",
+      "sha256": "51a512e163f65800b02d493c6a29d7be8e54fd025980567d1e0be44753221e30"
+    },
+    {
+      "path": "contracts/FraxOFTAdapterUpgradeable.sol",
+      "bytes": 3485,
+      "git_blob": "a59d8f0f77f9b26b9b9ebeceeaded9a9f43edbc7",
+      "sha256": "4eb870cb18b7901f2b9368dad99e812fcd7c5dd437ef4e6e0d48f943cc12178a"
+    },
+    {
+      "path": "contracts/FraxOFTMintableAdapterUpgradeable.sol",
+      "bytes": 4542,
+      "git_blob": "50abe00120c87bf8254efb5f9ce99ff8ac59efb1",
+      "sha256": "0042190dd54ed583a064ced94a202aad4459b7de308eb0011715f9966e950c91"
+    },
+    {
+      "path": "contracts/FraxOFTMintableAdapterUpgradeableTIP20.sol",
+      "bytes": 10380,
+      "git_blob": "0d357f84069aa9943e06ba09fd1d13046251fa5c",
+      "sha256": "59b95f51cc996eec208d514e680ffa58b559b64c7c9dcbeb9364ea4f65b5d32e"
+    },
+    {
+      "path": "contracts/FraxOFTUpgradeable.sol",
+      "bytes": 5730,
+      "git_blob": "44b89e75beb8303b26979f286c2d777357cd5e07",
+      "sha256": "880a6c74eb6918f200a4bca5782a43bdae1ac5caef721115e7857dcf303ebb45"
+    },
+    {
+      "path": "contracts/FraxOFTUpgradeableTempo.sol",
+      "bytes": 5721,
+      "git_blob": "a0b1ba68c7287589f3354ffd743cb34c489d665a",
+      "sha256": "fb66f95b94bc8b5448dadab138c2ce0c9f419ac30d3e1db539f5a2945efc2f03"
+    },
+    {
+      "path": "contracts/WFRAXTokenOFTUpgradeable.sol",
+      "bytes": 5240,
+      "git_blob": "2961fb8fa94bb33b92ac2f6438f79f9b593094b3",
+      "sha256": "bdf4e1e6c87fb0053a5b16bf3255581ec401a04e4024a7edcebf15196d713715"
+    },
+    {
+      "path": "contracts/base/TempoAltTokenBase.sol",
+      "bytes": 8935,
+      "git_blob": "b3490c61db481930fcec7afe62fdf42ea47b9b14",
+      "sha256": "0cc196d1d31b1d8b96627c4f5f5691f70730667cb30aaa28d89d7f63fbe167e2"
+    },
+    {
+      "path": "contracts/frxUsd/FrxUSDOFTUpgradeable.sol",
+      "bytes": 9656,
+      "git_blob": "3b0e941764bda6d4bddc27b70ff9b4bca2d42ec5",
+      "sha256": "e4560c35bf77577d51a5a566442521eef21e216e5c34bc6f8ce00fc6d6081514"
+    },
+    {
+      "path": "contracts/frxUsd/FrxUSDPolicyAdminTempo.sol",
+      "bytes": 11209,
+      "git_blob": "a0350167007a33f9ac753cae295d8a097c7c84f7",
+      "sha256": "6451b810f1d2369dcb8a7a09d8add13e8c098171da817c11aa733c3b9e4947fb"
+    },
+    {
+      "path": "contracts/frxUsd/SFrxUSDOFTUpgradeable.sol",
+      "bytes": 5254,
+      "git_blob": "3dd085842232911b59743636617820c3c476ad7e",
+      "sha256": "d1d0fe4b273905e7f13daaff2a186eae2b168dbd486cbdafac13aa3a3101898f"
+    },
+    {
+      "path": "contracts/interfaces/vendor/layerzero/ILZEndpointDollar.sol",
+      "bytes": 1745,
+      "git_blob": "bb069584d7b241f523fdc8607f7540a9231ac209",
+      "sha256": "94f19e72518d830f0ab5352626964c52a36847cd33622e278db9196f620e442b"
+    },
+    {
+      "path": "contracts/libraries/EIP3009Lib.sol",
+      "bytes": 7283,
+      "git_blob": "2469bebd18682adfa24cab9e9dd8912ea0490629",
+      "sha256": "bc9f6aaaf7f80eb128d944cd931c03b84b7ba7c19ba4611ed51e4f7a0efa46f7"
+    },
+    {
+      "path": "contracts/libraries/EIP712Lib.sol",
+      "bytes": 2902,
+      "git_blob": "b8474bfd86214e435252c15ed1c4b033725eaec3",
+      "sha256": "e15700dea3360d01c539714302efeddf96d9db4615e04df337acc01c65f8a1d0"
+    },
+    {
+      "path": "contracts/libraries/FreezeThawLib.sol",
+      "bytes": 2891,
+      "git_blob": "a033564a9eab966408a06a88c864fe7173291869",
+      "sha256": "ebe997fc2dbb8a613a711cffbf2e473deaead2c1ee71dce640a9c322289b5781"
+    },
+    {
+      "path": "contracts/libraries/PauseLib.sol",
+      "bytes": 1034,
+      "git_blob": "0d2119ba6cae65cb59d835a4fbfe2d2b7bee4333",
+      "sha256": "2eefacc46e96d36169970d2175dbd8fd50f4c375f2290c6444f969f5f9e42e59"
+    },
+    {
+      "path": "contracts/libraries/PermitLib.sol",
+      "bytes": 4574,
+      "git_blob": "37867c857951defd1c48410d7aac8c1a38f71a88",
+      "sha256": "8fcc2a022442a7821799bf9c03fb2fa521b28817b838db5b13aa1b77e29f5072"
+    },
+    {
+      "path": "contracts/libraries/RateLimiterLib.sol",
+      "bytes": 15266,
+      "git_blob": "c065a23055b6ffcd7c20060d85cfc4b98cf25bfa",
+      "sha256": "2a2ef0af5b35e90e549bbc05c6691bb5b92d1897658258a82af2b0607c70da6a"
+    },
+    {
+      "path": "contracts/libraries/TempoAltTokenLib.sol",
+      "bytes": 7522,
+      "git_blob": "534c946f69adb169e9336f3ceb56223d90e3074e",
+      "sha256": "5c7defd42d6e4d72912e11c411956ab71bd2097ab3584088b3751823f06058db"
+    },
+    {
+      "path": "contracts/modules/EIP3009Module.sol",
+      "bytes": 11426,
+      "git_blob": "b29c463c1d6ca74e29fb4cb12d9b1c0b6db1dba6",
+      "sha256": "b3a20cf4affad06ae5ccb75e74f1ac2d453b9ba0c0405b4f4052cccd62803ac2"
+    },
+    {
+      "path": "contracts/modules/FreezeThawModule.sol",
+      "bytes": 4923,
+      "git_blob": "a8500ce33465d8737f556e04084d182ab234e006",
+      "sha256": "6c10beeb59b8ada3a9840458e9fdc6c78134840856ecc9e16d062a44f0fb4675"
+    },
+    {
+      "path": "contracts/modules/PauseModule.sol",
+      "bytes": 1421,
+      "git_blob": "c6f7e3738da9565badbc32cde5f7a57300e364b9",
+      "sha256": "83924ce1ab9816f98986272f1f0d65e8328f0442e956052751208912e60cccca"
+    },
+    {
+      "path": "contracts/modules/PermitModule.sol",
+      "bytes": 2985,
+      "git_blob": "179d1dba728b0aea3aed86290dec5d4cb47d4e4a",
+      "sha256": "82d773dad1da8a9949e25f28b0595e93aa27f4dcd6ec0438a29c06232927807b"
+    },
+    {
+      "path": "contracts/modules/RateLimiterModule.sol",
+      "bytes": 6369,
+      "git_blob": "81882b929f39d71e72218e367b6db55a37a55e27",
+      "sha256": "79f28c6d649a2c627090ee912ddf404c5e14a2f18b6b6acdfcbd70aebe94e267"
+    },
+    {
+      "path": "contracts/modules/SupplyTrackingModule.sol",
+      "bytes": 7701,
+      "git_blob": "e36e176c563daae21f71e00c2374f3179c070920",
+      "sha256": "da3c20be0157812d95cb224c1060a5d607e16c78b149d1cb7897ca69882bd6aa"
+    },
+    {
+      "path": "contracts/modules/signatureModule/EIP712Upgradeable.sol",
+      "bytes": 8733,
+      "git_blob": "6e95ecb9963ca25aa55d78b4a480d936dfc7d30a",
+      "sha256": "cbb6b5faccd184a9ab6c7229ebc3b0ea9f003d63c2fb4245580cbcebaeb76635"
+    },
+    {
+      "path": "contracts/modules/signatureModule/SignatureModule.sol",
+      "bytes": 802,
+      "git_blob": "04539b97a92333da3a3d975a776e4e505e87f543",
+      "sha256": "780d7af3f0419d6d7bcef5b4fefdf48ed593653dec788e59eeb55c52c17f3fea"
+    },
+    {
+      "path": "foundry.toml",
+      "bytes": 2515,
+      "git_blob": "52bcc998da0656215a9adbbd4616ae3fef188dc9",
+      "sha256": "1a2cca978dd7187dbb2f18dabab4fce96a2ba181abdfe2646be9b2830e7e057d"
+    },
+    {
+      "path": "package.json",
+      "bytes": 7431,
+      "git_blob": "3e2077f568861c8fe48081ba6e3189e828f6aa89",
+      "sha256": "75ccd1708000e2fbdfc088cb52a57ef3a1175b663274acfd271eee170f710674"
+    },
+    {
+      "path": "programs/oft/Cargo.toml",
+      "bytes": 695,
+      "git_blob": "457f6ac548cde2c22e0bab6d9f6f25cd50668cf4",
+      "sha256": "2eb7a60189ebf9397f10af2f735c70290d01019b09cf44524d735733270e1b81"
+    },
+    {
+      "path": "programs/oft/Xargo.toml",
+      "bytes": 62,
+      "git_blob": "475fb71ed15ac290627b732b78c87efc41c8026d",
+      "sha256": "815f2dfb6197712a703a8e1f75b03c6991721e9eb7c40dfaec8b0b49da4aa629"
+    },
+    {
+      "path": "programs/oft/build.rs",
+      "bytes": 65,
+      "git_blob": "8859933ee31917ef59d338181a78c04823575038",
+      "sha256": "df7dd135cec80fef004465b9a43058c28184441e73f593671d07168f353f2ce6"
+    },
+    {
+      "path": "programs/oft/src/compose_msg_codec.rs",
+      "bytes": 1581,
+      "git_blob": "7716b373259d8561507fb0d5071c013bfeac2721",
+      "sha256": "8e77d0460f36faa766bd8ec0b3b5f4d890dc66f25a52107a1aa138c603c66658"
+    },
+    {
+      "path": "programs/oft/src/errors.rs",
+      "bytes": 254,
+      "git_blob": "92d764507b7abdd27fbf885f72033cae671a48d5",
+      "sha256": "db1e39b6288722ec966fc74b4fdb2ed384ddbeaf9051b158a1a653d091a8546a"
+    },
+    {
+      "path": "programs/oft/src/events.rs",
+      "bytes": 313,
+      "git_blob": "367df4572fcdd5260c6e5811e3b572079aa1a92c",
+      "sha256": "e9749389b51e1e13bdc315180077dafd6b8255a2410090a8ccc837e4253fdd1e"
+    },
+    {
+      "path": "programs/oft/src/instructions/init_oft.rs",
+      "bytes": 3203,
+      "git_blob": "95ba9966f7e61f61b053a824275f91c5235f82b6",
+      "sha256": "f46bd3b9c7ab6cc47c60e4b52a05230be2ab5e6a34d37216b843903939b93ec4"
+    },
+    {
+      "path": "programs/oft/src/instructions/lz_receive.rs",
+      "bytes": 7078,
+      "git_blob": "2059d7adfbc3eb974ec7043e79c62ab743460dae",
+      "sha256": "77bdd00c70467b53564a202056a1c62b9901b86c67769f0a97a6b274eebae28f"
+    },
+    {
+      "path": "programs/oft/src/instructions/lz_receive_types.rs",
+      "bytes": 5316,
+      "git_blob": "a63ee61334aac70f3baefdebee147c885348b81c",
+      "sha256": "c7d7c1400991102830d9b8f16100f3aef5c8406ca0e518efcc23899fc7e73539"
+    },
+    {
+      "path": "programs/oft/src/instructions/mod.rs",
+      "bytes": 445,
+      "git_blob": "7030177db410c9cee0e0c5c9a2cfddf8b75ce8e7",
+      "sha256": "15220488e0269d3b48919ef274bc23b7f3ca7edde20a6b6da60d0976380bbd29"
+    },
+    {
+      "path": "programs/oft/src/instructions/quote_oft.rs",
+      "bytes": 2841,
+      "git_blob": "aba5707a7352b2d336a01e2b10eaafde23273e1f",
+      "sha256": "5a6b39fcd4c83eb5bd42a30b9a34a63cbcc6e5e033ce565ac6e9a7471a0032f4"
+    },
+    {
+      "path": "programs/oft/src/instructions/quote_send.rs",
+      "bytes": 7286,
+      "git_blob": "efedefb9b4324441f158c9dec4a65e5bed1853be",
+      "sha256": "e0a3395f750606ece0c54977f0af73bb56278371d7fed61cf424df0fd1552bb4"
+    },
+    {
+      "path": "programs/oft/src/instructions/send.rs",
+      "bytes": 6225,
+      "git_blob": "4a839ca189d553a46f9927f71a41b8bb66479169",
+      "sha256": "45c317be0c6804fac279dec2af02efc3eba9dbde4ada980e32f660970ff0a2b4"
+    },
+    {
+      "path": "programs/oft/src/instructions/set_oft_config.rs",
+      "bytes": 2124,
+      "git_blob": "d554a69abfa0f08ed8fc804c61763f94c05601b0",
+      "sha256": "6cbeb99ae82719f073ffc62082014c4962c668dc55a6992dcc184ac322e020df"
+    },
+    {
+      "path": "programs/oft/src/instructions/set_pause.rs",
+      "bytes": 932,
+      "git_blob": "dfac3a113a2eb5dc019546b5ec98571a1cb4ca74",
+      "sha256": "2a5ac97fecaf72cf04f60819659ae8a503afe5987e3355c239b8a05728dc8c52"
+    },
+    {
+      "path": "programs/oft/src/instructions/set_peer_config.rs",
+      "bytes": 3402,
+      "git_blob": "d4d4ee58cd24f206ff63112d59261f3de3150643",
+      "sha256": "e37004d75bdfac5a9c68f871aa820647b5a6d098f86dc64f5859a83a2cbc9406"
+    },
+    {
+      "path": "programs/oft/src/instructions/withdraw_fee.rs",
+      "bytes": 2217,
+      "git_blob": "762c46ae6303ab5b098c0be57983f02e79ca3d3d",
+      "sha256": "4bfaacc5ef2700182db3bd4d2f2b02caf919497cc56c944fcd889a57727feaa9"
+    },
+    {
+      "path": "programs/oft/src/lib.rs",
+      "bytes": 2760,
+      "git_blob": "eaa78d5be8fca4f68853019552f940178fd0db0d",
+      "sha256": "b856c4e2dd9622f533717e4cce775c46b748ccbebda2ea49f5086fb3038c1f1a"
+    },
+    {
+      "path": "programs/oft/src/msg_codec.rs",
+      "bytes": 1369,
+      "git_blob": "47771d59008d046cd4f8dfe669fedeb23bf8a1be",
+      "sha256": "54f1ffb19c1b8abaaf5d7db8b4838a9b77b17b1d5e5bfabbce52e73b4842f0fc"
+    },
+    {
+      "path": "programs/oft/src/state/mod.rs",
+      "bytes": 75,
+      "git_blob": "66db5699ba3d7265f2ef087a03d9de5d8d20b9d9",
+      "sha256": "e5b5961946aaac3df841f61eee3a7fd36be4288383acd95af44243498c98d932"
+    },
+    {
+      "path": "programs/oft/src/state/oft.rs",
+      "bytes": 1216,
+      "git_blob": "6cb97b5da50c0213b71d2a6346fe70fb6c1c0f86",
+      "sha256": "74daaa44d90f1d55156d3bbe2917be146742338fe3eb53e2a9e12148f1c85fb0"
+    },
+    {
+      "path": "programs/oft/src/state/peer_config.rs",
+      "bytes": 2883,
+      "git_blob": "2a64340874459b6449abda2b6afb07c338a77eca",
+      "sha256": "b4e9939582a83d90dc59041d6f66545fb21346594791ccb43a799f62c870bbda"
+    },
+    {
+      "path": "rust-toolchain.toml",
+      "bytes": 31,
+      "git_blob": "7897a24d1a1be7ab66017a2f594c751515b46d08",
+      "sha256": "29bf88612a8a774ce9551d52022b5743b53447bd2674312a43e3f3d988f271d6"
+    }
+  ]
+}

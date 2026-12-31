@@ -1,0 +1,50 @@
+{
+  "group": "OFT-1.2.0",
+  "chain": "BSC",
+  "chainId": 56,
+  "implementation": "0xe7bff72f843cc945a656e158696eb983dc1b3a66",
+  "contract": "FrxUSDOFTUpgradeable",
+  "build": "OFT-1.2.0/FrxUSDOFTUpgradeable",
+  "entry": "releases/OFT-1.2.0/sources/contracts/frxUsd/FrxUSDOFTUpgradeable.sol",
+  "path": "releases/OFT-1.2.0/chains/BSC/0xe7bff72f843cc945a656e158696eb983dc1b3a66",
+  "targets": [
+    {
+      "key": "56-0x80eede496655fb9047dd39d9f418d5483ed600df",
+      "proxy": "0x80Eede496655FB9047dd39d9f418d5483ED600df",
+      "existing_basis": "Sourcify",
+      "pin_file": "scripts/ops/V120/implementations/56.json",
+      "pin_positions": [
+        3
+      ],
+      "batch_file": "scripts/ops/V120/destinations/txs/UpgradeV120-56.json",
+      "batch_index": 3,
+      "activation_confirmed": false
+    }
+  ],
+  "creation": {
+    "build": "OFT-1.2.0/FrxUSDOFTUpgradeable",
+    "address": "0xe7bff72f843cc945a656e158696eb983dc1b3a66",
+    "source": "broadcast/UpgradeV120Destination.s.sol/56/run-latest.json",
+    "commit_field": "b32cf29c",
+    "transaction_index": 8,
+    "transaction_hash": "0x61779eaf2d7f084d4761721e69e4923379e6f0dff9e4677bc5e1a017f1c3f356",
+    "creation_type": "CREATE",
+    "prefix_bytes": 0,
+    "constructor_arguments_hex": "0000000000000000000000001a44076050125825900e736c501f859c50fe728c",
+    "libraries": {
+      "contracts/libraries/EIP3009Lib.sol:EIP3009Lib": "1539635f803c448b7fbeebe09dd94e17c33fae8e",
+      "contracts/libraries/EIP712Lib.sol:EIP712Lib": "7ea2f53bbd489ebc0195f3edb99ac4a87083ff55",
+      "contracts/libraries/FreezeThawLib.sol:FreezeThawLib": "5f835ce8434c852a4063e419951143987650930a",
+      "contracts/libraries/PauseLib.sol:PauseLib": "b0140dba52403ada53a1aa2efb52fc185fcc2092",
+      "contracts/libraries/PermitLib.sol:PermitLib": "24b8d15113493aed8f556df3d4ecc3842d3b39f8",
+      "contracts/libraries/RateLimiterLib.sol:RateLimiterLib": "3612e32988ca4db94b562d6341ce28f1299393f0"
+    },
+    "input_sha256": "e241531fcbb3c4e61c9cd10b1c8ab3bbee022bc2886ff4446fdac29a9f9ac7a5",
+    "creation_code_sha256": "5dc8392f277585f55574672cd4c7f8b243f5d2bc25993b35e9f1b74198eb1d4f",
+    "receipt": "success",
+    "block": 129852641,
+    "comparison": "exact_creation_input"
+  },
+  "detail": "official_pin_and_upgrade_batch",
+  "current_pointer_verified": false
+}

@@ -1,0 +1,19 @@
+{
+  "chain": "Fraxtal",
+  "chainId": 252,
+  "address": "0xfcc0d376af4c6a7ee966b14c810b772391e92153",
+  "role": "historical_documentation_only",
+  "path": "chains/Fraxtal/0xfcc0d376af4c6a7ee966b14c810b772391e92153",
+  "record": "versions/Fraxtal/historical/0xfcc0d376af4c6a7ee966b14c810b772391e92153/record.json",
+  "releases": [],
+  "original_source": "versions/Fraxtal/v1-6910116b/src/contracts/FXB.sol",
+  "documented_for": [
+    "0xacA9A33698cF96413A40A4eB9E87906ff40fC6CA",
+    "0x6c9f4E6089c8890AfEE2bcBA364C2712f88fA818",
+    "0xF1e2b576aF4C6a7eE966b14C810b772391e92153",
+    "0xc38173D34afaEA88Bc482813B3CD267bc8A1EA83"
+  ],
+  "current_pointer_verified": false,
+  "bytecode_match": null,
+  "note": "官方说明记载的硬分叉后共用历史实现。1.1.0 是该说明指明的原版参考，未取得证明该地址代码一致的材料。"
+}

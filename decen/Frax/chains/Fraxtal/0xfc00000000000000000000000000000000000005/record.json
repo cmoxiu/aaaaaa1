@@ -1,0 +1,41 @@
+{
+  "chain": "Fraxtal",
+  "chainId": 252,
+  "address": "0xFC00000000000000000000000000000000000005",
+  "names": [
+    "frxeth / sfrxETH",
+    "sfrxETH"
+  ],
+  "references": [
+    "frxeth_addresses.mdx#L22",
+    "frax-tokens.mdx#L16"
+  ],
+  "role": "documented",
+  "path": "chains/Fraxtal/0xfc00000000000000000000000000000000000005",
+  "files": 10,
+  "provider": "Archived Fraxscan",
+  "contract": "TransparentUpgradeableProxy",
+  "proxy": true,
+  "match": null,
+  "runtimeMatch": null,
+  "referenceSource": "official-source/frax-tokens/src/contracts/fraxtal/sfrxETH/SfrxETH.sol",
+  "note": "有历史代理壳和仓库参考，未确认实现地址。",
+  "status": "official_reference",
+  "versionEvidence": {
+    "chain": "Fraxtal",
+    "chainId": 252,
+    "address": "0xFC00000000000000000000000000000000000005",
+    "names": [
+      "frxeth / sfrxETH",
+      "sfrxETH"
+    ],
+    "record": "chains/Fraxtal/0xfc00000000000000000000000000000000000005/record.json",
+    "original_reference": "official-source/frax-tokens/src/contracts/fraxtal/sfrxETH/SfrxETH.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "result": "reference",
+    "assessment": "有历史代理壳和仓库参考，未确认实现地址",
+    "reference": "official-source/frax-tokens/src/contracts/fraxtal/sfrxETH/SfrxETH.sol",
+    "qualification": ""
+  }
+}

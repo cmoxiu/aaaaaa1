@@ -1,0 +1,41 @@
+{
+  "chain": "Fraxtal",
+  "chainId": 252,
+  "address": "0x96A394058E2b84A89bac9667B19661Ed003cF5D4",
+  "names": [
+    "Lockbox / frxUSD"
+  ],
+  "references": [
+    "crosschain_addresses.mdx#L96"
+  ],
+  "role": "documented",
+  "path": "chains/Fraxtal/0x96a394058e2b84a89bac9667b19661ed003cf5d4",
+  "files": 9,
+  "provider": "Sourcify",
+  "contract": "TransparentUpgradeableProxy",
+  "proxy": true,
+  "match": "exact_match",
+  "runtimeMatch": "exact_match",
+  "implementations": [
+    {
+      "address": "0xEE5CAD1F02CF1cb5507C363077D0238B5fe71232",
+      "basis": "Sourcify",
+      "files": 0,
+      "path": "chains/Fraxtal/0xee5cad1f02cf1cb5507c363077d0238b5fe71232"
+    }
+  ],
+  "referenceSource": "official-source/frax-oft-upgradeable/contracts/FraxOFTMintableAdapterUpgradeable.sol",
+  "note": "另存官方发布资料，见 releaseEvidence。实现创建与代理升级分开核实，未独立确认当前指向。",
+  "status": "official_reference",
+  "releaseEvidence": [
+    {
+      "release": "OFT-1.2.0",
+      "role": "subject",
+      "implementation": "0xee5cad1f02cf1cb5507c363077d0238b5fe71232",
+      "path": "releases/OFT-1.2.0/chains/Fraxtal/0xee5cad1f02cf1cb5507c363077d0238b5fe71232",
+      "creation_match": true,
+      "receipt": "success",
+      "current_pointer_verified": false
+    }
+  ]
+}

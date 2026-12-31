@@ -1,0 +1,28 @@
+{
+  "chain": "Fraxtal",
+  "chainId": 252,
+  "address": "0xEE5CAD1F02CF1cb5507C363077D0238B5fe71232",
+  "names": [
+    "Implementation / Lockbox / frxUSD"
+  ],
+  "references": [],
+  "role": "implementation",
+  "implementationFor": [
+    "0x96A394058E2b84A89bac9667B19661Ed003cF5D4"
+  ],
+  "path": "chains/Fraxtal/0xee5cad1f02cf1cb5507c363077d0238b5fe71232",
+  "files": 0,
+  "referenceSource": "official-source/frax-oft-upgradeable/contracts/FraxOFTMintableAdapterUpgradeable.sol",
+  "status": "official_reference",
+  "releaseEvidence": [
+    {
+      "release": "OFT-1.2.0",
+      "role": "implementation",
+      "implementation": "0xee5cad1f02cf1cb5507c363077d0238b5fe71232",
+      "path": "releases/OFT-1.2.0/chains/Fraxtal/0xee5cad1f02cf1cb5507c363077d0238b5fe71232",
+      "creation_match": true,
+      "receipt": "success",
+      "current_pointer_verified": false
+    }
+  ]
+}

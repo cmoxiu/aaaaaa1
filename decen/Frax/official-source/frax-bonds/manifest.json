@@ -1,0 +1,71 @@
+{
+  "repository": "https://github.com/FraxFinance/frax-bonds",
+  "commit": "4ef235e68c8277ad3dbc676762fffe663c9896fc",
+  "branch": "master",
+  "version_note": "官方债券仓库 master 快照。依据源码的 version()，FXB、FXBFactory 均为 2.0.0，SlippageAuction 为 1.0.1，SlippageAuctionFactory 为 1.0.0。含工厂直接引用的 FraxBeacon 和 FraxBeaconProxy。仓库 README 提到的历史部署提交与当前快照应分开看待。",
+  "verified_against_deployment": false,
+  "files": [
+    {
+      "file": "src/contracts/SlippageAuctionFactory.sol",
+      "sha256": "41bd4a689508cf4bb3546d2a45a0e83d95908c57769a896f58d4dca4c39081bd",
+      "spdx": "ISC",
+      "url": "https://github.com/FraxFinance/frax-bonds/blob/4ef235e68c8277ad3dbc676762fffe663c9896fc/src/contracts/SlippageAuctionFactory.sol"
+    },
+    {
+      "file": "src/contracts/SlippageAuction.sol",
+      "sha256": "226073366a4e841826cac33032cdba830d9c4a8670a7d2bfd2d6d06e210306dd",
+      "spdx": "ISC",
+      "url": "https://github.com/FraxFinance/frax-bonds/blob/4ef235e68c8277ad3dbc676762fffe663c9896fc/src/contracts/SlippageAuction.sol"
+    },
+    {
+      "file": "src/contracts/interfaces/IUniswapV2Callee.sol",
+      "sha256": "f93250efc0be50036b54f67e27840e2524997faf9611d841e0f24911fd2e682e",
+      "spdx": "ISC",
+      "url": "https://github.com/FraxFinance/frax-bonds/blob/4ef235e68c8277ad3dbc676762fffe663c9896fc/src/contracts/interfaces/IUniswapV2Callee.sol"
+    },
+    {
+      "file": "src/contracts/FXB.sol",
+      "sha256": "7c70bb0632a309a9eb4e5a81940d084a88d2302984a4a8795b4b21420516c7a1",
+      "spdx": null,
+      "url": "https://github.com/FraxFinance/frax-bonds/blob/4ef235e68c8277ad3dbc676762fffe663c9896fc/src/contracts/FXB.sol"
+    },
+    {
+      "file": "src/contracts/FXBFactory.sol",
+      "sha256": "f9b8553c50b6f184c728e87094493eebdfbba984c0393b287ce00c4e523fff84",
+      "spdx": "ISC",
+      "url": "https://github.com/FraxFinance/frax-bonds/blob/4ef235e68c8277ad3dbc676762fffe663c9896fc/src/contracts/FXBFactory.sol"
+    },
+    {
+      "file": "src/contracts/FraxBeaconProxy.sol",
+      "sha256": "e858280a7436a1eb861857eb6a9d4732402ef8e8b1cef4cf30a60de4e55fed67",
+      "spdx": null,
+      "url": "https://github.com/FraxFinance/frax-bonds/blob/4ef235e68c8277ad3dbc676762fffe663c9896fc/src/contracts/FraxBeaconProxy.sol"
+    },
+    {
+      "file": "src/contracts/FraxBeacon.sol",
+      "sha256": "f700881cb713c2d454c0e28f816d81af25e582bf134677d41667674ee6cab4d0",
+      "spdx": "AGPL-3.0-only",
+      "url": "https://github.com/FraxFinance/frax-bonds/blob/4ef235e68c8277ad3dbc676762fffe663c9896fc/src/contracts/FraxBeacon.sol"
+    },
+    {
+      "file": "src/contracts/utils/BokkyPooBahsDateTimeLibrary.sol",
+      "sha256": "7fa3833b4ee6d6e3471db0566c52bfc067b99dd4da0bea60fd27ed3b6beaef30",
+      "spdx": "MIT",
+      "url": "https://github.com/FraxFinance/frax-bonds/blob/4ef235e68c8277ad3dbc676762fffe663c9896fc/src/contracts/utils/BokkyPooBahsDateTimeLibrary.sol"
+    }
+  ],
+  "external_imports": [
+    "@openzeppelin/contracts-upgradeable/access/Ownable2StepUpgradeable.sol",
+    "@openzeppelin/contracts-upgradeable/token/ERC20/ERC20Upgradeable.sol",
+    "@openzeppelin/contracts-upgradeable/token/ERC20/extensions/ERC20PermitUpgradeable.sol",
+    "@openzeppelin/contracts/access/Ownable.sol",
+    "@openzeppelin/contracts/access/Ownable2Step.sol",
+    "@openzeppelin/contracts/proxy/beacon/BeaconProxy.sol",
+    "@openzeppelin/contracts/proxy/beacon/IBeacon.sol",
+    "@openzeppelin/contracts/token/ERC20/ERC20.sol",
+    "@openzeppelin/contracts/token/ERC20/utils/SafeERC20.sol",
+    "@openzeppelin/contracts/utils/ReentrancyGuard.sol",
+    "@openzeppelin/contracts/utils/Strings.sol",
+    "frax-std/access-control/v2/Timelock2Step.sol"
+  ]
+}

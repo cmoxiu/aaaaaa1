@@ -1,0 +1,20 @@
+{
+  "chain": "Base",
+  "chainId": 8453,
+  "address": "0x73382eb28F35d80Df8C3fe04A3EED71b1aFce5dE",
+  "names": [
+    "MintRedeemHop"
+  ],
+  "references": [
+    "stake.mdx#L52"
+  ],
+  "role": "documented",
+  "path": "chains/Base/0x73382eb28f35d80df8c3fe04a3eed71b1afce5de",
+  "files": 32,
+  "provider": "Sourcify",
+  "contract": "RemoteMintRedeemHop",
+  "proxy": false,
+  "match": "match",
+  "runtimeMatch": "match",
+  "status": "address_source"
+}

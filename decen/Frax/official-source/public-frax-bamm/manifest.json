@@ -1,0 +1,112 @@
+{
+  "repository": "https://github.com/FraxFinance/public-frax-bamm",
+  "commit": "24118b75edc5377dee23c53ae419405287b92295",
+  "branch": "main",
+  "version_note": "官方 BAMM 仓库 main 快照。按 BAMM 文档中的厂合约、预言机、可变利率及其直接使用的 BAMM 实现收录。原仓库提供 LICENSE.txt，单文件另有 SPDX 声明。",
+  "verified_against_deployment": false,
+  "files": [
+    {
+      "file": "src/contracts/VariableInterestRate.sol",
+      "sha256": "b251cbdb768aac4bbbb8d380204d3c222dfe94cbb41a919dd94900967ada0fe5",
+      "spdx": "ISC",
+      "url": "https://github.com/FraxFinance/public-frax-bamm/blob/24118b75edc5377dee23c53ae419405287b92295/src/contracts/VariableInterestRate.sol"
+    },
+    {
+      "file": "src/contracts/interfaces/IVariableInterestRate.sol",
+      "sha256": "46c1065935b32c0322cd2365ee8c00a14f309f946a4a484b378bef7d2e9958c0",
+      "spdx": "ISC",
+      "url": "https://github.com/FraxFinance/public-frax-bamm/blob/24118b75edc5377dee23c53ae419405287b92295/src/contracts/interfaces/IVariableInterestRate.sol"
+    },
+    {
+      "file": "src/contracts/FraxswapOracle.sol",
+      "sha256": "b30e01d3c2230bc22533a9d7f0bf94f27731baddea9ddf5d5a7a7c99143f3d25",
+      "spdx": "BUSL-1.1",
+      "url": "https://github.com/FraxFinance/public-frax-bamm/blob/24118b75edc5377dee23c53ae419405287b92295/src/contracts/FraxswapOracle.sol"
+    },
+    {
+      "file": "src/contracts/interfaces/IFraxswapOracle.sol",
+      "sha256": "9ac73cbf4dcf65b7f9efb0d7f812fd1e739fea310cac59d3fc8e57c867931ae2",
+      "spdx": null,
+      "url": "https://github.com/FraxFinance/public-frax-bamm/blob/24118b75edc5377dee23c53ae419405287b92295/src/contracts/interfaces/IFraxswapOracle.sol"
+    },
+    {
+      "file": "src/contracts/libraries/UQ112x112.sol",
+      "sha256": "6d35679fe00f2e2675c957dc1cfaba5675eb3b4e58601f08cd1fd3581456cc71",
+      "spdx": null,
+      "url": "https://github.com/FraxFinance/public-frax-bamm/blob/24118b75edc5377dee23c53ae419405287b92295/src/contracts/libraries/UQ112x112.sol"
+    },
+    {
+      "file": "src/contracts/libraries/FixedPoint.sol",
+      "sha256": "fb29128e6d476b2e48315397a3b428b36f03959a24dfea21d1271335195e64a6",
+      "spdx": "GPL-3.0-or-later",
+      "url": "https://github.com/FraxFinance/public-frax-bamm/blob/24118b75edc5377dee23c53ae419405287b92295/src/contracts/libraries/FixedPoint.sol"
+    },
+    {
+      "file": "src/contracts/libraries/BitMath.sol",
+      "sha256": "95303a0b2c315ae7d3925c2473bd9582848313b9b25f38f8db78f1f533ae7561",
+      "spdx": "GPL-3.0-or-later",
+      "url": "https://github.com/FraxFinance/public-frax-bamm/blob/24118b75edc5377dee23c53ae419405287b92295/src/contracts/libraries/BitMath.sol"
+    },
+    {
+      "file": "src/contracts/libraries/FullMath.sol",
+      "sha256": "47742da5bceef888f8646228c22c0a589947714d8ceb4afae768bc49c60c3c0e",
+      "spdx": "MIT",
+      "url": "https://github.com/FraxFinance/public-frax-bamm/blob/24118b75edc5377dee23c53ae419405287b92295/src/contracts/libraries/FullMath.sol"
+    },
+    {
+      "file": "src/contracts/BAMM.sol",
+      "sha256": "653db9a314afa8c55ea7094efabf4b88b06085f47a911ddbd932914260fab6a2",
+      "spdx": "BUSL-1.1",
+      "url": "https://github.com/FraxFinance/public-frax-bamm/blob/24118b75edc5377dee23c53ae419405287b92295/src/contracts/BAMM.sol"
+    },
+    {
+      "file": "src/contracts/interfaces/IBAMM.sol",
+      "sha256": "1bda0680cde5efec83ca08a36793e862f64d224fb976b99453ca66537379e2eb",
+      "spdx": null,
+      "url": "https://github.com/FraxFinance/public-frax-bamm/blob/24118b75edc5377dee23c53ae419405287b92295/src/contracts/interfaces/IBAMM.sol"
+    },
+    {
+      "file": "src/contracts/interfaces/IBAMMFactory.sol",
+      "sha256": "a8a3ed19e36004b39bad0e71c6be5cd750f3dba7d32ef9d46f6a01b56020bc92",
+      "spdx": null,
+      "url": "https://github.com/FraxFinance/public-frax-bamm/blob/24118b75edc5377dee23c53ae419405287b92295/src/contracts/interfaces/IBAMMFactory.sol"
+    },
+    {
+      "file": "src/contracts/BAMMERC20.sol",
+      "sha256": "0d8ab7db7d2a1414d38ba2e66fbf1899c4d958f7c69a4145fc6ebb20e03efe03",
+      "spdx": "GPL-2.0-or-later",
+      "url": "https://github.com/FraxFinance/public-frax-bamm/blob/24118b75edc5377dee23c53ae419405287b92295/src/contracts/BAMMERC20.sol"
+    },
+    {
+      "file": "src/contracts/interfaces/IBAMMERC20.sol",
+      "sha256": "fd538961049099cb8eff23804384e92842c5d0ff959f751715b45d2bcfc58ccb",
+      "spdx": null,
+      "url": "https://github.com/FraxFinance/public-frax-bamm/blob/24118b75edc5377dee23c53ae419405287b92295/src/contracts/interfaces/IBAMMERC20.sol"
+    },
+    {
+      "file": "src/contracts/factories/BAMMFactory.sol",
+      "sha256": "4cd2d09a91a6c0d626cea73ebe400858b038383ae7f099b33915937be918db7a",
+      "spdx": "MIT",
+      "url": "https://github.com/FraxFinance/public-frax-bamm/blob/24118b75edc5377dee23c53ae419405287b92295/src/contracts/factories/BAMMFactory.sol"
+    }
+  ],
+  "external_imports": [
+    "@openzeppelin/contracts/access/Ownable.sol",
+    "@openzeppelin/contracts/access/Ownable2Step.sol",
+    "@openzeppelin/contracts/token/ERC20/ERC20.sol",
+    "@openzeppelin/contracts/token/ERC20/IERC20.sol",
+    "@openzeppelin/contracts/token/ERC20/extensions/ERC20Permit.sol",
+    "@openzeppelin/contracts/token/ERC20/extensions/IERC20Metadata.sol",
+    "@openzeppelin/contracts/token/ERC20/extensions/IERC20Permit.sol",
+    "@openzeppelin/contracts/token/ERC20/utils/SafeERC20.sol",
+    "@openzeppelin/contracts/utils/ReentrancyGuard.sol",
+    "@openzeppelin/contracts/utils/Strings.sol",
+    "@openzeppelin/contracts/utils/math/SafeCast.sol",
+    "dev-fraxswap/src/contracts/core/interfaces/IFraxswapFactory.sol",
+    "dev-fraxswap/src/contracts/core/interfaces/IFraxswapPair.sol",
+    "dev-fraxswap/src/contracts/core/libraries/Math.sol",
+    "dev-fraxswap/src/contracts/periphery/interfaces/IFraxswapRouterMultihop.sol",
+    "solidity-bytes-utils/contracts/BytesLib.sol",
+    "solmate/src/utils/SSTORE2.sol"
+  ]
+}

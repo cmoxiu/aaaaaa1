@@ -1,0 +1,20 @@
+{
+  "chain": "Optimism",
+  "chainId": 10,
+  "address": "0x954286118E93df807aB6f99aE0454f8710f0a8B9",
+  "names": [
+    "RemoteAdmin"
+  ],
+  "references": [
+    "crosschain_addresses.mdx#L172"
+  ],
+  "role": "documented",
+  "path": "chains/Optimism/0x954286118e93df807ab6f99ae0454f8710f0a8b9",
+  "files": 2,
+  "provider": "Sourcify",
+  "contract": "RemoteAdmin",
+  "proxy": false,
+  "match": "match",
+  "runtimeMatch": "match",
+  "status": "address_source"
+}

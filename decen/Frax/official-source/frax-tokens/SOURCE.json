@@ -1,0 +1,27 @@
+{
+  "repository": "https://github.com/FraxFinance/frax-tokens",
+  "commit": "97eb4fa8c962729b2c399f7bc4ba40056c8f1cfa",
+  "sha256": {
+    "src/contracts/fraxtal/frxUSD/FrxUSD.sol": "4b07b3156f1b86d256bd835ae5da0608bc6684c2d9bf8ee1c5d1cfb56b78921b",
+    "src/contracts/fraxtal/sfrxETH/SfrxETH.sol": "d2b4ac8aa0fe1b965a79de22bb216b69c2d268deeb46d3f5be0899bf78606b67",
+    "src/contracts/fraxtal/frxBTC/FrxBTC.sol": "215413da133605a6144630a0e18d3530e456d55b391412a56af3f765eef07a2d",
+    "src/contracts/fraxtal/fpi/FPI.sol": "bb1eca371550d909ed58e4bbbd04438d64f993dfc64c9191bf07e3956be4cd89",
+    "src/contracts/fraxtal/shared/ERC20PermitPermissionedOptiMintable.sol": "6e11156559cce51ec95f128eb6f07310aaba4dbd0dd2bebd96c4707557fc3045",
+    "src/contracts/fraxtal/frxUSD/versioning/FrxUSD3.sol": "43eaf2919ff63e0603169ff66a0f3061b839f3ce145148b2284ee57c50d1c904",
+    "src/contracts/fraxtal/shared/interfaces/ILegacyMintableERC20.sol": "c91bd4e47a981084ec0b54c714c9002aeb67f00b13999c3a81f391a436180f75",
+    "src/contracts/fraxtal/frxUSD/versioning/FrxUSD2.sol": "5e609cfabfb1b9225da122a03b61ba32968e0ce3aef734953a7fb17a153c5e60",
+    "src/contracts/fraxtal/shared/interfaces/IOptimismMintableERC20.sol": "d684aad0f46ea7c825b176ea76cf4eb5f860b4fc56fbef4b8582b6c034bd2a28",
+    "src/contracts/fraxtal/shared/OwnedV2.sol": "5cb926b1929163ee7af088398ff5c4af97eb573083ecb8570700ef31ca63d692",
+    "src/contracts/fraxtal/shared/interfaces/ISemver.sol": "f99418bb0e92ae42b2148222cde9332c19656a48b5077e6d226598b7b728f122",
+    "src/contracts/shared/core/modules/PermitModule.sol": "23977f0984b219573d1ae7db739be546efd0487bf78bb0e791687f0e508947f4",
+    "src/contracts/shared/core/modules/EIP3009Module.sol": "076c53947e7078017143c887c92a4ec8c8661c8efaac3ab2454ebe0abf1658c5",
+    "src/contracts/shared/core/modules/SignatureModule.sol": "d8ccb1ba7a2d785cbb0862bae606ccc7642d251e4157fcbc21d966313cba200c"
+  },
+  "external_imports": [
+    "@openzeppelin/contracts-5.2.0/token/ERC20/IERC20.sol",
+    "@openzeppelin/contracts-5.2.0/token/ERC20/extensions/ERC20Burnable.sol",
+    "@openzeppelin/contracts-5.2.0/token/ERC20/extensions/ERC20Permit.sol",
+    "@openzeppelin/contracts-5.2.0/utils/introspection/IERC165.sol",
+    "@openzeppelin/contracts-5.3.0/utils/cryptography/SignatureChecker.sol"
+  ]
+}

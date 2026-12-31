@@ -1,0 +1,17 @@
+{
+  "chain": "Solana",
+  "chainId": "solana",
+  "address": "E1ht9dUh1ZkgWWRRPCuN3kExEoF2FXiyADXeN3XyMHaQ",
+  "names": [
+    "Frax OFT program"
+  ],
+  "references": [
+    "crosschain_addresses.mdx#L82"
+  ],
+  "role": "documented",
+  "path": "chains/Solana/E1ht9dUh1ZkgWWRRPCuN3kExEoF2FXiyADXeN3XyMHaQ",
+  "files": 0,
+  "referenceSource": "official-source/frax-oft-upgradeable/programs/oft/src/lib.rs",
+  "note": "上游程序默认 ID 与文档相同。未核对链上二进制。",
+  "status": "program_id_source"
+}

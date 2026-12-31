@@ -1,0 +1,21 @@
+{
+  "chain": "Ethereum",
+  "chainId": 1,
+  "address": "0x7D412dfC7EeF6B04D0af258830B203F05598A5a8",
+  "names": [
+    "Implementation / OFT / WFRAX"
+  ],
+  "references": [],
+  "role": "implementation",
+  "implementationFor": [
+    "0x04ACaF8D2865c0714F79da09645C13FD2888977f"
+  ],
+  "path": "chains/Ethereum/0x7d412dfc7eef6b04d0af258830b203f05598a5a8",
+  "files": 62,
+  "provider": "Sourcify",
+  "contract": "WFRAXTokenOFTUpgradeable",
+  "proxy": false,
+  "match": "match",
+  "runtimeMatch": "match",
+  "status": "address_source"
+}

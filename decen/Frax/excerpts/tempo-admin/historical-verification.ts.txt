@@ -1,0 +1,5 @@
+file https://github.com/FraxFinance/frax-oft-upgradeable/blob/61b7ff96f8902f790c5034ecb399aba07e844d83/scripts/verify-tempo-contracts.ts
+sha256 506012be62c500a496471b968deaede614e5516a6fd7b90ca5bcc78b90a8db3a
+107    TransparentUpgradeableProxy:
+108      "node_modules/@fraxfinance/layerzero-v2-upgradeable/messagelib/contracts/upgradeable/proxy/TransparentUpgradeableProxy.sol",
+115    FrxUSDPolicyAdminTempo: "contracts/frxUsd/FrxUSDPolicyAdminTempo.sol",

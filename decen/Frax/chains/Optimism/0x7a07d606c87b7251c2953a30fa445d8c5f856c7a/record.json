@@ -1,0 +1,20 @@
+{
+  "chain": "Optimism",
+  "chainId": 10,
+  "address": "0x7a07D606c87b7251c2953A30Fa445d8c5F856C7A",
+  "names": [
+    "MintRedeemHop"
+  ],
+  "references": [
+    "stake.mdx#L60"
+  ],
+  "role": "documented",
+  "path": "chains/Optimism/0x7a07d606c87b7251c2953a30fa445d8c5f856c7a",
+  "files": 32,
+  "provider": "Sourcify",
+  "contract": "RemoteMintRedeemHop",
+  "proxy": false,
+  "match": "match",
+  "runtimeMatch": "match",
+  "status": "address_source"
+}

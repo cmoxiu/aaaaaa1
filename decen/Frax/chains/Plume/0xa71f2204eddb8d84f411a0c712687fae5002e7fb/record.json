@@ -1,0 +1,44 @@
+{
+  "chain": "Plume",
+  "chainId": 98866,
+  "address": "0xa71f2204EDDB8d84F411A0C712687FAe5002e7Fb",
+  "names": [
+    "MintRedeemHop"
+  ],
+  "references": [
+    "stake.mdx#L61"
+  ],
+  "role": "documented",
+  "path": "chains/Plume/0xa71f2204eddb8d84f411a0c712687fae5002e7fb",
+  "files": 0,
+  "referenceSource": "versions/Hop/fraxtal-lz-hop/01ae5284ef/src/contracts/hop/RemoteMintRedeemHop.sol",
+  "note": "历史源码复现创建输入，附一致成功回执。",
+  "status": "official_reference",
+  "repositorySnapshot": "official-source/fraxtal-lz-hop/src/contracts/hop/RemoteMintRedeemHop.sol",
+  "versionEvidence": {
+    "chain": "Plume",
+    "chainId": 98866,
+    "address": "0xa71f2204EDDB8d84F411A0C712687FAe5002e7Fb",
+    "names": [
+      "MintRedeemHop"
+    ],
+    "record": "chains/Plume/0xa71f2204eddb8d84f411a0c712687fae5002e7fb/record.json",
+    "original_reference": "official-source/fraxtal-lz-hop/src/contracts/hop/RemoteMintRedeemHop.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "publication_status": "create_address_receipt",
+    "evidence": "../复核/第五轮/hop5.json",
+    "commit": "01ae5284efee6e47e2e8e44aa0a9e24bff3f3f47",
+    "historical_source": "versions/Hop/fraxtal-lz-hop/01ae5284ef/src/contracts/hop/RemoteMintRedeemHop.sol",
+    "build": "e68817933bbd0f5765957c081f085d7b3b75853e5ab1146a340a07024f32079b",
+    "input_matches": true,
+    "receipt_consistent": true,
+    "entry_same_as_snapshot": false,
+    "publication": "broadcast/DeployRemoteHopPlume.sol/98866/run-latest.json",
+    "argument_basis": "transactions.arguments",
+    "result": "success",
+    "assessment": "历史源码复现创建输入，附一致成功回执",
+    "reference": "versions/Hop/fraxtal-lz-hop/01ae5284ef/src/contracts/hop/RemoteMintRedeemHop.sol",
+    "qualification": ""
+  }
+}

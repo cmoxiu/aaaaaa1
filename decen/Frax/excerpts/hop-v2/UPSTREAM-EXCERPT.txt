@@ -1,0 +1,19 @@
+https://github.com/FraxFinance/hop-v2/blob/58b6d128ec5b2b2db07f6d773f57f9d672fb4457/README.md#L1606-L1616
+### 2.0.2 Implementations
+
+The `Hop` proxies above serve whichever implementation their ProxyAdmin points at; `version()` on the proxy reports
+it. The 2.0.2 implementations are deployed and verified, and the proxies move to them when the batches in
+`src/script/hop/upgrade/txs/` execute.
+
+| Contract | Address | Chains |
+| --- | --- | --- |
+| `RemoteHopV201` | [`0xcefA9C7FD4c9151D15019e7e3AEf1eB341e22b13`](https://arbiscan.io/address/0xcefA9C7FD4c9151D15019e7e3AEf1eB341e22b13) | Every remote chain except Tempo (CREATE2, same address and runtime code everywhere) |
+| `FraxtalHopV201` | [`0x190738266d9f8e71Efb71357B294D713Af650026`](https://fraxscan.com/address/0x190738266d9f8e71Efb71357B294D713Af650026) | Fraxtal |
+| `RemoteHopV201Tempo` | [`0x8c48927557F6c1D55E82f3145b730b3AEBf8C058`](https://explore.tempo.xyz/address/0x8c48927557F6c1D55E82f3145b730b3AEBf8C058) | Tempo |
+
+https://github.com/FraxFinance/hop-v2/blob/58b6d128ec5b2b2db07f6d773f57f9d672fb4457/README.md#L1627-L1630
+
+| Chain | `TempoFeeInclusiveWrapper` |
+| --- | --- |
+| Tempo | [`0x2cfcA4A7ecE48860bfb78B7BD7Bd8CC9Ef75DaA3`](https://explore.tempo.xyz/address/0x2cfcA4A7ecE48860bfb78B7BD7Bd8CC9Ef75DaA3) |
+

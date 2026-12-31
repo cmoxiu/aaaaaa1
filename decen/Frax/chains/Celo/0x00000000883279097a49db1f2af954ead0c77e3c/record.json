@@ -1,0 +1,29 @@
+{
+  "chain": "Celo",
+  "chainId": 42220,
+  "address": "0x00000000883279097A49dB1f2af954EAd0C77E3c",
+  "names": [
+    "OFT / sfrxETH"
+  ],
+  "references": [
+    "crosschain_addresses.mdx#L67"
+  ],
+  "role": "documented",
+  "path": "chains/Celo/0x00000000883279097a49db1f2af954ead0c77e3c",
+  "files": 9,
+  "provider": "Sourcify",
+  "contract": "TransparentUpgradeableProxy",
+  "proxy": true,
+  "match": "match",
+  "runtimeMatch": "match",
+  "implementations": [
+    {
+      "address": "0xc2632c0515efD2A2F9b2a939ab05A87785673465",
+      "basis": "Sourcify",
+      "files": 62,
+      "path": "chains/Celo/0xc2632c0515efd2a2f9b2a939ab05a87785673465"
+    }
+  ],
+  "status": "proxy_and_implementation",
+  "published_source_files": 17
+}

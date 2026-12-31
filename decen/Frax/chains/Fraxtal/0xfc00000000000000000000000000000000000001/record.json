@@ -1,0 +1,50 @@
+{
+  "chain": "Fraxtal",
+  "chainId": 252,
+  "address": "0xfc00000000000000000000000000000000000001",
+  "names": [
+    "frxusd / frxUSD",
+    "frxUSD"
+  ],
+  "references": [
+    "frxusd_addresses.mdx#L14",
+    "frxusd-frxusd-contracts.mdx#L17",
+    "frax-tokens.mdx#L19"
+  ],
+  "role": "documented",
+  "path": "chains/Fraxtal/0xfc00000000000000000000000000000000000001",
+  "files": 9,
+  "provider": "Sourcify",
+  "contract": "TransparentUpgradeableProxy",
+  "proxy": true,
+  "match": "match",
+  "runtimeMatch": "match",
+  "implementations": [
+    {
+      "address": "0x0000000083BDf23788585D499EAb0D92A8bEfB1D",
+      "basis": "Sourcify",
+      "files": 0,
+      "path": "chains/Fraxtal/0x0000000083bdf23788585d499eab0d92a8befb1d"
+    }
+  ],
+  "referenceSource": "official-source/frax-tokens/src/contracts/fraxtal/frxUSD/FrxUSD.sol",
+  "note": "已知代理及实现地址，3.0.0 只有测试预期，未锁定实现版本。",
+  "status": "official_reference",
+  "versionEvidence": {
+    "chain": "Fraxtal",
+    "chainId": 252,
+    "address": "0xfc00000000000000000000000000000000000001",
+    "names": [
+      "frxusd / frxUSD",
+      "frxUSD"
+    ],
+    "record": "chains/Fraxtal/0xfc00000000000000000000000000000000000001/record.json",
+    "original_reference": "official-source/frax-tokens/src/contracts/fraxtal/frxUSD/FrxUSD.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "result": "reference",
+    "assessment": "已知代理及实现地址，3.0.0 只有测试预期，未锁定实现版本",
+    "reference": "official-source/frax-tokens/src/contracts/fraxtal/frxUSD/FrxUSD.sol",
+    "qualification": ""
+  }
+}

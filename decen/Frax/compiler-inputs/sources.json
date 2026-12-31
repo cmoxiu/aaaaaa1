@@ -1,0 +1,310 @@
+[
+  {
+    "path": "Frax-Hop/tempo-std/StdPrecompiles.sol",
+    "archive": "hop5-build-inputs.zip",
+    "member": "inputs/6064a9f3bfccc251c68c0ae522431be34e4511de052d9fdd6c3457fd4de19262.json",
+    "source": "tempo-std/StdPrecompiles.sol",
+    "sha256": "94669b21f5b7898513bed042a239f5255f38727e122720bbbf80ca536e0f5673"
+  },
+  {
+    "path": "Frax-Hop/tempo-std/interfaces/IAccountKeychain.sol",
+    "archive": "hop5-build-inputs.zip",
+    "member": "inputs/6064a9f3bfccc251c68c0ae522431be34e4511de052d9fdd6c3457fd4de19262.json",
+    "source": "tempo-std/interfaces/IAccountKeychain.sol",
+    "sha256": "568e91f311fc38ae91c668c7f392fab867a0b4cbae7a0f0229b94bef074cc495"
+  },
+  {
+    "path": "Frax-Hop/tempo-std/interfaces/IAddressRegistry.sol",
+    "archive": "hop5-build-inputs.zip",
+    "member": "inputs/6064a9f3bfccc251c68c0ae522431be34e4511de052d9fdd6c3457fd4de19262.json",
+    "source": "tempo-std/interfaces/IAddressRegistry.sol",
+    "sha256": "293b2364c808e10a43e3397e0dc3415576bea0014e1d0c4cdf92254de87f2b4a"
+  },
+  {
+    "path": "Frax-Hop/tempo-std/interfaces/ICurrentCommittee.sol",
+    "archive": "hop5-build-inputs.zip",
+    "member": "inputs/6064a9f3bfccc251c68c0ae522431be34e4511de052d9fdd6c3457fd4de19262.json",
+    "source": "tempo-std/interfaces/ICurrentCommittee.sol",
+    "sha256": "be67bc17db636a7f81cbf303a37aef010f6c48c68dfaa0da3188ee1a2cbe6061"
+  },
+  {
+    "path": "Frax-Hop/tempo-std/interfaces/IFeeAMM.sol",
+    "archive": "hop5-build-inputs.zip",
+    "member": "inputs/6064a9f3bfccc251c68c0ae522431be34e4511de052d9fdd6c3457fd4de19262.json",
+    "source": "tempo-std/interfaces/IFeeAMM.sol",
+    "sha256": "f379bc57c00eac2e0579caafde172626cc724325bdd780368ecc1227de30424b"
+  },
+  {
+    "path": "Frax-Hop/tempo-std/interfaces/IFeeManager.sol",
+    "archive": "hop5-build-inputs.zip",
+    "member": "inputs/6064a9f3bfccc251c68c0ae522431be34e4511de052d9fdd6c3457fd4de19262.json",
+    "source": "tempo-std/interfaces/IFeeManager.sol",
+    "sha256": "ac6adee1153921385d49dce99ee1b27fb9a006b448b5b44bce6e9ff1e581b132"
+  },
+  {
+    "path": "Frax-Hop/tempo-std/interfaces/INonce.sol",
+    "archive": "hop5-build-inputs.zip",
+    "member": "inputs/6064a9f3bfccc251c68c0ae522431be34e4511de052d9fdd6c3457fd4de19262.json",
+    "source": "tempo-std/interfaces/INonce.sol",
+    "sha256": "f9607cf63e14f625e622cc6c1ebaabdc31c64a960358f00c21e839189270aee6"
+  },
+  {
+    "path": "Frax-Hop/tempo-std/interfaces/IReceivePolicyGuard.sol",
+    "archive": "hop5-build-inputs.zip",
+    "member": "inputs/6064a9f3bfccc251c68c0ae522431be34e4511de052d9fdd6c3457fd4de19262.json",
+    "source": "tempo-std/interfaces/IReceivePolicyGuard.sol",
+    "sha256": "06cc228b3ef9f3584c06311556b90863623b02f3eec89638fd0cc1425b05b9a1"
+  },
+  {
+    "path": "Frax-Hop/tempo-std/interfaces/ISignatureVerifier.sol",
+    "archive": "hop5-build-inputs.zip",
+    "member": "inputs/6064a9f3bfccc251c68c0ae522431be34e4511de052d9fdd6c3457fd4de19262.json",
+    "source": "tempo-std/interfaces/ISignatureVerifier.sol",
+    "sha256": "4bf6ba07e1a908a17bc0bad40bc6ce4a0d6acdface3100cb17a52b369827b96f"
+  },
+  {
+    "path": "Frax-Hop/tempo-std/interfaces/IStablecoinDEX.sol",
+    "archive": "hop5-build-inputs.zip",
+    "member": "inputs/6064a9f3bfccc251c68c0ae522431be34e4511de052d9fdd6c3457fd4de19262.json",
+    "source": "tempo-std/interfaces/IStablecoinDEX.sol",
+    "sha256": "e654e8ae04d1a1a5f7754c0d7d73ea03cfd6f5893c1eb44f077f489b4da1b55a"
+  },
+  {
+    "path": "Frax-Hop/tempo-std/interfaces/IStorageCredits.sol",
+    "archive": "hop5-build-inputs.zip",
+    "member": "inputs/6064a9f3bfccc251c68c0ae522431be34e4511de052d9fdd6c3457fd4de19262.json",
+    "source": "tempo-std/interfaces/IStorageCredits.sol",
+    "sha256": "8ced0b910e7b4aadb9a07eee127ffd51e644570f46d59cc022f68f00e6e22272"
+  },
+  {
+    "path": "Frax-Hop/tempo-std/interfaces/ITIP20.sol",
+    "archive": "hop5-build-inputs.zip",
+    "member": "inputs/6064a9f3bfccc251c68c0ae522431be34e4511de052d9fdd6c3457fd4de19262.json",
+    "source": "tempo-std/interfaces/ITIP20.sol",
+    "sha256": "76a99c8c23a62b5bdf7031e39385d51fbfe41f5032c7cb8798811d080c890014"
+  },
+  {
+    "path": "Frax-Hop/tempo-std/interfaces/ITIP20Factory.sol",
+    "archive": "hop5-build-inputs.zip",
+    "member": "inputs/6064a9f3bfccc251c68c0ae522431be34e4511de052d9fdd6c3457fd4de19262.json",
+    "source": "tempo-std/interfaces/ITIP20Factory.sol",
+    "sha256": "f24fbd6fef36df0111bd4adf0bb4493f0012be3e5edae3cc681e509c66daebf3"
+  },
+  {
+    "path": "Frax-Hop/tempo-std/interfaces/ITIP20RolesAuth.sol",
+    "archive": "hop5-build-inputs.zip",
+    "member": "inputs/6064a9f3bfccc251c68c0ae522431be34e4511de052d9fdd6c3457fd4de19262.json",
+    "source": "tempo-std/interfaces/ITIP20RolesAuth.sol",
+    "sha256": "eba8ef192748648b1b46caaf574115c9cfe80e09c58f56b3c49a2a44df5a9cdd"
+  },
+  {
+    "path": "Frax-Hop/tempo-std/interfaces/ITIP403Registry.sol",
+    "archive": "hop5-build-inputs.zip",
+    "member": "inputs/6064a9f3bfccc251c68c0ae522431be34e4511de052d9fdd6c3457fd4de19262.json",
+    "source": "tempo-std/interfaces/ITIP403Registry.sol",
+    "sha256": "366e5c01b12959d2c02d5f7c0f11de441890dca33abf1d1f31bab331c07636eb"
+  },
+  {
+    "path": "Frax-Hop/tempo-std/interfaces/IValidatorConfig.sol",
+    "archive": "hop5-build-inputs.zip",
+    "member": "inputs/6064a9f3bfccc251c68c0ae522431be34e4511de052d9fdd6c3457fd4de19262.json",
+    "source": "tempo-std/interfaces/IValidatorConfig.sol",
+    "sha256": "c12aaa23454f2d186e11ce43fa7dc5017b6ebd7542d4ac5b3aff230f73c1e7cf"
+  },
+  {
+    "path": "Frax-Hop/tempo-std/interfaces/IValidatorConfigV2.sol",
+    "archive": "hop5-build-inputs.zip",
+    "member": "inputs/6064a9f3bfccc251c68c0ae522431be34e4511de052d9fdd6c3457fd4de19262.json",
+    "source": "tempo-std/interfaces/IValidatorConfigV2.sol",
+    "sha256": "1186686ffbc42a243442d2323ae4877ada5a0c460f28c8006e31322b0998a3a0"
+  },
+  {
+    "path": "Frax-Reference/@uniswap/v2-core/contracts/interfaces/IUniswapV2Pair.sol",
+    "archive": "reference-builds.zip",
+    "member": "inputs/BAMMFactory.json",
+    "source": "@uniswap/v2-core/contracts/interfaces/IUniswapV2Pair.sol",
+    "sha256": "29c75e69ce173ff8b498584700fef76bc81498c1d98120e2877a1439f0c31b5a"
+  },
+  {
+    "path": "Frax-Reference/dev-fraxswap/src/contracts/core/interfaces/IFraxswapPair.sol",
+    "archive": "reference-builds.zip",
+    "member": "inputs/BAMMFactory.json",
+    "source": "dev-fraxswap/src/contracts/core/interfaces/IFraxswapPair.sol",
+    "sha256": "a6ed73c671e22482ec74d019c650093f652ab954af4a7a1c6c9e11e3afda4087"
+  },
+  {
+    "path": "Frax-Reference/dev-fraxswap/src/contracts/periphery/interfaces/IFraxswapRouterMultihop.sol",
+    "archive": "reference-builds.zip",
+    "member": "inputs/BAMMFactory.json",
+    "source": "dev-fraxswap/src/contracts/periphery/interfaces/IFraxswapRouterMultihop.sol",
+    "sha256": "ee70363d0337c5762b1d7c2ea107f3156907a33141caba48cf585ca5cfdafc96"
+  },
+  {
+    "path": "Frax-Reference/solmate/src/utils/SSTORE2.sol",
+    "archive": "reference-builds.zip",
+    "member": "inputs/BAMMFactory.json",
+    "source": "solmate/src/utils/SSTORE2.sol",
+    "sha256": "ce7971d29477f73e8955730caff3b960a102cc3332de4e37f23c7185aedbce98"
+  },
+  {
+    "path": "Frax-Reference/@openzeppelin/contracts-upgradeable/token/ERC20/ERC20Upgradeable.sol",
+    "archive": "reference-builds.zip",
+    "member": "inputs/FXB.json",
+    "source": "@openzeppelin/contracts-upgradeable/token/ERC20/ERC20Upgradeable.sol",
+    "sha256": "88081920a6d72c9b610054d4765b3a048e61faca8d19591ac0f3aa8cc7f056d4"
+  },
+  {
+    "path": "Frax-Reference/@openzeppelin/contracts-upgradeable/token/ERC20/extensions/ERC20PermitUpgradeable.sol",
+    "archive": "reference-builds.zip",
+    "member": "inputs/FXB.json",
+    "source": "@openzeppelin/contracts-upgradeable/token/ERC20/extensions/ERC20PermitUpgradeable.sol",
+    "sha256": "c538cb63958c81d3d796fae44104d42f2d0fa877a15ae8f5477593869c6e2a30"
+  },
+  {
+    "path": "Frax-Reference/@openzeppelin/contracts-upgradeable/utils/NoncesUpgradeable.sol",
+    "archive": "reference-builds.zip",
+    "member": "inputs/FXB.json",
+    "source": "@openzeppelin/contracts-upgradeable/utils/NoncesUpgradeable.sol",
+    "sha256": "d63abfbf20ca119bf162ec5bb343df4b189208d1d0a73657555f688536498cd8"
+  },
+  {
+    "path": "Frax-Reference/@openzeppelin/contracts-upgradeable/utils/cryptography/EIP712Upgradeable.sol",
+    "archive": "reference-builds.zip",
+    "member": "inputs/FXB.json",
+    "source": "@openzeppelin/contracts-upgradeable/utils/cryptography/EIP712Upgradeable.sol",
+    "sha256": "b8d8b87f429191f2514cfd641e8e17f57060ca036b5e656d6e764e0e0852d240"
+  },
+  {
+    "path": "Frax-Reference/@openzeppelin/contracts-upgradeable/access/Ownable2StepUpgradeable.sol",
+    "archive": "reference-builds.zip",
+    "member": "inputs/FXBFactory.json",
+    "source": "@openzeppelin/contracts-upgradeable/access/Ownable2StepUpgradeable.sol",
+    "sha256": "e65937e8c36af5c343406e97399759bd576090c0599b864bbea3501d617f7e1f"
+  },
+  {
+    "path": "Frax-Reference/@openzeppelin/contracts/proxy/beacon/BeaconProxy.sol",
+    "archive": "reference-builds.zip",
+    "member": "inputs/FXBFactory.json",
+    "source": "@openzeppelin/contracts/proxy/beacon/BeaconProxy.sol",
+    "sha256": "220626a31d80fb0d7a625f0c9ac741d40cd9f3c98ef74eb5b3dd43d224701282"
+  },
+  {
+    "path": "Frax-Reference/@uniswap/v3-core/contracts/interfaces/IUniswapV3Pool.sol",
+    "archive": "reference-builds.zip",
+    "member": "inputs/FraxswapRouterMultihop.json",
+    "source": "@uniswap/v3-core/contracts/interfaces/IUniswapV3Pool.sol",
+    "sha256": "b0f97121de74f3c916503f6ec37fa1ba196affd1cc02157e47ab00125dde91fe"
+  },
+  {
+    "path": "Frax-Reference/@uniswap/v3-core/contracts/interfaces/callback/IUniswapV3SwapCallback.sol",
+    "archive": "reference-builds.zip",
+    "member": "inputs/FraxswapRouterMultihop.json",
+    "source": "@uniswap/v3-core/contracts/interfaces/callback/IUniswapV3SwapCallback.sol",
+    "sha256": "171a9a692e71b6d532df655695b0b672bd8ea5dcca3b3363131700b45b0171c6"
+  },
+  {
+    "path": "Frax-Reference/@uniswap/v3-core/contracts/interfaces/pool/IUniswapV3PoolActions.sol",
+    "archive": "reference-builds.zip",
+    "member": "inputs/FraxswapRouterMultihop.json",
+    "source": "@uniswap/v3-core/contracts/interfaces/pool/IUniswapV3PoolActions.sol",
+    "sha256": "7fc763acbf5e7044d88cae4a6ed7b1c99b5268d647ae794ba5ee1085060e6a2c"
+  },
+  {
+    "path": "Frax-Reference/@uniswap/v3-core/contracts/interfaces/pool/IUniswapV3PoolDerivedState.sol",
+    "archive": "reference-builds.zip",
+    "member": "inputs/FraxswapRouterMultihop.json",
+    "source": "@uniswap/v3-core/contracts/interfaces/pool/IUniswapV3PoolDerivedState.sol",
+    "sha256": "9f670bdfed3a283e0557b208a5d4bc561afd2df771d67c4368dddaae2dc1b6e3"
+  },
+  {
+    "path": "Frax-Reference/@uniswap/v3-core/contracts/interfaces/pool/IUniswapV3PoolEvents.sol",
+    "archive": "reference-builds.zip",
+    "member": "inputs/FraxswapRouterMultihop.json",
+    "source": "@uniswap/v3-core/contracts/interfaces/pool/IUniswapV3PoolEvents.sol",
+    "sha256": "2c2b798ca4288dfdf746bca8516b4e725b79ca6636af3d38a5a64801e50020a7"
+  },
+  {
+    "path": "Frax-Reference/@uniswap/v3-core/contracts/interfaces/pool/IUniswapV3PoolImmutables.sol",
+    "archive": "reference-builds.zip",
+    "member": "inputs/FraxswapRouterMultihop.json",
+    "source": "@uniswap/v3-core/contracts/interfaces/pool/IUniswapV3PoolImmutables.sol",
+    "sha256": "ac6332f7e174db7fa3852a6c5ae3da3bd013e72c2ff8fa1cf2ec37f6916e2951"
+  },
+  {
+    "path": "Frax-Reference/@uniswap/v3-core/contracts/interfaces/pool/IUniswapV3PoolOwnerActions.sol",
+    "archive": "reference-builds.zip",
+    "member": "inputs/FraxswapRouterMultihop.json",
+    "source": "@uniswap/v3-core/contracts/interfaces/pool/IUniswapV3PoolOwnerActions.sol",
+    "sha256": "5f4cd982d6abe55237bc770da3b667f96edf048c230cfe3d7f6309c92cc0e205"
+  },
+  {
+    "path": "Frax-Reference/@uniswap/v3-core/contracts/interfaces/pool/IUniswapV3PoolState.sol",
+    "archive": "reference-builds.zip",
+    "member": "inputs/FraxswapRouterMultihop.json",
+    "source": "@uniswap/v3-core/contracts/interfaces/pool/IUniswapV3PoolState.sol",
+    "sha256": "d8d3937703d08d95f7f867a0f49c2aa73c3f3ef5508a54d431e829295f5175ea"
+  },
+  {
+    "path": "Frax-Reference/@uniswap/v3-core/contracts/libraries/SafeCast.sol",
+    "archive": "reference-builds.zip",
+    "member": "inputs/FraxswapRouterMultihop.json",
+    "source": "@uniswap/v3-core/contracts/libraries/SafeCast.sol",
+    "sha256": "9aed494b56d3dd16b7d6535583ded2cdfb03dc80aaa919347b13d35fd597e8bf"
+  },
+  {
+    "path": "Frax-Reference/@uniswap/v3-periphery/contracts/libraries/TransferHelper.sol",
+    "archive": "reference-builds.zip",
+    "member": "inputs/FraxswapRouterMultihop.json",
+    "source": "@uniswap/v3-periphery/contracts/libraries/TransferHelper.sol",
+    "sha256": "7d02f695d41542209c5aa2b18b4041b53412e494491b3c44a361828261c366fd"
+  },
+  {
+    "path": "Frax-Reference/@eth-optimism/contracts-bedrock/src/universal/interfaces/ILegacyMintableERC20.sol",
+    "archive": "reference-builds.zip",
+    "member": "inputs/OptimismMintablePermitERC20.json",
+    "source": "@eth-optimism/contracts-bedrock/src/universal/interfaces/ILegacyMintableERC20.sol",
+    "sha256": "555153a4b443a25466d386b555f7206024d75bf729674f46fe8e404be0f39876"
+  },
+  {
+    "path": "Frax-Reference/@eth-optimism/contracts-bedrock/src/universal/interfaces/IOptimismMintableERC20.sol",
+    "archive": "reference-builds.zip",
+    "member": "inputs/OptimismMintablePermitERC20.json",
+    "source": "@eth-optimism/contracts-bedrock/src/universal/interfaces/IOptimismMintableERC20.sol",
+    "sha256": "2f2c15be46961242f4e825ebf7b49e09fbed1611d3bfb9e4e9b87834a92467cf"
+  },
+  {
+    "path": "Fraxlend-Flox/@openzeppelin/contracts/access/Ownable.sol",
+    "archive": "fraxlend-flox-builds.zip",
+    "member": "inputs/FraxlendPair-viaIR.json",
+    "source": "@openzeppelin/contracts/access/Ownable.sol",
+    "sha256": "a8e4e1ae19d9bd3e8b0a6d46577eec098c01fbaffd3ec1252fd20d799e73393b"
+  },
+  {
+    "path": "Fraxlend-Flox/@openzeppelin/contracts/access/Ownable2Step.sol",
+    "archive": "fraxlend-flox-builds.zip",
+    "member": "inputs/FraxlendPair-viaIR.json",
+    "source": "@openzeppelin/contracts/access/Ownable2Step.sol",
+    "sha256": "3e3bdb084bc14ade54e8259e710287956a7dbf2b2b4ad1e4cd8899d2293c7241"
+  },
+  {
+    "path": "Fraxlend-Flox/@openzeppelin/contracts/interfaces/IERC20.sol",
+    "archive": "fraxlend-flox-builds.zip",
+    "member": "inputs/FraxlendPair-viaIR.json",
+    "source": "@openzeppelin/contracts/interfaces/IERC20.sol",
+    "sha256": "1e78c90db4e4838c0a603bfbd2bafa2c38ba997769043e2a6045ad9e73764b60"
+  },
+  {
+    "path": "Fraxlend-Flox/@openzeppelin/contracts/utils/Context.sol",
+    "archive": "fraxlend-flox-builds.zip",
+    "member": "inputs/FraxlendPair-viaIR.json",
+    "source": "@openzeppelin/contracts/utils/Context.sol",
+    "sha256": "b2cfee351bcafd0f8f27c72d76c054df9b571b62cfac4781ed12c86354e2a56c"
+  },
+  {
+    "path": "Fraxlend-Flox/@rari-capital/solmate/src/utils/SSTORE2.sol",
+    "archive": "fraxlend-flox-builds.zip",
+    "member": "inputs/FraxlendPairDeployer.json",
+    "source": "@rari-capital/solmate/src/utils/SSTORE2.sol",
+    "sha256": "30485ed6da79a9ce00ab2ce3f1dce9ae879f7f9bbc565254071a525162014bfc"
+  }
+]

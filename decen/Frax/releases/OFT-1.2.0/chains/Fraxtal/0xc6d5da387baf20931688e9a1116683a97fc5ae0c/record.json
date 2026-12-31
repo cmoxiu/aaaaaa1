@@ -1,0 +1,45 @@
+{
+  "group": "OFT-1.2.0",
+  "chain": "Fraxtal",
+  "chainId": 252,
+  "implementation": "0xc6d5da387baf20931688e9a1116683a97fc5ae0c",
+  "contract": "FraxOFTMintableAdapterUpgradeable",
+  "build": "OFT-1.2.0/FraxOFTMintableAdapterUpgradeable",
+  "entry": "releases/OFT-1.2.0/sources/contracts/FraxOFTMintableAdapterUpgradeable.sol",
+  "path": "releases/OFT-1.2.0/chains/Fraxtal/0xc6d5da387baf20931688e9a1116683a97fc5ae0c",
+  "targets": [
+    {
+      "key": "252-0x88aa7854d3b2daa5e37e7ce73a1f39669623a361",
+      "proxy": "0x88Aa7854D3b2dAA5e37E7Ce73A1F39669623a361",
+      "existing_basis": null,
+      "pin_file": "scripts/ops/V120/implementations/252.json",
+      "pin_positions": [
+        1
+      ],
+      "batch_file": "scripts/ops/V120/fraxtal/txs/UpgradeV120-252-step1-upgrade-0xc4eb45d80dc1f079045e75d5d55de8ed1c1090e6.json",
+      "batch_index": 1,
+      "activation_confirmed": false
+    }
+  ],
+  "creation": {
+    "build": "OFT-1.2.0/FraxOFTMintableAdapterUpgradeable",
+    "address": "0xc6d5da387baf20931688e9a1116683a97fc5ae0c",
+    "source": "broadcast/UpgradeV120Fraxtal.s.sol/252/run-latest.json",
+    "commit_field": "b32cf29c",
+    "transaction_index": 6,
+    "transaction_hash": "0x7024131fa1ac485ba86156014157c40f15d30d8f4141414e5b175bf8d8af222e",
+    "creation_type": "CREATE",
+    "prefix_bytes": 0,
+    "constructor_arguments_hex": "000000000000000000000000fc000000000000000000000000000000000000080000000000000000000000001a44076050125825900e736c501f859c50fe728c",
+    "libraries": {
+      "contracts/libraries/RateLimiterLib.sol:RateLimiterLib": "3612e32988ca4db94b562d6341ce28f1299393f0"
+    },
+    "input_sha256": "102a26262511700aa79a68898f048aa5a220c1b9b04403b4431dc75d4bec7f9d",
+    "creation_code_sha256": "d3d599c393926dfdc967a57f5137da93b9ec4a4daa776289267e1dbbf5f29202",
+    "receipt": "success",
+    "block": 43093395,
+    "comparison": "exact_creation_input"
+  },
+  "detail": "official_pin_and_upgrade_batch",
+  "current_pointer_verified": false
+}

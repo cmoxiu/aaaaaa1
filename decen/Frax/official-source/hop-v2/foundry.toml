@@ -1,0 +1,99 @@
+# To easily switch between profiles add the following to your
+# .bashrc or .zshrc: function profile() { FOUNDRY_PROFILE=$1 "${@:2}" }
+# Then you can invoke like this: `profile test forge build -w`
+
+# See more config options https://github.com/foundry-rs/foundry/tree/master/config
+
+[profile.default]
+fs_permissions = [{ access = "read-write", path = "src/script/hop/upgrade/txs/" }, { access = "read-write", path = "src/script/hop/RemoteAdmin/txs/" }, { access = "read-write", path = "src/script/hop/fix/txs/" }, { access = "read", path = "out/feeMultipliers/" }]
+
+# The source directory
+src = 'src/contracts'
+# the test directoy
+test = 'src/test'
+# The artifact directory
+out = 'out'
+# The script directory
+script = "src/script"
+# A list of paths to look for libraries in
+libs = ['lib', 'node_modules']
+# Whether or not to enable `vm.ffi`
+ffi = false
+# Enables or disables the optimizer
+optimizer = true
+# The number of optimizer runs
+optimizer_runs = 200 
+# use the via-ir compiler flag
+via_ir = true
+# include metadata hash in bytecode
+bytecode_hash = "none"
+# Whether to append the metadata hash to the bytecode
+cbor_metadata = false
+# Contracts to track with --gas-report
+#gas_reports = []
+evm_version = "cancun"
+
+[fuzz]
+# Amount of runs per fuzz test
+runs = 1024
+
+[profile.src]
+test = "_" # Makes building faster
+script = "_"
+optimizer = false
+
+[profile.script]
+src = "_"
+test = "_"
+optimizer = false 
+
+[profile.deploy]
+src = "_"
+test = "_"
+optimizer = true
+optimizer_runs = 1_000_000
+via_ir = true
+ffi = true
+
+[profile.test]
+src = "_"
+script = "_"
+optimizer = true
+optimizer_runs = 200
+build_info = false
+extra_output = []
+verbosity = 3
+via_ir = true
+evm_version = "cancun"
+
+[profile.testbuild]
+src = "_"
+script = "_"
+# Legacy codegen (no via-IR) only compiles the vault tests - the hop tests and their mocks hit
+# "Stack too deep" without via-IR. Recent forge builds codegen every file under `test`, not just
+# the --match-path target, so scope the directory instead of relying on the filter.
+test = "src/test/vault"
+optimizer = false
+via_ir = false
+evm_version = "cancun"
+
+[fmt]
+line_length = 1000 # This gets overriden by prettier afterwards
+tab_width = 4
+bracket_spacing = true
+int_types = "long"
+number_underscore = "thousands"
+
+[rpc_endpoints]
+mainnet = "${MAINNET_RPC_URL}"
+polygon = "${POLYGON_RPC_URL}"
+fraxtal = "${FRAXTAL_RPC_URL}"
+fraxtal_testnet = "${FRAXTAL_TESTNET_RPC_URL}"
+base = "https://mainnet.base.org"
+
+# [etherscan]
+# mainnet = { key = "${ETHERSCAN_API_KEY}", url = "${ETHERSCAN_API_URL}" }
+# polygon = { key = "${POLYGONSCAN_API_KEY}", url = "${POLYGONSCAN_API_URL}" }
+# fraxtal = { key = "${FRAXSCAN_API_KEY}", url = "${FRAXSCAN_API_URL}", chain=252 }
+# fraxtal_testnet = { key = "${FRAXSCAN_API_KEY}", url = "${FRAXSCAN_TESTNET_API_URL}", chain=2522 }
+# base = { key = "${ETHERSCAN_API_KEY}", url = "https://api.basescan.org/api", chain=8453 }

@@ -1,0 +1,1 @@
+sources/src/contracts/ethereum/sfrxUSD/versioning/SfrxUSD3.sol

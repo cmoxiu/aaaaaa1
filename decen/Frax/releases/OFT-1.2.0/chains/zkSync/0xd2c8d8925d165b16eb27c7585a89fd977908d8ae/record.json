@@ -1,0 +1,27 @@
+{
+  "group": "OFT-1.2.0",
+  "chain": "zkSync",
+  "chainId": 324,
+  "implementation": "0xd2c8d8925d165b16eb27c7585a89fd977908d8ae",
+  "contract": "SFrxUSDOFTUpgradeable",
+  "build": "OFT-1.2.0/SFrxUSDOFTUpgradeable",
+  "entry": "releases/OFT-1.2.0/sources/contracts/frxUsd/SFrxUSDOFTUpgradeable.sol",
+  "path": "releases/OFT-1.2.0/chains/zkSync/0xd2c8d8925d165b16eb27c7585a89fd977908d8ae",
+  "targets": [
+    {
+      "key": "324-0x9f87fbb47c33cd0614e43500b9511018116f79ee",
+      "proxy": "0x9F87fbb47C33Cd0614E43500b9511018116F79eE",
+      "existing_basis": null,
+      "pin_file": "scripts/ops/V120/implementations/324.json",
+      "pin_positions": [
+        1
+      ],
+      "batch_file": "scripts/ops/V120/destinations/txs/UpgradeV120-324.json",
+      "batch_index": 1,
+      "activation_confirmed": false
+    }
+  ],
+  "creation": null,
+  "detail": "official_pin_and_upgrade_batch",
+  "current_pointer_verified": false
+}

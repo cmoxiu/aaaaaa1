@@ -1,0 +1,20 @@
+{
+  "chain": "BSC",
+  "chainId": 56,
+  "address": "0x67F755137E0AE2a2aa0323c047715Bf6523116E5",
+  "names": [
+    "fraxswap / Router"
+  ],
+  "references": [
+    "fraxswap_addresses.mdx#L27"
+  ],
+  "role": "documented",
+  "path": "chains/BSC/0x67f755137e0ae2a2aa0323c047715bf6523116e5",
+  "files": 1,
+  "provider": "Sourcify",
+  "contract": "FraxswapRouter",
+  "proxy": false,
+  "match": "match",
+  "runtimeMatch": "match",
+  "status": "address_source"
+}

@@ -1,0 +1,20 @@
+{
+  "chain": "Ethereum",
+  "chainId": 1,
+  "address": "0x181EBC9deA868ED8e5EeeAef7f767D43BF390dFa",
+  "names": [
+    "RemoteAdmin"
+  ],
+  "references": [
+    "crosschain_addresses.mdx#L166"
+  ],
+  "role": "documented",
+  "path": "chains/Ethereum/0x181ebc9dea868ed8e5eeeaef7f767d43bf390dfa",
+  "files": 2,
+  "provider": "Routescan",
+  "contract": "RemoteAdmin",
+  "proxy": false,
+  "match": null,
+  "runtimeMatch": null,
+  "status": "address_source"
+}

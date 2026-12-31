@@ -1,0 +1,62 @@
+{
+  "group": "OFT-1.2.0",
+  "chain": "Somnia",
+  "chainId": 5031,
+  "implementation": "0xa093cf2c332364b19bebc3531168987e115b5748",
+  "contract": "FraxOFTUpgradeable",
+  "build": "OFT-1.2.0/FraxOFTUpgradeable",
+  "entry": "releases/OFT-1.2.0/sources/contracts/FraxOFTUpgradeable.sol",
+  "path": "releases/OFT-1.2.0/chains/Somnia/0xa093cf2c332364b19bebc3531168987e115b5748",
+  "targets": [
+    {
+      "key": "5031-0x00000000883279097a49db1f2af954ead0c77e3c",
+      "proxy": "0x00000000883279097A49dB1f2af954EAd0C77E3c",
+      "existing_basis": null,
+      "pin_file": "scripts/ops/V120/implementations/5031.json",
+      "pin_positions": [
+        2,
+        4
+      ],
+      "batch_file": "scripts/ops/V120/destinations/txs/UpgradeV120-5031.json",
+      "batch_index": 2,
+      "activation_confirmed": false
+    },
+    {
+      "key": "5031-0x000000008c3930dca540bb9b3a5d0ee78fca9a4c",
+      "proxy": "0x000000008c3930dCA540bB9B3A5D0ee78FcA9A4c",
+      "existing_basis": null,
+      "pin_file": "scripts/ops/V120/implementations/5031.json",
+      "pin_positions": [
+        2,
+        4
+      ],
+      "batch_file": "scripts/ops/V120/destinations/txs/UpgradeV120-5031.json",
+      "batch_index": 4,
+      "activation_confirmed": false
+    }
+  ],
+  "creation": {
+    "build": "OFT-1.2.0/FraxOFTUpgradeable",
+    "address": "0xa093cf2c332364b19bebc3531168987e115b5748",
+    "source": "broadcast/UpgradeV120Destination.s.sol/5031/run-latest.json",
+    "commit_field": "b32cf29c",
+    "transaction_index": 7,
+    "transaction_hash": "0xd249017b9e42a18a7f02f6cd752b95ef745c908111cf9a2a4c22ef460acc5d01",
+    "creation_type": "CREATE",
+    "prefix_bytes": 0,
+    "constructor_arguments_hex": "0000000000000000000000006f475642a6e85809b1c36fa62763669b1b48dd5b",
+    "libraries": {
+      "contracts/libraries/EIP3009Lib.sol:EIP3009Lib": "1539635f803c448b7fbeebe09dd94e17c33fae8e",
+      "contracts/libraries/EIP712Lib.sol:EIP712Lib": "7ea2f53bbd489ebc0195f3edb99ac4a87083ff55",
+      "contracts/libraries/PermitLib.sol:PermitLib": "24b8d15113493aed8f556df3d4ecc3842d3b39f8",
+      "contracts/libraries/RateLimiterLib.sol:RateLimiterLib": "3612e32988ca4db94b562d6341ce28f1299393f0"
+    },
+    "input_sha256": "66921ca565a29b79595f1dd7571f411afa9261414d3206c80d1c069b49177726",
+    "creation_code_sha256": "35188b30939b9248134f527ed3e352f4cdd33a180d7d5c8bb089111add8a9ead",
+    "receipt": "success",
+    "block": 448430910,
+    "comparison": "exact_creation_input"
+  },
+  "detail": "official_pin_and_upgrade_batch",
+  "current_pointer_verified": false
+}

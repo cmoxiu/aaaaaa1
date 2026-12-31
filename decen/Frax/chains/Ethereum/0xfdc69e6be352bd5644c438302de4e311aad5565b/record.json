@@ -1,0 +1,20 @@
+{
+  "chain": "Ethereum",
+  "chainId": 1,
+  "address": "0xfDC69e6BE352BD5644C438302DE4E311AAD5565b",
+  "names": [
+    "frxeth / FraxEtherRedemptionQueueV2"
+  ],
+  "references": [
+    "frxeth_addresses.mdx#L34"
+  ],
+  "role": "documented",
+  "path": "chains/Ethereum/0xfdc69e6be352bd5644c438302de4e311aad5565b",
+  "files": 44,
+  "provider": "Sourcify",
+  "contract": "FraxEtherRedemptionQueueV2",
+  "proxy": false,
+  "match": "exact_match",
+  "runtimeMatch": "exact_match",
+  "status": "address_source"
+}

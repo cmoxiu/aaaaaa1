@@ -1,0 +1,29 @@
+{
+  "optimizer": {
+    "enabled": true,
+    "runs": 2000000,
+    "details": {
+      "constantOptimizer": true,
+      "cse": true,
+      "deduplicate": true,
+      "jumpdestRemover": true,
+      "inliner": true,
+      "orderLiterals": true,
+      "peephole": true,
+      "yul": true
+    }
+  },
+  "outputSelection": {
+    "*": {
+      "*": [
+        "evm.bytecode",
+        "evm.deployedBytecode",
+        "devdoc",
+        "userdoc",
+        "metadata",
+        "abi"
+      ]
+    }
+  },
+  "libraries": {}
+}

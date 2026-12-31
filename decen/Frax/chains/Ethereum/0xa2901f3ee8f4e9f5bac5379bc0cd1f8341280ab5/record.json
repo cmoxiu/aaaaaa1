@@ -1,0 +1,21 @@
+{
+  "chain": "Ethereum",
+  "chainId": 1,
+  "address": "0xA2901F3EE8f4E9F5baC5379BC0CD1F8341280AB5",
+  "names": [
+    "frxeth / BeaconOracle"
+  ],
+  "references": [
+    "frxeth_addresses.mdx#L29",
+    "frxeth_addresses.mdx#L37"
+  ],
+  "role": "documented",
+  "path": "chains/Ethereum/0xa2901f3ee8f4e9f5bac5379bc0cd1f8341280ab5",
+  "files": 44,
+  "provider": "Sourcify",
+  "contract": "BeaconOracle",
+  "proxy": false,
+  "match": "exact_match",
+  "runtimeMatch": "exact_match",
+  "status": "address_source"
+}

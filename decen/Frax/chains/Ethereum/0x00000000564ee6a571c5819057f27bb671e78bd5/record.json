@@ -1,0 +1,28 @@
+{
+  "chain": "Ethereum",
+  "chainId": 1,
+  "address": "0x00000000564ee6a571C5819057f27bb671E78Bd5",
+  "names": [
+    "ERC4626RedeemUSTB Proxy"
+  ],
+  "references": [
+    "frxusd-mint-and-redeem-routes.mdx#L38"
+  ],
+  "role": "documented",
+  "path": "chains/Ethereum/0x00000000564ee6a571c5819057f27bb671e78bd5",
+  "files": 13,
+  "provider": "Routescan",
+  "contract": "Frax1967Proxy",
+  "proxy": true,
+  "match": null,
+  "runtimeMatch": null,
+  "implementations": [
+    {
+      "address": "0x4Ffd2fB49dc1386288e58040B65d6b76B56699cE",
+      "basis": "Routescan",
+      "files": 13,
+      "path": "chains/Ethereum/0x4ffd2fb49dc1386288e58040b65d6b76b56699ce"
+    }
+  ],
+  "status": "proxy_and_implementation"
+}

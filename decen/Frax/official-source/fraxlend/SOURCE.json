@@ -1,0 +1,172 @@
+{
+  "repository": "https://github.com/FraxFinance/fraxlend",
+  "branch": "main",
+  "commit": "2bed49d4dcc6702d92dede825c3424893517d841",
+  "collected": "2026-12-31",
+  "deployment_match": "unverified",
+  "source_counts": {
+    "solidity": 20,
+    "rust": 0
+  },
+  "package_json_license": "MIT",
+  "per_source_file_license_markers": {
+    "ISC": 18,
+    "UNLICENSED": 1,
+    "MIT": 1
+  },
+  "external_solidity_imports": [
+    "@openzeppelin/contracts/access/Ownable.sol",
+    "@openzeppelin/contracts/access/Ownable2Step.sol",
+    "@openzeppelin/contracts/interfaces/IERC20.sol",
+    "@openzeppelin/contracts/security/ReentrancyGuard.sol",
+    "@openzeppelin/contracts/token/ERC20/ERC20.sol",
+    "@openzeppelin/contracts/token/ERC20/IERC20.sol",
+    "@openzeppelin/contracts/token/ERC20/extensions/IERC20Metadata.sol",
+    "@openzeppelin/contracts/token/ERC20/utils/SafeERC20.sol",
+    "@openzeppelin/contracts/utils/Strings.sol",
+    "@openzeppelin/contracts/utils/introspection/IERC165.sol",
+    "@openzeppelin/contracts/utils/math/SafeCast.sol",
+    "@rari-capital/solmate/src/utils/SSTORE2.sol",
+    "solidity-bytes-utils/contracts/BytesLib.sol"
+  ],
+  "upstream_files": [
+    {
+      "path": "foundry.toml",
+      "bytes": 439,
+      "git_blob": "bae55f0bfd98d5d0a1343454c63824da7a221480",
+      "sha256": "49d0eff45495b3e566833fdce3cd15c970b51075bf616ad14c8c68064b3a66a8"
+    },
+    {
+      "path": "package.json",
+      "bytes": 1228,
+      "git_blob": "1a0366ac3727a21df33eb5f2b1ddd161b5ef0a1c",
+      "sha256": "09761473c984f0015a6d47df9b6aff979741066ece1c985bc9664a58069cdde8"
+    },
+    {
+      "path": "remappings.txt",
+      "bytes": 55,
+      "git_blob": "70e0a00d696a33f24885adf71bb15ba5a78c5abd",
+      "sha256": "693cfa9fa766a4858aa1402311a1470c68585cd818736e23872f089aca376e86"
+    },
+    {
+      "path": "src/contracts/FraxlendPair.sol",
+      "bytes": 27914,
+      "git_blob": "5133f41c73f49a3b1dcca94f91ac28a66d858340",
+      "sha256": "833fa431242d65b2994a52e7863d274bd88e9cf707a6a1b78c44fcd2fa307c51"
+    },
+    {
+      "path": "src/contracts/FraxlendPairAccessControl.sol",
+      "bytes": 8662,
+      "git_blob": "da74830110c4fa63778c30d954afe8113f19cbc6",
+      "sha256": "33405b46f1a7aca4c8e135e58b711f8834fa3871469d6b39ef976ec476aceab3"
+    },
+    {
+      "path": "src/contracts/FraxlendPairAccessControlErrors.sol",
+      "bytes": 1549,
+      "git_blob": "69945f5da99695b8399dab1ac1a01814d2aa197a",
+      "sha256": "7f5f58aa99c9b660d0260041622c30761c6b409f3cc27e30315f26551d6b7a4a"
+    },
+    {
+      "path": "src/contracts/FraxlendPairConstants.sol",
+      "bytes": 2682,
+      "git_blob": "3bba4e00d2218fbc0b9a48bfa62341f2200754ef",
+      "sha256": "2b91fca043cab387a652dca5352d54ce4a1a93d88a527680c0cb88499602ebb7"
+    },
+    {
+      "path": "src/contracts/FraxlendPairCore.sol",
+      "bytes": 61728,
+      "git_blob": "ad3be86d383ffa3dde691f8960c82d4101760fbb",
+      "sha256": "f94fba941433ecc98b834ccc3ebb203fa2f76dbbbbb4b0f8f3dc0603851f0587"
+    },
+    {
+      "path": "src/contracts/FraxlendPairDeployer.sol",
+      "bytes": 16647,
+      "git_blob": "ee4787a0c4088d44dff6d33fce7e01a9661e7f86",
+      "sha256": "738f4e5cdfacae8002e17f30604b0bd4a5904742ac3c0892f47770e78474a999"
+    },
+    {
+      "path": "src/contracts/FraxlendPairRegistry.sol",
+      "bytes": 5013,
+      "git_blob": "0179e8770516b888f914fba6553650fa2f15fba5",
+      "sha256": "5f128c0c44f4c1f2799b16da14e4a78e2a5ad92ec86719a3711e4e92fc81c3a7"
+    },
+    {
+      "path": "src/contracts/FraxlendWhitelist.sol",
+      "bytes": 2299,
+      "git_blob": "ce58baa182e4da1f69eeb7cbfb2e9a6d88588662",
+      "sha256": "ccb0ac9089d8e4c638d65fc58f9cb5f65d0a8251c9005b375f351d395f470974"
+    },
+    {
+      "path": "src/contracts/LinearInterestRate.sol",
+      "bytes": 5075,
+      "git_blob": "7f25804cb66f50ef180670ca7e8913821c4b06d5",
+      "sha256": "66feca714057a53d16b5db22ced17cd72fc6de8c614441c1c8994595da4825ba"
+    },
+    {
+      "path": "src/contracts/Timelock2Step.sol",
+      "bytes": 5624,
+      "git_blob": "373c16abe8df6d35e866bcb5a30252aebd94435f",
+      "sha256": "5f58bcd19aa17a1ffa7cb3a01d550b009e83af5b584bae9aa8094e26788ab746"
+    },
+    {
+      "path": "src/contracts/VariableInterestRate.sol",
+      "bytes": 9666,
+      "git_blob": "7fad120d0253836c00d59928ec4b5ce2e6d99883",
+      "sha256": "672273c0be5d21f8af7338592a13fb6c20ac4b51e74e06d29e81ec3c8f117c85"
+    },
+    {
+      "path": "src/contracts/interfaces/IDualOracle.sol",
+      "bytes": 1325,
+      "git_blob": "2fb2a290809aae954e4e20cadaf3cb78cbbe8ae4",
+      "sha256": "82c10fa92f8b80f8bf463f6f754f2ea953849ccf274642089618973b2af0d95c"
+    },
+    {
+      "path": "src/contracts/interfaces/IFraxlendPair.sol",
+      "bytes": 7550,
+      "git_blob": "d15a12bf3689412ba1282930e905bad792dd8b1b",
+      "sha256": "27acfaf86498761b92462728c77ebb7e03d904fb24c282a302976415aa0965f5"
+    },
+    {
+      "path": "src/contracts/interfaces/IFraxlendPairRegistry.sol",
+      "bytes": 1151,
+      "git_blob": "600c74e9598b19136bd8246df74d33d6182d5188",
+      "sha256": "02d238c93dae15bbe771fdf69f90cbf8a0f6bb2df788035a037360ef35b79864"
+    },
+    {
+      "path": "src/contracts/interfaces/IFraxlendWhitelist.sol",
+      "bytes": 788,
+      "git_blob": "29958b9f0a02c87e293193857146fb88bae96803",
+      "sha256": "a7790fd86302cef05f97e41d1519584048e48a857718f05a9d92a3eb53d34a66"
+    },
+    {
+      "path": "src/contracts/interfaces/IRateCalculator.sol",
+      "bytes": 421,
+      "git_blob": "ffc768393efd0caa77d23d18c87325e015472432",
+      "sha256": "08ab4f1e741831af2a7ee7c1f6eec8155384409a69ba1297eb0fbd28efbee789"
+    },
+    {
+      "path": "src/contracts/interfaces/IRateCalculatorV2.sol",
+      "bytes": 413,
+      "git_blob": "329253f235966eac775ca99c2908e1799d0306cf",
+      "sha256": "288be55c5693f55c8a323c9e0db99bd449c28783ac8bfee6f0db64db94b2779e"
+    },
+    {
+      "path": "src/contracts/interfaces/ISwapper.sol",
+      "bytes": 306,
+      "git_blob": "1bd49d500394292cb7e34f7d0d3c2d40a44929b3",
+      "sha256": "f7253b3d0e5053a916bb05ead517e1767556531bad195cc0c150f0305466eb7c"
+    },
+    {
+      "path": "src/contracts/libraries/SafeERC20.sol",
+      "bytes": 3275,
+      "git_blob": "ba45d43e5ba809151464de4840767b006bee5436",
+      "sha256": "0b0227e9ad5e8ce2d35dcb67c9578bae5ce587c7978b2b59e555da5e99e32370"
+    },
+    {
+      "path": "src/contracts/libraries/VaultAccount.sol",
+      "bytes": 1674,
+      "git_blob": "3a7ad956c83d4e32f811d5751acef9b88cb1b0c8",
+      "sha256": "744acacdbc112eaa7622878df0cc649730900c11614bd94bbe053cf31c8e1c3b"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "chain": "Ethereum",
+  "chainId": 1,
+  "address": "0x5acAf61d339dd123e60ba450Ea38fbC49445007C",
+  "names": [
+    "frxeth / EtherRouter"
+  ],
+  "references": [
+    "frxeth_addresses.mdx#L32"
+  ],
+  "role": "documented",
+  "path": "chains/Ethereum/0x5acaf61d339dd123e60ba450ea38fbc49445007c",
+  "files": 44,
+  "provider": "Sourcify",
+  "contract": "EtherRouter",
+  "proxy": false,
+  "match": "exact_match",
+  "runtimeMatch": "exact_match",
+  "status": "address_source"
+}

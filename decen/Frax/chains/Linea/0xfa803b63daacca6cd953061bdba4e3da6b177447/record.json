@@ -1,0 +1,20 @@
+{
+  "chain": "Linea",
+  "chainId": 59144,
+  "address": "0xfa803b63DaACCa6CD953061BDBa4E3da6b177447",
+  "names": [
+    "RemoteAdmin"
+  ],
+  "references": [
+    "crosschain_addresses.mdx#L170"
+  ],
+  "role": "documented",
+  "path": "chains/Linea/0xfa803b63daacca6cd953061bdba4e3da6b177447",
+  "files": 2,
+  "provider": "Sourcify",
+  "contract": "RemoteAdmin",
+  "proxy": false,
+  "match": "match",
+  "runtimeMatch": "match",
+  "status": "address_source"
+}

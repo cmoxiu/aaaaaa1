@@ -1,0 +1,20 @@
+{
+  "chain": "Ethereum",
+  "chainId": 1,
+  "address": "0xc2544A32872A91F4A553b404C6950e89De901fdb",
+  "names": [
+    "FPIS"
+  ],
+  "references": [
+    "frax-tokens.mdx#L25"
+  ],
+  "role": "documented",
+  "path": "chains/Ethereum/0xc2544a32872a91f4a553b404c6950e89de901fdb",
+  "files": 1,
+  "provider": "Sourcify",
+  "contract": "FPIS",
+  "proxy": false,
+  "match": "match",
+  "runtimeMatch": "match",
+  "status": "address_source"
+}

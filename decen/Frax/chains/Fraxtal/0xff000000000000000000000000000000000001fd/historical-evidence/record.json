@@ -1,0 +1,23 @@
+{
+  "key": "252-0xff000000000000000000000000000000000001fd",
+  "chain": "Fraxtal",
+  "chain_id": 252,
+  "address": "0xff000000000000000000000000000000000001Fd",
+  "name": "LFRAX",
+  "primary": "04-05-Frax/chains/Fraxtal/0xff000000000000000000000000000000000001fd/record.json",
+  "historical_proxy": "04-05-Frax/chains/Fraxtal/0xfc00000000000000000000000000000000000001/sources/node_modules/@openzeppelin-4/contracts/proxy/transparent/TransparentUpgradeableProxy.sol",
+  "shell_build": "shell",
+  "current_pointer_verified": false,
+  "genesis_business_runtime_matched": false,
+  "genesis_shell_runtime_matched": true,
+  "latest_implementation_verified": false,
+  "historical_proxy_basis": "genesis_exact",
+  "genesis_proxy": {
+    "sha256": "82ae4b150358efb3b03d8de58fd420f354f117765c07a72d219883a055109cb7",
+    "bytes": 3959,
+    "path": "复核/第九轮/genesis-code/82ae4b150358efb3b03d8de58fd420f354f117765c07a72d219883a055109cb7.bin",
+    "genesis_key": "ff000000000000000000000000000000000001fd",
+    "initial_implementation": "0x0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "note": "创世配置包含完全匹配的代理壳，初始实现槽为零，无法确认后来业务实现。"
+}

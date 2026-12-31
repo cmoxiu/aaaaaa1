@@ -1,0 +1,20 @@
+{
+  "chain": "Ethereum",
+  "chainId": 1,
+  "address": "0xa8478781D9605E17c3b4c9C79e7127c4597116E4",
+  "names": [
+    "frxusd / FXB Factory"
+  ],
+  "references": [
+    "frxusd_addresses.mdx#L101"
+  ],
+  "role": "documented",
+  "path": "chains/Ethereum/0xa8478781d9605e17c3b4c9c79e7127c4597116e4",
+  "files": 20,
+  "provider": "Sourcify",
+  "contract": "FXBFactory",
+  "proxy": false,
+  "match": "match",
+  "runtimeMatch": "match",
+  "status": "address_source"
+}

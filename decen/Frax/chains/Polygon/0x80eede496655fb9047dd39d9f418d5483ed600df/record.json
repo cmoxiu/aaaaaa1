@@ -1,0 +1,30 @@
+{
+  "chain": "Polygon",
+  "chainId": 137,
+  "address": "0x80Eede496655FB9047dd39d9f418d5483ED600df",
+  "names": [
+    "OFT / frxUSD",
+    "frxUSD"
+  ],
+  "references": [
+    "crosschain_addresses.mdx#L48",
+    "frxusd-frxusd-contracts.mdx#L30"
+  ],
+  "role": "documented",
+  "path": "chains/Polygon/0x80eede496655fb9047dd39d9f418d5483ed600df",
+  "files": 1,
+  "provider": "Sourcify",
+  "contract": "TransparentUpgradeableProxy",
+  "proxy": true,
+  "match": "match",
+  "runtimeMatch": "match",
+  "implementations": [
+    {
+      "address": "0x05a4a277866db17f20A118630FdE7C35e0da2112",
+      "basis": "Sourcify",
+      "files": 67,
+      "path": "chains/Polygon/0x05a4a277866db17f20a118630fde7c35e0da2112"
+    }
+  ],
+  "status": "proxy_and_implementation"
+}

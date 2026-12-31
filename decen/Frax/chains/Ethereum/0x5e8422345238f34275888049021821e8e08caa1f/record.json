@@ -1,0 +1,22 @@
+{
+  "chain": "Ethereum",
+  "chainId": 1,
+  "address": "0x5e8422345238f34275888049021821e8e08caa1f",
+  "names": [
+    "frxeth / frxETH",
+    "frxETH"
+  ],
+  "references": [
+    "frxeth_addresses.mdx#L13",
+    "frax-tokens.mdx#L15"
+  ],
+  "role": "documented",
+  "path": "chains/Ethereum/0x5e8422345238f34275888049021821e8e08caa1f",
+  "files": 15,
+  "provider": "Sourcify",
+  "contract": "frxETH",
+  "proxy": false,
+  "match": "exact_match",
+  "runtimeMatch": "exact_match",
+  "status": "address_source"
+}

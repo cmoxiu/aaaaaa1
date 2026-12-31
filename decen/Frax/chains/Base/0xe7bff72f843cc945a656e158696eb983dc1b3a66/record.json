@@ -1,0 +1,21 @@
+{
+  "chain": "Base",
+  "chainId": 8453,
+  "address": "0xE7bFf72F843CC945a656e158696eb983dc1b3A66",
+  "names": [
+    "Implementation / OFT / sfrxUSD"
+  ],
+  "references": [],
+  "role": "implementation",
+  "implementationFor": [
+    "0x91A3f8a8d7a881fBDfcfEcd7A2Dc92a46DCfa14e"
+  ],
+  "path": "chains/Base/0xe7bff72f843cc945a656e158696eb983dc1b3a66",
+  "files": 62,
+  "provider": "Sourcify",
+  "contract": "SFrxUSDOFTUpgradeable",
+  "proxy": false,
+  "match": "match",
+  "runtimeMatch": "match",
+  "status": "address_source"
+}

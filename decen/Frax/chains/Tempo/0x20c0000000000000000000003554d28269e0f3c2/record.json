@@ -1,0 +1,16 @@
+{
+  "chain": "Tempo",
+  "chainId": 4217,
+  "address": "0x20C0000000000000000000003554d28269E0f3c2",
+  "names": [
+    "frxUSD"
+  ],
+  "references": [
+    "frxusd-frxusd-contracts.mdx#L37"
+  ],
+  "role": "documented",
+  "path": "chains/Tempo/0x20c0000000000000000000003554d28269e0f3c2",
+  "files": 0,
+  "note": "原生 TIP-20 资产。项目的适配器单独收录，未引入第三方链的底层运行时代码。",
+  "status": "native_asset"
+}

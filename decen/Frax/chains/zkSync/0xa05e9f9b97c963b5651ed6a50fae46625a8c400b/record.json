@@ -1,0 +1,43 @@
+{
+  "chain": "zkSync",
+  "chainId": 324,
+  "address": "0xa05e9f9b97c963b5651ed6a50fae46625a8c400b",
+  "names": [
+    "MintRedeemHop"
+  ],
+  "references": [
+    "stake.mdx#L72"
+  ],
+  "role": "documented",
+  "path": "chains/zkSync/0xa05e9f9b97c963b5651ed6a50fae46625a8c400b",
+  "files": 0,
+  "referenceSource": "official-source/fraxtal-lz-hop/src/contracts/hop/RemoteMintRedeemHop.sol",
+  "note": "有 zkSync 原生字节码与回执，历史源码未复编匹配。",
+  "status": "official_reference",
+  "versionEvidence": {
+    "chain": "zkSync",
+    "chainId": 324,
+    "address": "0xa05e9f9b97c963b5651ed6a50fae46625a8c400b",
+    "names": [
+      "MintRedeemHop"
+    ],
+    "record": "chains/zkSync/0xa05e9f9b97c963b5651ed6a50fae46625a8c400b/record.json",
+    "original_reference": "official-source/fraxtal-lz-hop/src/contracts/hop/RemoteMintRedeemHop.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "publication_status": "zksync_factory_dep_receipt",
+    "evidence": "../复核/第五轮/hop5.json",
+    "commit": "c328b013cdd4c55e54e5c92c8b7d8937870182df",
+    "historical_source": "versions/Hop/fraxtal-lz-hop/c328b013cd/src/contracts/hop/RemoteMintRedeemHop.sol",
+    "build": null,
+    "input_matches": null,
+    "receipt_consistent": null,
+    "entry_same_as_snapshot": false,
+    "publication": "broadcast/DeployRemoteHopZkSync.sol/324/run-latest.json",
+    "argument_basis": "additionalContracts.initCode",
+    "result": "native_uncompiled",
+    "assessment": "有 zkSync 原生字节码与回执，历史源码未复编匹配",
+    "reference": "official-source/fraxtal-lz-hop/src/contracts/hop/RemoteMintRedeemHop.sol",
+    "qualification": ""
+  }
+}

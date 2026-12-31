@@ -1,0 +1,28 @@
+{
+  "chain": "Polygon",
+  "chainId": 137,
+  "address": "0x64445f0aecC51E94aD52d8AC56b7190e764E561a",
+  "names": [
+    "OFT / WFRAX"
+  ],
+  "references": [
+    "crosschain_addresses.mdx#L52"
+  ],
+  "role": "documented",
+  "path": "chains/Polygon/0x64445f0aecc51e94ad52d8ac56b7190e764e561a",
+  "files": 1,
+  "provider": "Sourcify",
+  "contract": "TransparentUpgradeableProxy",
+  "proxy": true,
+  "match": "match",
+  "runtimeMatch": "match",
+  "implementations": [
+    {
+      "address": "0xe70c5fdD87C69e06aCff6761928548c18e154834",
+      "basis": "Sourcify",
+      "files": 62,
+      "path": "chains/Polygon/0xe70c5fdd87c69e06acff6761928548c18e154834"
+    }
+  ],
+  "status": "proxy_and_implementation"
+}

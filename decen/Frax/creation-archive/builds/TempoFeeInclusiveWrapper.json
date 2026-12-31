@@ -1,0 +1,74 @@
+{
+  "build_id": "TempoFeeInclusiveWrapper",
+  "entry": "04-05-Frax/creation-archive/sources/tempo/src/contracts/hop/TempoFeeInclusiveWrapper.sol",
+  "family": "tempo",
+  "solc": "0.8.23+commit.f704f362",
+  "contract": "TempoFeeInclusiveWrapper",
+  "unit": "src/contracts/hop/TempoFeeInclusiveWrapper.sol",
+  "source_count": 36,
+  "sources_root": "04-05-Frax/creation-archive/sources/tempo",
+  "source_digests": {
+    "@fraxfinance/layerzero-v2-upgradeable/oapp/contracts/oapp/OAppCoreUpgradeable.sol": "a257ac5135cb434b3e61dc9f2ac29699ac7ecf5185a86a31586093d4539210e8",
+    "@fraxfinance/layerzero-v2-upgradeable/oapp/contracts/oapp/OAppSenderUpgradeable.sol": "04db6ce8456180aaa04f882e7a43b83ec29de6803b5864d2af27134c510a94c4",
+    "@fraxfinance/layerzero-v2-upgradeable/oapp/contracts/oapp/interfaces/IOAppCore.sol": "041dd35f0a4a22425614414c05cd5aae6ce7e4b5b86b0350045e57c0ed3cbf1b",
+    "@fraxfinance/layerzero-v2-upgradeable/oapp/contracts/oft/interfaces/IOFT.sol": "fb489b557f866861d267b29b15a59720bb7b34d22dde54865c3f785dc902316a",
+    "@layerzerolabs/lz-evm-protocol-v2/contracts/interfaces/ILayerZeroEndpointV2.sol": "a88fb702b371527c3791d7e5c168c1157d39021ed29b51e627e02973e6a740e0",
+    "@layerzerolabs/lz-evm-protocol-v2/contracts/interfaces/IMessageLibManager.sol": "ffc33e319ab5e9d1392d16f8716625bcfb1dc34b744551f87dad1c0eb3ad11f1",
+    "@layerzerolabs/lz-evm-protocol-v2/contracts/interfaces/IMessagingChannel.sol": "9d0100f7cede83d5a4f6c9e03d6bfd24f861e9331b298ca4c73f99b161c718d5",
+    "@layerzerolabs/lz-evm-protocol-v2/contracts/interfaces/IMessagingComposer.sol": "5e7e5a47a477dcf05c034d5135bf6516119af881ea78d586805eee0ad5ab6b12",
+    "@layerzerolabs/lz-evm-protocol-v2/contracts/interfaces/IMessagingContext.sol": "b7f081828b8d0d206833953ebd73101bb28ac62541e7e8365fddc38eb440a92a",
+    "@openzeppelin/contracts-4.8.1/token/ERC20/IERC20.sol": "94f23e4af51a18c2269b355b8c7cf4db8003d075c9c541019eb8dcf4122864d5",
+    "@openzeppelin/contracts-4.8.1/token/ERC20/extensions/draft-IERC20Permit.sol": "3e7aa0e0f69eec8f097ad664d525e7b3f0a3fda8dcdd97de5433ddb131db86ef",
+    "@openzeppelin/contracts-4.8.1/token/ERC20/utils/SafeERC20.sol": "0c8a43f12ac2081c6194d54da96f02ebc457760d6514f6b940689719fcef8c0a",
+    "@openzeppelin/contracts-4.8.1/utils/Address.sol": "8160a4242e8a7d487d940814e5279d934e81f0436689132a4e73394bab084a6d",
+    "@openzeppelin/contracts-upgradeable-4.8.1/access/OwnableUpgradeable.sol": "da66c17044345dc892d85bd7ddc9745d25df0b3dacfba8f84eb87c60d6e40fe3",
+    "@openzeppelin/contracts-upgradeable-4.8.1/proxy/utils/Initializable.sol": "98ce2984e449716f24043a8c11bbe969a6d34878b1d522b92c88d62708ba3376",
+    "@openzeppelin/contracts-upgradeable-4.8.1/utils/AddressUpgradeable.sol": "1d7d481b79fd54d957c9a0696f6227f7799fec01d8ba41f5c130a7cc6b4eddc9",
+    "@openzeppelin/contracts-upgradeable-4.8.1/utils/ContextUpgradeable.sol": "5fb301961e45cb482fe4e05646d2f529aa449fe0e90c6671475d6a32356fa2d4",
+    "@openzeppelin/contracts/interfaces/IERC1363.sol": "9c3a75a925a6dac9e88b03cddc58d42fe3131b0aaaad84408521f3f7af2f991b",
+    "@openzeppelin/contracts/interfaces/IERC165.sol": "dfb3f56fa928a7c6cae41a7ce2c86b9210fa18d33fa26389099d66a0fa790368",
+    "@openzeppelin/contracts/interfaces/IERC20.sol": "0158e2d3e0e28bedd99eec13dcf1a8aa3a70a5b7e4bb2ad709609c95fcc740d1",
+    "@openzeppelin/contracts/token/ERC20/IERC20.sol": "01b6f5c4fa45fd38822b286ecef6daf983d27306dd6362496fa71b3e4600b72c",
+    "@openzeppelin/contracts/token/ERC20/utils/SafeERC20.sol": "ac1fd9fa99b194a8db8dfa9ae8e3ff44feaa8f16668241fd2b66ae8b47d7c082",
+    "@openzeppelin/contracts/utils/ReentrancyGuard.sol": "32fbb1c908ec1b4de85cc1bb10091aebd5816ffe80dfdd5ca5e084fbea67a462",
+    "@openzeppelin/contracts/utils/introspection/IERC165.sol": "9055c2994b37dea1a41b7b7926dcb510f05dbe2540b0aafc5fbee9558fffd0ca",
+    "src/contracts/hop/TempoFeeInclusiveWrapper.sol": "6e8379ae85b5aeb51326c28ef211c383e10eaa62cfca8e0ebbbadd90cb531c5a",
+    "tempo-std/StdPrecompiles.sol": "ab44dedb70191eba3554244ba8ee805858c84c79e75cf316eb022b91ba92bc8d",
+    "tempo-std/interfaces/IAccountKeychain.sol": "079d52c1385c778049e08fd113d4602e3ed49b7db7fbc52c0a305b57ad436801",
+    "tempo-std/interfaces/IFeeAMM.sol": "4867559c10b6d3322b4306fc588733211ead2d8f51f70f0abfbd1ef97f5dddff",
+    "tempo-std/interfaces/IFeeManager.sol": "d0d50bf53a30d2aabd4dc26a5e83f1db1e5363ab2d534a2eb1b91f0e7516a5c4",
+    "tempo-std/interfaces/INonce.sol": "e256aab1c3a1be6dcc392c8e80544e49657be0ed18210bc090f49b83e67cdebc",
+    "tempo-std/interfaces/IStablecoinDEX.sol": "88dbb90abccea920f9d21188e7450ac5f2bb8244ad75cc568a5b261edba40da0",
+    "tempo-std/interfaces/ITIP20.sol": "485b6a1c90bd255e9ad4a75dd2baef6b0e9472fcdfe5b067236d515bd5f339c0",
+    "tempo-std/interfaces/ITIP20Factory.sol": "dbfa07838caf1734b00ab545f7b0d47a0c6261f1cf5fbfd8f02d8352b9286a6a",
+    "tempo-std/interfaces/ITIP20RewardsRegistry.sol": "f853817787a4446f8a6f86d3df36aeb3804a24b72e47443dc23d7cf44653b44e",
+    "tempo-std/interfaces/ITIP403Registry.sol": "5d8469001041c320b6f7a543b86ee9547dfb37ff9805db6ae45a40459ff90e37",
+    "tempo-std/interfaces/IValidatorConfig.sol": "ef36f8f4981d11e37090fd2bb8c98afab2590c21287d7732e4ba971810716499"
+  },
+  "standard_input_sha256": "7320267070d7d9e81b4710e12db97bf74ac81876da1995e798f291a01bf084aa",
+  "compiled_output_sha256": "f0792f643b97c9e91a47f34300590edfc74c1c1a29167206588432cebef5feab",
+  "creation_sha256": "add332437bc4bf0b2497fef952f19e502503b39dad92db9828652b00b87af80a",
+  "runtime_template_sha256": "12b63172a7b38706cd2e99942279c581529f7278de708c46967713c9ffe446ef",
+  "settings": {
+    "evmVersion": "shanghai",
+    "metadata": {
+      "appendCBOR": false,
+      "bytecodeHash": "none"
+    },
+    "optimizer": {
+      "enabled": true,
+      "runs": 200
+    },
+    "outputSelection": {
+      "src/contracts/hop/TempoFeeInclusiveWrapper.sol": {
+        "TempoFeeInclusiveWrapper": [
+          "abi",
+          "metadata",
+          "evm.bytecode.object",
+          "evm.deployedBytecode.object"
+        ]
+      }
+    },
+    "viaIR": true
+  }
+}

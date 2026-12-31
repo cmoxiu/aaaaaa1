@@ -1,0 +1,36 @@
+{
+  "group": "Hop-2.0.2",
+  "chain": "Fraxtal",
+  "chainId": 252,
+  "implementation": "0x190738266d9f8e71efb71357b294d713af650026",
+  "contract": "FraxtalHopV201",
+  "build": "Hop-2.0.2/FraxtalHopV201",
+  "entry": "releases/Hop-2.0.2/sources/src/contracts/hop/FraxtalHopV201.sol",
+  "path": "releases/Hop-2.0.2/chains/Fraxtal/0x190738266d9f8e71efb71357b294d713af650026",
+  "targets": [
+    {
+      "key": "252-0x00000000e18afc20afe54d4b2c8688bb60c06b36",
+      "proxy": "0x00000000e18aFc20Afe54d4B2C8688bB60c06B36",
+      "existing_basis": "Hop v2.0.2 published deployment, activation unconfirmed"
+    }
+  ],
+  "creation": {
+    "build": "Hop-2.0.2/FraxtalHopV201",
+    "address": "0x190738266d9f8e71efb71357b294d713af650026",
+    "source": "hop-v2/broadcast/UpgradeFraxtalHopV2.s.sol/252/run-latest.json",
+    "commit_field": "43f99bc",
+    "transaction_index": 0,
+    "transaction_hash": "0xcfa67b6cb8c8d32700a72e45db4009870d51102652dcef96bc9ff847101e7d3a",
+    "creation_type": "CREATE2",
+    "prefix_bytes": 32,
+    "constructor_arguments_hex": "",
+    "libraries": {},
+    "input_sha256": "661e35471db32b87658019cd4febc52bafe5c84a050bf0501d2a350df5c4b84e",
+    "creation_code_sha256": "5f3cd6e50c161ec7dc6fbfa22ce8c1e5f830017016d501e197b62c04145b2a3e",
+    "receipt": "success",
+    "block": 43091001,
+    "comparison": "exact_creation_input"
+  },
+  "detail": "official_hop_2.0.2_release",
+  "current_pointer_verified": false
+}

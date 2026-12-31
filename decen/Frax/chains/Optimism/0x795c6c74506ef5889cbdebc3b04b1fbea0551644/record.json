@@ -1,0 +1,21 @@
+{
+  "chain": "Optimism",
+  "chainId": 10,
+  "address": "0x795C6C74506eF5889CBDebc3b04b1FBeA0551644",
+  "names": [
+    "Implementation / OFT / WFRAX"
+  ],
+  "references": [],
+  "role": "implementation",
+  "implementationFor": [
+    "0x64445f0aecC51E94aD52d8AC56b7190e764E561a"
+  ],
+  "path": "chains/Optimism/0x795c6c74506ef5889cbdebc3b04b1fbea0551644",
+  "files": 62,
+  "provider": "Sourcify",
+  "contract": "WFRAXTokenOFTUpgradeable",
+  "proxy": false,
+  "match": "match",
+  "runtimeMatch": "match",
+  "status": "address_source"
+}

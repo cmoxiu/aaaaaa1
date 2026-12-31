@@ -1,0 +1,44 @@
+{
+  "chain": "Hyperliquid",
+  "chainId": 999,
+  "address": "0x954286118E93df807aB6f99aE0454f8710f0a8B9",
+  "names": [
+    "RemoteAdmin"
+  ],
+  "references": [
+    "crosschain_addresses.mdx#L167"
+  ],
+  "role": "documented",
+  "path": "chains/Hyperliquid/0x954286118e93df807ab6f99ae0454f8710f0a8b9",
+  "files": 0,
+  "referenceSource": "versions/Hop/hop-v2/eb5226c1e5/src/contracts/RemoteAdmin.sol",
+  "note": "创建输入匹配，缺成功回执。",
+  "status": "official_reference",
+  "repositorySnapshot": "official-source/hop-v2/src/contracts/RemoteAdmin.sol",
+  "versionEvidence": {
+    "chain": "Hyperliquid",
+    "chainId": 999,
+    "address": "0x954286118E93df807aB6f99aE0454f8710f0a8B9",
+    "names": [
+      "RemoteAdmin"
+    ],
+    "record": "chains/Hyperliquid/0x954286118e93df807ab6f99ae0454f8710f0a8b9/record.json",
+    "original_reference": "official-source/hop-v2/src/contracts/RemoteAdmin.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "publication_status": "pending",
+    "evidence": "../复核/第五轮/hop5.json",
+    "commit": "eb5226c1e5bc1811310af4fc636749635adea769",
+    "historical_source": "versions/Hop/hop-v2/eb5226c1e5/src/contracts/RemoteAdmin.sol",
+    "build": "b6209a07c584a9a9310605aa00a168764f391e209ad4b5887b763697013b5716",
+    "input_matches": true,
+    "receipt_consistent": false,
+    "entry_same_as_snapshot": true,
+    "publication": "broadcast/DeployRemoteHopV2Hyperliquid.s.sol/999/run-1772512554888.json",
+    "argument_basis": "transactions.arguments",
+    "result": "input_only",
+    "assessment": "创建输入匹配，缺成功回执",
+    "reference": "versions/Hop/hop-v2/eb5226c1e5/src/contracts/RemoteAdmin.sol",
+    "qualification": ""
+  }
+}

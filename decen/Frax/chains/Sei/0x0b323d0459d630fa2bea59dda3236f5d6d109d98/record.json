@@ -1,0 +1,28 @@
+{
+  "chain": "Sei",
+  "chainId": 1329,
+  "address": "0x0B323d0459D630fa2BeA59dDA3236F5d6d109d98",
+  "names": [
+    "Implementation / OFT / WFRAX"
+  ],
+  "references": [],
+  "role": "implementation",
+  "implementationFor": [
+    "0x64445f0aecC51E94aD52d8AC56b7190e764E561a"
+  ],
+  "path": "chains/Sei/0x0b323d0459d630fa2bea59dda3236f5d6d109d98",
+  "files": 0,
+  "referenceSource": "official-source/frax-oft-upgradeable/contracts/WFRAXTokenOFTUpgradeable.sol",
+  "status": "official_reference",
+  "releaseEvidence": [
+    {
+      "release": "OFT-1.2.0",
+      "role": "implementation",
+      "implementation": "0x0b323d0459d630fa2bea59dda3236f5d6d109d98",
+      "path": "releases/OFT-1.2.0/chains/Sei/0x0b323d0459d630fa2bea59dda3236f5d6d109d98",
+      "creation_match": true,
+      "receipt": "success",
+      "current_pointer_verified": false
+    }
+  ]
+}

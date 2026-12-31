@@ -1,0 +1,20 @@
+{
+  "chain": "Robinhood",
+  "chainId": 4663,
+  "address": "0xbfCb6F2f811a0DA4D54386458bF888B769EbFc5F",
+  "names": [
+    "RemoteAdmin"
+  ],
+  "references": [
+    "crosschain_addresses.mdx#L175"
+  ],
+  "role": "documented",
+  "path": "chains/Robinhood/0xbfcb6f2f811a0da4d54386458bf888b769ebfc5f",
+  "files": 2,
+  "provider": "Sourcify",
+  "contract": "RemoteAdmin",
+  "proxy": false,
+  "match": "match",
+  "runtimeMatch": "match",
+  "status": "address_source"
+}

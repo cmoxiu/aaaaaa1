@@ -1,0 +1,23 @@
+{
+  "chain": "Ethereum",
+  "chainId": 1,
+  "address": "0x4Ffd2fB49dc1386288e58040B65d6b76B56699cE",
+  "names": [
+    "ERC4626RedeemUSTB Impl"
+  ],
+  "references": [
+    "frxusd-mint-and-redeem-routes.mdx#L66"
+  ],
+  "role": "documented",
+  "implementationFor": [
+    "0x00000000564ee6a571C5819057f27bb671E78Bd5"
+  ],
+  "path": "chains/Ethereum/0x4ffd2fb49dc1386288e58040b65d6b76b56699ce",
+  "files": 13,
+  "provider": "Sourcify",
+  "contract": "ERC4626RedeemUSTB",
+  "proxy": false,
+  "match": "match",
+  "runtimeMatch": "match",
+  "status": "address_source"
+}

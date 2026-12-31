@@ -1,0 +1,41 @@
+{
+  "key": "252-0xfc00000000000000000000000000000000000005",
+  "chain": "Fraxtal",
+  "chain_id": 252,
+  "address": "0xFC00000000000000000000000000000000000005",
+  "name": "frxeth / sfrxETH",
+  "primary": "04-05-Frax/chains/Fraxtal/0xfc00000000000000000000000000000000000005/record.json",
+  "historical_proxy": "04-05-Frax/chains/Fraxtal/0xfc00000000000000000000000000000000000001/sources/node_modules/@openzeppelin-4/contracts/proxy/transparent/TransparentUpgradeableProxy.sol",
+  "shell_build": "shell",
+  "current_pointer_verified": false,
+  "genesis_business_runtime_matched": true,
+  "genesis_shell_runtime_matched": false,
+  "latest_implementation_verified": false,
+  "historical_proxy_basis": "official_migration_rule_and_genesis_template",
+  "migration": {
+    "chain_id": 252,
+    "address": "0xfc00000000000000000000000000000000000005",
+    "transition": "Holocene",
+    "time_utc": "2025-04-07T19:00:01+00:00",
+    "rule_initial_implementation": "0xfcc0d30000000000000000000000000000000005",
+    "shell_template_key": "252-0xfc0000000000000000000000000000000000000a",
+    "current_pointer_verified": false,
+    "activation_observed": false
+  },
+  "genesis_entry": "04-05-Frax/historical-sources/Fraxtal/genesis/src/contracts/Fraxtal/universal/vanity/sfrxETH.sol",
+  "genesis_build": "genesis-5",
+  "genesis_runtime": {
+    "sha256": "949e59c2e7151740b422cf41290e8cdae5ab295d8ed0973a4da5eab1af8a1aa7",
+    "bytes": 14014,
+    "path": "复核/第九轮/genesis-code/949e59c2e7151740b422cf41290e8cdae5ab295d8ed0973a4da5eab1af8a1aa7.bin",
+    "genesis_key": "fc00000000000000000000000000000000000005"
+  },
+  "note": "创世版本使用官方源码，按编译器报告的不可变量位置核对。迁移时读取当时状态，未核实该区块的实际字节码或后续升级。",
+  "proposal_record": "04-05-Frax/historical-sources/Fraxtal/proposal-2026-03-31/records/SfrxETH.json",
+  "proposal_entry": "04-05-Frax/historical-sources/Fraxtal/proposal-2026-03-31/source-a9c2cdd/src/contracts/fraxtal/sfrxETH/SfrxETH.sol",
+  "proposal_build": "proposal-SfrxETH",
+  "proposal_address": "0x4818aab499ec0f5d816968899bf69ecd5c39f354",
+  "proposal_creation_reproduced": true,
+  "proposal_receipt_consistent": false,
+  "proposal_execution_verified": false
+}

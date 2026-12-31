@@ -1,0 +1,36 @@
+{
+  "chain": "Somnia",
+  "chainId": 5031,
+  "address": "0x0000006D38568b00B457580b734e0076C62de659",
+  "names": [
+    "HopV2"
+  ],
+  "references": [
+    "crosschain_addresses.mdx#L177"
+  ],
+  "role": "documented",
+  "path": "chains/Somnia/0x0000006d38568b00b457580b734e0076c62de659",
+  "files": 0,
+  "implementations": [
+    {
+      "address": "0xcefA9C7FD4c9151D15019e7e3AEf1eB341e22b13",
+      "basis": "Hop v2.0.2 published deployment, activation unconfirmed",
+      "files": 0,
+      "path": "chains/Somnia/0xcefa9c7fd4c9151d15019e7e3aef1eb341e22b13"
+    }
+  ],
+  "referenceSource": "official-source/hop-v2/src/contracts/hop/RemoteHopV201.sol",
+  "note": "另存官方发布资料，见 releaseEvidence。实现创建与代理升级分开核实，未独立确认当前指向。",
+  "status": "official_reference",
+  "releaseEvidence": [
+    {
+      "release": "Hop-2.0.2",
+      "role": "subject",
+      "implementation": "0xcefa9c7fd4c9151d15019e7e3aef1eb341e22b13",
+      "path": "releases/Hop-2.0.2/chains/Somnia/0xcefa9c7fd4c9151d15019e7e3aef1eb341e22b13",
+      "creation_match": true,
+      "receipt": "success",
+      "current_pointer_verified": false
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "chain": "Ethereum",
+  "chainId": 1,
+  "address": "0x7617E69d47C1c18E2E3bB0b470aa0fbBD45b57DA",
+  "names": [
+    "Implementation / frxUSD-USTB Custodian Proxy"
+  ],
+  "references": [],
+  "role": "implementation",
+  "implementationFor": [
+    "0x5fbAa3A3B489199338fbD85F7E3D444dc0504F33"
+  ],
+  "path": "chains/Ethereum/0x7617e69d47c1c18e2e3bb0b470aa0fbbd45b57da",
+  "files": 34,
+  "provider": "Sourcify",
+  "contract": "FrxUSDCustodianWithOracle",
+  "proxy": false,
+  "match": "match",
+  "runtimeMatch": "match",
+  "status": "address_source"
+}

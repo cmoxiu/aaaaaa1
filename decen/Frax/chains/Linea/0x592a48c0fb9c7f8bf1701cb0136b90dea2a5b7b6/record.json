@@ -1,0 +1,41 @@
+{
+  "chain": "Linea",
+  "chainId": 59144,
+  "address": "0x592a48c0FB9c7f8BF1701cB0136b90DEa2A5B7B6",
+  "names": [
+    "OFT / sfrxUSD"
+  ],
+  "references": [
+    "crosschain_addresses.mdx#L49"
+  ],
+  "role": "documented",
+  "path": "chains/Linea/0x592a48c0fb9c7f8bf1701cb0136b90dea2a5b7b6",
+  "files": 1,
+  "provider": "Sourcify",
+  "contract": "TransparentUpgradeableProxy",
+  "proxy": true,
+  "match": "match",
+  "runtimeMatch": "match",
+  "implementations": [
+    {
+      "address": "0xe70c5fdD87C69e06aCff6761928548c18e154834",
+      "basis": "Sourcify",
+      "files": 0,
+      "path": "chains/Linea/0xe70c5fdd87c69e06acff6761928548c18e154834"
+    }
+  ],
+  "referenceSource": "official-source/frax-oft-upgradeable/contracts/frxUsd/SFrxUSDOFTUpgradeable.sol",
+  "note": "另存官方发布资料，见 releaseEvidence。实现创建与代理升级分开核实，未独立确认当前指向。",
+  "status": "official_reference",
+  "releaseEvidence": [
+    {
+      "release": "OFT-1.2.0",
+      "role": "subject",
+      "implementation": "0xe70c5fdd87c69e06acff6761928548c18e154834",
+      "path": "releases/OFT-1.2.0/chains/Linea/0xe70c5fdd87c69e06acff6761928548c18e154834",
+      "creation_match": true,
+      "receipt": "success",
+      "current_pointer_verified": false
+    }
+  ]
+}

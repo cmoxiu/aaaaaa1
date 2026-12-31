@@ -1,0 +1,44 @@
+{
+  "chain": "Katana",
+  "chainId": 747474,
+  "address": "0xF6f45CCB5E85D1400067ee66F9e168f83e86124E",
+  "names": [
+    "MintRedeemHop"
+  ],
+  "references": [
+    "stake.mdx#L57"
+  ],
+  "role": "documented",
+  "path": "chains/Katana/0xf6f45ccb5e85d1400067ee66f9e168f83e86124e",
+  "files": 0,
+  "referenceSource": "versions/Hop/fraxtal-lz-hop/f93f1d8349/src/contracts/hop/RemoteMintRedeemHop.sol",
+  "note": "历史源码复现创建输入，附一致成功回执。",
+  "status": "official_reference",
+  "repositorySnapshot": "official-source/fraxtal-lz-hop/src/contracts/hop/RemoteMintRedeemHop.sol",
+  "versionEvidence": {
+    "chain": "Katana",
+    "chainId": 747474,
+    "address": "0xF6f45CCB5E85D1400067ee66F9e168f83e86124E",
+    "names": [
+      "MintRedeemHop"
+    ],
+    "record": "chains/Katana/0xf6f45ccb5e85d1400067ee66f9e168f83e86124e/record.json",
+    "original_reference": "official-source/fraxtal-lz-hop/src/contracts/hop/RemoteMintRedeemHop.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "publication_status": "create_address_receipt",
+    "evidence": "../复核/第五轮/hop5.json",
+    "commit": "f93f1d834919f3c527bf07584608a7ad8ac9253b",
+    "historical_source": "versions/Hop/fraxtal-lz-hop/f93f1d8349/src/contracts/hop/RemoteMintRedeemHop.sol",
+    "build": "50cb6e5a6279c5f6f34785ff402670459ab343474a120fbaed68e17a370a7448",
+    "input_matches": true,
+    "receipt_consistent": true,
+    "entry_same_as_snapshot": false,
+    "publication": "broadcast/DeployRemoteHopKatana.sol/747474/run-latest.json",
+    "argument_basis": "transactions.arguments",
+    "result": "success",
+    "assessment": "历史源码复现创建输入，附一致成功回执",
+    "reference": "versions/Hop/fraxtal-lz-hop/f93f1d8349/src/contracts/hop/RemoteMintRedeemHop.sol",
+    "qualification": ""
+  }
+}

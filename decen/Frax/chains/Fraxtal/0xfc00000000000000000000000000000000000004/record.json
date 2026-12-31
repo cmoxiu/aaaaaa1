@@ -1,0 +1,28 @@
+{
+  "chain": "Fraxtal",
+  "chainId": 252,
+  "address": "0xfc00000000000000000000000000000000000004",
+  "names": [
+    "FPIS"
+  ],
+  "references": [
+    "frax-tokens.mdx#L25"
+  ],
+  "role": "documented",
+  "path": "chains/Fraxtal/0xfc00000000000000000000000000000000000004",
+  "files": 9,
+  "provider": "Sourcify",
+  "contract": "TransparentUpgradeableProxy",
+  "proxy": true,
+  "match": "match",
+  "runtimeMatch": "match",
+  "implementations": [
+    {
+      "address": "0xfCc0D30000000000000000000000000000000004",
+      "basis": "Sourcify",
+      "files": 24,
+      "path": "chains/Fraxtal/0xfcc0d30000000000000000000000000000000004"
+    }
+  ],
+  "status": "proxy_and_implementation"
+}

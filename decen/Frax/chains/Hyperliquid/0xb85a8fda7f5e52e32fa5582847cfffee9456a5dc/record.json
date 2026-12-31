@@ -1,0 +1,50 @@
+{
+  "chain": "Hyperliquid",
+  "chainId": 999,
+  "address": "0xb85A8FDa7F5e52E32fa5582847CFfFee9456a5Dc",
+  "names": [
+    "MintRedeemHop"
+  ],
+  "references": [
+    "stake.mdx#L55"
+  ],
+  "role": "documented",
+  "path": "chains/Hyperliquid/0xb85a8fda7f5e52e32fa5582847cfffee9456a5dc",
+  "files": 0,
+  "referenceSource": "versions/Hop/fraxtal-lz-hop/5e087ed5a2/src/contracts/hop/RemoteMintRedeemHop.sol",
+  "note": "历史源码复现创建输入，附一致成功回执，需调整依赖。OpenZeppelin 5.4.0 不能复现。用 5.0.1 后完全相符，实际构建环境仍未知。",
+  "status": "official_reference",
+  "repositorySnapshot": "official-source/fraxtal-lz-hop/src/contracts/hop/RemoteMintRedeemHop.sol",
+  "versionEvidence": {
+    "chain": "Hyperliquid",
+    "chainId": 999,
+    "address": "0xb85A8FDa7F5e52E32fa5582847CFfFee9456a5Dc",
+    "names": [
+      "MintRedeemHop"
+    ],
+    "record": "chains/Hyperliquid/0xb85a8fda7f5e52e32fa5582847cfffee9456a5dc/record.json",
+    "original_reference": "official-source/fraxtal-lz-hop/src/contracts/hop/RemoteMintRedeemHop.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "publication_status": "create_address_receipt",
+    "evidence": "../复核/第五轮/hop5.json",
+    "commit": "5e087ed5a2fb82e9e6995fafa6ae0d1d4284a8aa",
+    "historical_source": "versions/Hop/fraxtal-lz-hop/5e087ed5a2/src/contracts/hop/RemoteMintRedeemHop.sol",
+    "build": "fa326d1268a2575cea79d91299de37245bca4b8cde7356b81540be85bec9f917",
+    "input_matches": true,
+    "receipt_consistent": true,
+    "entry_same_as_snapshot": false,
+    "publication": "broadcast/DeployRemoteHopHyperliquid.sol/999/run-latest.json",
+    "argument_basis": "transactions.arguments",
+    "dependency_override": {
+      "package": "@openzeppelin/contracts",
+      "pinned": "5.4.0",
+      "used": "5.0.1",
+      "basis": "该提交入口与内部依赖与 Katana 对应历史源码逐字节相同。锁定 5.4.0 编译为 12,394 字节，与发布的 12,943 字节不符。仅将此包改为 Katana 记录锁定的 5.0.1，完整输入逐字节相同。未据此认定实际构建机的依赖版本。"
+    },
+    "result": "success",
+    "assessment": "历史源码复现创建输入，附一致成功回执，需调整依赖",
+    "reference": "versions/Hop/fraxtal-lz-hop/5e087ed5a2/src/contracts/hop/RemoteMintRedeemHop.sol",
+    "qualification": "OpenZeppelin 5.4.0 不能复现。用 5.0.1 后完全相符，实际构建环境仍未知。"
+  }
+}

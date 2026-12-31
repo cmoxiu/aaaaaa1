@@ -1,0 +1,21 @@
+{
+  "chain": "Stable",
+  "chainId": 988,
+  "address": "0x4818AAB499EC0F5d816968899Bf69ECD5c39F354",
+  "names": [
+    "Implementation / OFT / WFRAX"
+  ],
+  "references": [],
+  "role": "implementation",
+  "implementationFor": [
+    "0x64445f0aecC51E94aD52d8AC56b7190e764E561a"
+  ],
+  "path": "chains/Stable/0x4818aab499ec0f5d816968899bf69ecd5c39f354",
+  "files": 62,
+  "provider": "Sourcify",
+  "contract": "WFRAXTokenOFTUpgradeable",
+  "proxy": false,
+  "match": "match",
+  "runtimeMatch": "match",
+  "status": "address_source"
+}

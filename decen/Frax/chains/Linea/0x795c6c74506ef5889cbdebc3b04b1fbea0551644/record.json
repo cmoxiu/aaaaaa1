@@ -1,0 +1,28 @@
+{
+  "chain": "Linea",
+  "chainId": 59144,
+  "address": "0x795C6C74506eF5889CBDebc3b04b1FBeA0551644",
+  "names": [
+    "Implementation / OFT / WFRAX"
+  ],
+  "references": [],
+  "role": "implementation",
+  "implementationFor": [
+    "0x5217Ab28ECE654Aab2C68efedb6A22739df6C3D5"
+  ],
+  "path": "chains/Linea/0x795c6c74506ef5889cbdebc3b04b1fbea0551644",
+  "files": 0,
+  "referenceSource": "official-source/frax-oft-upgradeable/contracts/WFRAXTokenOFTUpgradeable.sol",
+  "status": "official_reference",
+  "releaseEvidence": [
+    {
+      "release": "OFT-1.2.0",
+      "role": "implementation",
+      "implementation": "0x795c6c74506ef5889cbdebc3b04b1fbea0551644",
+      "path": "releases/OFT-1.2.0/chains/Linea/0x795c6c74506ef5889cbdebc3b04b1fbea0551644",
+      "creation_match": true,
+      "receipt": "success",
+      "current_pointer_verified": false
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "chain": "Stable",
+  "chainId": 988,
+  "address": "0x954286118E93df807aB6f99aE0454f8710f0a8B9",
+  "names": [
+    "RemoteAdmin"
+  ],
+  "references": [
+    "crosschain_addresses.mdx#L179"
+  ],
+  "role": "documented",
+  "path": "chains/Stable/0x954286118e93df807ab6f99ae0454f8710f0a8b9",
+  "files": 0,
+  "referenceSource": "official-source/hop-v2/src/contracts/RemoteAdmin.sol",
+  "note": "所查发布记录无该地址的创建输入，仅有仓库参考。",
+  "status": "official_reference",
+  "versionEvidence": {
+    "chain": "Stable",
+    "chainId": 988,
+    "address": "0x954286118E93df807aB6f99aE0454f8710f0a8B9",
+    "names": [
+      "RemoteAdmin"
+    ],
+    "record": "chains/Stable/0x954286118e93df807ab6f99ae0454f8710f0a8b9/record.json",
+    "original_reference": "official-source/hop-v2/src/contracts/RemoteAdmin.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "publication_status": "no_matching_creation",
+    "evidence": "../复核/第五轮/hop5.json",
+    "result": "reference",
+    "assessment": "所查发布记录无该地址的创建输入，仅有仓库参考",
+    "reference": "official-source/hop-v2/src/contracts/RemoteAdmin.sol",
+    "qualification": ""
+  }
+}

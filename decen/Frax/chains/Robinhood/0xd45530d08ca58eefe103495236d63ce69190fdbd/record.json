@@ -1,0 +1,22 @@
+{
+  "chain": "Robinhood",
+  "chainId": 4663,
+  "address": "0xd45530D08CA58Eefe103495236D63cE69190fdBd",
+  "names": [
+    "Implementation / OFT / frxETH"
+  ],
+  "references": [],
+  "role": "implementation",
+  "implementationFor": [
+    "0x000000008c3930dCA540bB9B3A5D0ee78FcA9A4c",
+    "0x00000000883279097A49dB1f2af954EAd0C77E3c"
+  ],
+  "path": "chains/Robinhood/0xd45530d08ca58eefe103495236d63ce69190fdbd",
+  "files": 62,
+  "provider": "Sourcify",
+  "contract": "FraxOFTUpgradeable",
+  "proxy": false,
+  "match": "match",
+  "runtimeMatch": "match",
+  "status": "address_source"
+}

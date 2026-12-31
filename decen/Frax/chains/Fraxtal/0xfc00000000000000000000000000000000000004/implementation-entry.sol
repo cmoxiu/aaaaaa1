@@ -1,0 +1,1 @@
+../0xfcc0d30000000000000000000000000000000004/sources/src/contracts/L2/ERC20s/ERC20PermitPermissionedOptiMintable.sol

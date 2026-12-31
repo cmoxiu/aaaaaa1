@@ -1,0 +1,20 @@
+{
+  "chain": "Ethereum",
+  "chainId": 1,
+  "address": "0xc9268c7F59850B26567b0f5d3Dcc317cEDC43490",
+  "names": [
+    "frxusd / Auction Factory"
+  ],
+  "references": [
+    "frxusd_addresses.mdx#L102"
+  ],
+  "role": "documented",
+  "path": "chains/Ethereum/0xc9268c7f59850b26567b0f5d3dcc317cedc43490",
+  "files": 12,
+  "provider": "Sourcify",
+  "contract": "SlippageAuctionFactory",
+  "proxy": false,
+  "match": "match",
+  "runtimeMatch": "match",
+  "status": "address_source"
+}

@@ -1,0 +1,22 @@
+{
+  "chain": "Ethereum",
+  "chainId": 1,
+  "address": "0x5Ca135cB8527d76e932f34B5145575F9d8cbE08E",
+  "names": [
+    "fpi / FPI",
+    "FPI"
+  ],
+  "references": [
+    "fpi_addresses.mdx#L20",
+    "frax-tokens.mdx#L24"
+  ],
+  "role": "documented",
+  "path": "chains/Ethereum/0x5ca135cb8527d76e932f34b5145575f9d8cbe08e",
+  "files": 1,
+  "provider": "Sourcify",
+  "contract": "FPI",
+  "proxy": false,
+  "match": "match",
+  "runtimeMatch": "match",
+  "status": "address_source"
+}

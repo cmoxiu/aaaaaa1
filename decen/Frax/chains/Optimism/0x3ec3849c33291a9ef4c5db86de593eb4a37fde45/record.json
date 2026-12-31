@@ -1,0 +1,28 @@
+{
+  "chain": "Optimism",
+  "chainId": 10,
+  "address": "0x3Ec3849C33291a9eF4c5dB86De593EB4A37fDe45",
+  "names": [
+    "OFT / sfrxETH"
+  ],
+  "references": [
+    "crosschain_addresses.mdx#L51"
+  ],
+  "role": "documented",
+  "path": "chains/Optimism/0x3ec3849c33291a9ef4c5db86de593eb4a37fde45",
+  "files": 1,
+  "provider": "Sourcify",
+  "contract": "TransparentUpgradeableProxy",
+  "proxy": true,
+  "match": "match",
+  "runtimeMatch": "match",
+  "implementations": [
+    {
+      "address": "0xdAaf922A398Bf17c335248c376C289B69dFa2095",
+      "basis": "Sourcify",
+      "files": 62,
+      "path": "chains/Optimism/0xdaaf922a398bf17c335248c376c289b69dfa2095"
+    }
+  ],
+  "status": "proxy_and_implementation"
+}

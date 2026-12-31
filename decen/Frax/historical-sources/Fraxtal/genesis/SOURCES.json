@@ -1,0 +1,220 @@
+{
+  "commit": "912aeee10f42c818ce427ca0acd390a67a58adb9",
+  "scope": "8 个主表代币创世实现用到的源码。主合约及仓库内依赖核对原始 Git blob，第三方依赖来自原档已验证地址包，构建结果见复核/第九轮/builds.json。",
+  "files": {
+    "lib/optimism/packages/contracts-bedrock/src/universal/IOptimismMintableERC20.sol": {
+      "sha256": "281f91a398d0dca8c79411465e5649d9aff663cf093b057d534d702cf476fe0c",
+      "git_blob": "b261902c72ee861f93400dd8625407ae6228dd93",
+      "archived_dependencies": [
+        "04-05-Frax/chains/Fraxtal/0xfc00000000000000000000000000000000000002/sources/lib/optimism/packages/contracts-bedrock/src/universal/IOptimismMintableERC20.sol"
+      ]
+    },
+    "lib/optimism/packages/contracts-bedrock/src/universal/ISemver.sol": {
+      "sha256": "f99418bb0e92ae42b2148222cde9332c19656a48b5077e6d226598b7b728f122",
+      "git_blob": "22a5ddebdaf180987d07338e51c8f6b9adfa339b",
+      "archived_dependencies": [
+        "04-05-Frax/chains/Fraxtal/0xfc00000000000000000000000000000000000002/sources/lib/optimism/packages/contracts-bedrock/src/universal/ISemver.sol"
+      ]
+    },
+    "node_modules/@openzeppelin/contracts/utils/introspection/IERC165.sol": {
+      "sha256": "701e025d13ec6be09ae892eb029cd83b3064325801d73654847a5fb11c58b1e5",
+      "git_blob": "e8cdbdbf6099b22601175ecbc1bdb9467b3b0a26",
+      "archived_dependencies": [
+        "04-05-Frax/chains/Fraxtal/0xfc00000000000000000000000000000000000002/sources/node_modules/@openzeppelin/contracts/utils/introspection/IERC165.sol"
+      ]
+    },
+    "node_modules/@openzeppelin-5/contracts/interfaces/IERC5267.sol": {
+      "sha256": "efd1ebd1e04b6ef9c3b8781a097588f83da954323f438d54a71dc06508e6c7b8",
+      "git_blob": "47a9fd5885563f1d65a77f0847bdd91bfed9d17a",
+      "archived_dependencies": [
+        "04-05-Frax/chains/Fraxtal/0xfc00000000000000000000000000000000000002/sources/node_modules/@openzeppelin-5/contracts/interfaces/IERC5267.sol",
+        "04-05-Frax/chains/Fraxtal/0xfc00000000000000000000000000000000000006/sources/node_modules/@openzeppelin-5/contracts/interfaces/IERC5267.sol"
+      ]
+    },
+    "node_modules/@openzeppelin-5/contracts/interfaces/draft-IERC6093.sol": {
+      "sha256": "4aea87243e6de38804bf8737bf86f750443d3b5e63dd0fd0b7ad92f77cdbd3e3",
+      "git_blob": "f6990e607c9da67575cbd44d933f89f3431b98ff",
+      "archived_dependencies": [
+        "04-05-Frax/chains/Fraxtal/0xfc00000000000000000000000000000000000002/sources/node_modules/@openzeppelin-5/contracts/interfaces/draft-IERC6093.sol"
+      ]
+    },
+    "node_modules/@openzeppelin-5/contracts/token/ERC20/ERC20.sol": {
+      "sha256": "2d874da1c1478ed22a2d30dcf1a6ec0d09a13f897ca680d55fb49fbcc0e0c5b1",
+      "git_blob": "1fde5279d0030b26cf5315048405e1bb0ecf2cfc",
+      "archived_dependencies": [
+        "04-05-Frax/chains/Fraxtal/0xfc00000000000000000000000000000000000002/sources/node_modules/@openzeppelin-5/contracts/token/ERC20/ERC20.sol"
+      ]
+    },
+    "node_modules/@openzeppelin-5/contracts/token/ERC20/IERC20.sol": {
+      "sha256": "6f2faae462e286e24e091d7718575179644dc60e79936ef0c92e2d1ab3ca3cee",
+      "git_blob": "db01cf4c751ccbeebf0b515c5036b793283bc7a0",
+      "archived_dependencies": [
+        "04-05-Frax/chains/Fraxtal/0xfc00000000000000000000000000000000000002/sources/node_modules/@openzeppelin-5/contracts/token/ERC20/IERC20.sol"
+      ]
+    },
+    "node_modules/@openzeppelin-5/contracts/token/ERC20/extensions/ERC20Burnable.sol": {
+      "sha256": "2e6108a11184dd0caab3f3ef31bd15fed1bc7e4c781a55bc867ccedd8474565c",
+      "git_blob": "4d482d8ec83617f74febf13917b283c14ebb7760",
+      "archived_dependencies": [
+        "04-05-Frax/chains/Fraxtal/0xfc00000000000000000000000000000000000002/sources/node_modules/@openzeppelin-5/contracts/token/ERC20/extensions/ERC20Burnable.sol"
+      ]
+    },
+    "node_modules/@openzeppelin-5/contracts/token/ERC20/extensions/ERC20Permit.sol": {
+      "sha256": "677cb995a34f0cc937f3d77d4626c46fbf47cdef4c9cc0314c27672c0459cf80",
+      "git_blob": "36667adf1e89e658e3f4b3e8601f26ecf31949aa",
+      "archived_dependencies": [
+        "04-05-Frax/chains/Fraxtal/0xfc00000000000000000000000000000000000002/sources/node_modules/@openzeppelin-5/contracts/token/ERC20/extensions/ERC20Permit.sol"
+      ]
+    },
+    "node_modules/@openzeppelin-5/contracts/token/ERC20/extensions/IERC20Metadata.sol": {
+      "sha256": "1d079c20a192a135308e99fa5515c27acfbb071e6cdb0913b13634e630865939",
+      "git_blob": "1a38cba3e06a780ecc275aaa53d547cd43aba803",
+      "archived_dependencies": [
+        "04-05-Frax/chains/Fraxtal/0xfc00000000000000000000000000000000000002/sources/node_modules/@openzeppelin-5/contracts/token/ERC20/extensions/IERC20Metadata.sol"
+      ]
+    },
+    "node_modules/@openzeppelin-5/contracts/token/ERC20/extensions/IERC20Permit.sol": {
+      "sha256": "912509e0e9bf74e0f8a8c92d031b5b26d2d35c6d4abf3f56251be1ea9ca946bf",
+      "git_blob": "5af48101ab81fda6abcefdf35b2f0f2017e32920",
+      "archived_dependencies": [
+        "04-05-Frax/chains/Fraxtal/0xfc00000000000000000000000000000000000002/sources/node_modules/@openzeppelin-5/contracts/token/ERC20/extensions/IERC20Permit.sol",
+        "04-05-Frax/chains/Fraxtal/0xfc00000000000000000000000000000000000006/sources/node_modules/@openzeppelin-5/contracts/token/ERC20/extensions/IERC20Permit.sol"
+      ]
+    },
+    "node_modules/@openzeppelin-5/contracts/utils/Context.sol": {
+      "sha256": "847fda5460fee70f56f4200f59b82ae622bb03c79c77e67af010e31b7e2cc5b6",
+      "git_blob": "4e535fe03c243f864568b8f4430c17c25dbadb47",
+      "archived_dependencies": [
+        "04-05-Frax/chains/Fraxtal/0xfc00000000000000000000000000000000000002/sources/node_modules/@openzeppelin-5/contracts/utils/Context.sol"
+      ]
+    },
+    "node_modules/@openzeppelin-5/contracts/utils/Nonces.sol": {
+      "sha256": "9b4cbb85d1f5053c744e83302538eb643a713ffd14bc37665b224f1c66529339",
+      "git_blob": "37451ff93a595bc3626f2d582dc44e3d31cd95ce",
+      "archived_dependencies": [
+        "04-05-Frax/chains/Fraxtal/0xfc00000000000000000000000000000000000002/sources/node_modules/@openzeppelin-5/contracts/utils/Nonces.sol"
+      ]
+    },
+    "node_modules/@openzeppelin-5/contracts/utils/ShortStrings.sol": {
+      "sha256": "ddd52921d2996abf2e3d9c1c4f6d00194a3e3b278a164948f995862371444a55",
+      "git_blob": "fdfe774d635276cb9fbf6e5177ea2c5386091413",
+      "archived_dependencies": [
+        "04-05-Frax/chains/Fraxtal/0xfc00000000000000000000000000000000000002/sources/node_modules/@openzeppelin-5/contracts/utils/ShortStrings.sol",
+        "04-05-Frax/chains/Fraxtal/0xfc00000000000000000000000000000000000006/sources/node_modules/@openzeppelin-5/contracts/utils/ShortStrings.sol"
+      ]
+    },
+    "node_modules/@openzeppelin-5/contracts/utils/StorageSlot.sol": {
+      "sha256": "b4a5fb7ab93bfeda06509eafbd5f71fde0e0de84b6d9129553bd535a42166c15",
+      "git_blob": "08418327a5976bc6e10550a2fd8162f97edeb049",
+      "archived_dependencies": [
+        "04-05-Frax/chains/Fraxtal/0xfc00000000000000000000000000000000000002/sources/node_modules/@openzeppelin-5/contracts/utils/StorageSlot.sol",
+        "04-05-Frax/chains/Fraxtal/0xfc00000000000000000000000000000000000006/sources/node_modules/@openzeppelin-5/contracts/utils/StorageSlot.sol"
+      ]
+    },
+    "node_modules/@openzeppelin-5/contracts/utils/Strings.sol": {
+      "sha256": "0519199dbc635f98ce2e4537986604ee618bca665c65e9a1738702dfacf72010",
+      "git_blob": "b2c0a40fb2a900056d77c4f84d4c121f188e61aa",
+      "archived_dependencies": [
+        "04-05-Frax/chains/Fraxtal/0xfc00000000000000000000000000000000000002/sources/node_modules/@openzeppelin-5/contracts/utils/Strings.sol",
+        "04-05-Frax/chains/Fraxtal/0xfc00000000000000000000000000000000000006/sources/node_modules/@openzeppelin-5/contracts/utils/Strings.sol"
+      ]
+    },
+    "node_modules/@openzeppelin-5/contracts/utils/cryptography/ECDSA.sol": {
+      "sha256": "37828cb50b47bcc51c7b770bde15d5885d871ef1e67028057a0b788c3568726e",
+      "git_blob": "04b3e5e06468b1727ec9bd695e16a46c2177051b",
+      "archived_dependencies": [
+        "04-05-Frax/chains/Fraxtal/0xfc00000000000000000000000000000000000002/sources/node_modules/@openzeppelin-5/contracts/utils/cryptography/ECDSA.sol",
+        "04-05-Frax/chains/Fraxtal/0xfc00000000000000000000000000000000000006/sources/node_modules/@openzeppelin-5/contracts/utils/cryptography/ECDSA.sol"
+      ]
+    },
+    "node_modules/@openzeppelin-5/contracts/utils/cryptography/EIP712.sol": {
+      "sha256": "27dac0732a0154f432c0a7a1d1f067ab51116105e157d0e5d68d040fd83954d5",
+      "git_blob": "8e548cdd8f043e7058f79a91ae3b19e331fb907f",
+      "archived_dependencies": [
+        "04-05-Frax/chains/Fraxtal/0xfc00000000000000000000000000000000000002/sources/node_modules/@openzeppelin-5/contracts/utils/cryptography/EIP712.sol",
+        "04-05-Frax/chains/Fraxtal/0xfc00000000000000000000000000000000000006/sources/node_modules/@openzeppelin-5/contracts/utils/cryptography/EIP712.sol"
+      ]
+    },
+    "node_modules/@openzeppelin-5/contracts/utils/cryptography/MessageHashUtils.sol": {
+      "sha256": "2fd5c641cf452efd15f784827cb2835664970d7fbc166bf80824ed27011cc374",
+      "git_blob": "8836693e79b181b04f2bf54d35f2aa1e693262c1",
+      "archived_dependencies": [
+        "04-05-Frax/chains/Fraxtal/0xfc00000000000000000000000000000000000002/sources/node_modules/@openzeppelin-5/contracts/utils/cryptography/MessageHashUtils.sol",
+        "04-05-Frax/chains/Fraxtal/0xfc00000000000000000000000000000000000006/sources/node_modules/@openzeppelin-5/contracts/utils/cryptography/MessageHashUtils.sol"
+      ]
+    },
+    "node_modules/@openzeppelin-5/contracts/utils/introspection/IERC165.sol": {
+      "sha256": "07ae1ac964ab74dedada999e2dfc642031a6495469cffc0bf715daa4f1e4f904",
+      "git_blob": "c09f31fe12886c14f464d21e04167066d9feafbb",
+      "archived_dependencies": [
+        "04-05-Frax/chains/Fraxtal/0xfc00000000000000000000000000000000000002/sources/node_modules/@openzeppelin-5/contracts/utils/introspection/IERC165.sol"
+      ]
+    },
+    "node_modules/@openzeppelin-5/contracts/utils/math/Math.sol": {
+      "sha256": "a6ee779fc42e6bf01b5e6a963065706e882b016affbedfd8be19a71ea48e6e15",
+      "git_blob": "9681524529b34f34033ae97064a2700bfc4eec00",
+      "archived_dependencies": [
+        "04-05-Frax/chains/Fraxtal/0xfc00000000000000000000000000000000000002/sources/node_modules/@openzeppelin-5/contracts/utils/math/Math.sol",
+        "04-05-Frax/chains/Fraxtal/0xfc00000000000000000000000000000000000006/sources/node_modules/@openzeppelin-5/contracts/utils/math/Math.sol"
+      ]
+    },
+    "node_modules/@openzeppelin-5/contracts/utils/math/SignedMath.sol": {
+      "sha256": "768c28e3a33c3312e57ae8a1caaec2893bc89ac6e386621de018f85e9a2d6e99",
+      "git_blob": "66a615162921b564204ebcc30037d4d806855b28",
+      "archived_dependencies": [
+        "04-05-Frax/chains/Fraxtal/0xfc00000000000000000000000000000000000002/sources/node_modules/@openzeppelin-5/contracts/utils/math/SignedMath.sol",
+        "04-05-Frax/chains/Fraxtal/0xfc00000000000000000000000000000000000006/sources/node_modules/@openzeppelin-5/contracts/utils/math/SignedMath.sol"
+      ]
+    },
+    "src/contracts/Fraxtal/universal/ERC20PermitPermissionedOptiMintable.sol": {
+      "sha256": "3334a2165e5eeeed255cbcff5d0145f5053c04a378a226955ec43c2a1c4decb9",
+      "git_blob": "0550c70903882f2a85047745a0a2c8e4cc99905c",
+      "url": "https://github.com/FraxFinance/fraxtal-contracts/blob/912aeee10f42c818ce427ca0acd390a67a58adb9/src/contracts/Fraxtal/universal/ERC20PermitPermissionedOptiMintable.sol"
+    },
+    "src/contracts/Fraxtal/universal/vanity/Fpi.sol": {
+      "sha256": "b7856caa69a16345cc232a8bb96b414887b06c79abed90dc5e3a6e6e0eb0bb18",
+      "git_blob": "e801c0c010a5639094d47893f3f48b5ca9267dde",
+      "url": "https://github.com/FraxFinance/fraxtal-contracts/blob/912aeee10f42c818ce427ca0acd390a67a58adb9/src/contracts/Fraxtal/universal/vanity/Fpi.sol"
+    },
+    "src/contracts/Fraxtal/universal/vanity/Fpis.sol": {
+      "sha256": "7f94144f9ed2e2b9a21fb8bc3261bd129ef073880285aab08fa86fb6deaa06fc",
+      "git_blob": "8a8c0345042918d6bd614db52d0e7b29ed8325ec",
+      "url": "https://github.com/FraxFinance/fraxtal-contracts/blob/912aeee10f42c818ce427ca0acd390a67a58adb9/src/contracts/Fraxtal/universal/vanity/Fpis.sol"
+    },
+    "src/contracts/Fraxtal/universal/vanity/Frax.sol": {
+      "sha256": "7023ad5778335b59d76920537d9ad81e100bc5c21b1e0e5c6c392809257b8375",
+      "git_blob": "c4ca68607fbe4e226efe504efb1aca614a8f3a18",
+      "url": "https://github.com/FraxFinance/fraxtal-contracts/blob/912aeee10f42c818ce427ca0acd390a67a58adb9/src/contracts/Fraxtal/universal/vanity/Frax.sol"
+    },
+    "src/contracts/Fraxtal/universal/vanity/Fxs.sol": {
+      "sha256": "cf241f9b51573be03173ce141d16ed39f50945983a8fe75bbd9893bedf339ccd",
+      "git_blob": "08de73e8a4c1842643c6b6047d6a75ae83dfa489",
+      "url": "https://github.com/FraxFinance/fraxtal-contracts/blob/912aeee10f42c818ce427ca0acd390a67a58adb9/src/contracts/Fraxtal/universal/vanity/Fxs.sol"
+    },
+    "src/contracts/Fraxtal/universal/vanity/OwnedV2.sol": {
+      "sha256": "5cb926b1929163ee7af088398ff5c4af97eb573083ecb8570700ef31ca63d692",
+      "git_blob": "7e97a7d271f8c7d4cecd17bf0b786d73e2be8463",
+      "url": "https://github.com/FraxFinance/fraxtal-contracts/blob/912aeee10f42c818ce427ca0acd390a67a58adb9/src/contracts/Fraxtal/universal/vanity/OwnedV2.sol"
+    },
+    "src/contracts/Fraxtal/universal/vanity/frxBTC.sol": {
+      "sha256": "2901a0e7d4147a5476ac8b4f35022fe424d6bd2ca69c5f6ac34a93d6dcc7a127",
+      "git_blob": "33aa3a98ceeaeba88154e3f16db5265fc576303a",
+      "url": "https://github.com/FraxFinance/fraxtal-contracts/blob/912aeee10f42c818ce427ca0acd390a67a58adb9/src/contracts/Fraxtal/universal/vanity/frxBTC.sol"
+    },
+    "src/contracts/Fraxtal/universal/vanity/sFrax.sol": {
+      "sha256": "81d038ff1c67e1c60fc220f219b372f9ab239b4536dc3e3be0b35312acaf9b57",
+      "git_blob": "11116cb3740964c895be7139dc0051f8ad17ef78",
+      "url": "https://github.com/FraxFinance/fraxtal-contracts/blob/912aeee10f42c818ce427ca0acd390a67a58adb9/src/contracts/Fraxtal/universal/vanity/sFrax.sol"
+    },
+    "src/contracts/Fraxtal/universal/vanity/sfrxETH.sol": {
+      "sha256": "a75a33f60889822f0e03059013deb468ef09761bf699ecb0e253eff953eee00e",
+      "git_blob": "1417b185e7e22e539945581be782ae068bced87c",
+      "url": "https://github.com/FraxFinance/fraxtal-contracts/blob/912aeee10f42c818ce427ca0acd390a67a58adb9/src/contracts/Fraxtal/universal/vanity/sfrxETH.sol"
+    },
+    "src/contracts/Fraxtal/universal/vanity/wfrxETH.sol": {
+      "sha256": "5510940b3951441427415cf6743420bc07dfb50818b1149e9e0c04e3be28c274",
+      "git_blob": "ec29ae3ee7931d8178314ca444caf401dfdef757",
+      "url": "https://github.com/FraxFinance/fraxtal-contracts/blob/912aeee10f42c818ce427ca0acd390a67a58adb9/src/contracts/Fraxtal/universal/vanity/wfrxETH.sol"
+    }
+  }
+}

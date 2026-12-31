@@ -1,0 +1,28 @@
+{
+  "chain": "Hyperliquid",
+  "chainId": 999,
+  "address": "0x43eDD7f3831b08FE70B7555ddD373C8bF65a9050",
+  "names": [
+    "OFT / frxETH"
+  ],
+  "references": [
+    "crosschain_addresses.mdx#L50"
+  ],
+  "role": "documented",
+  "path": "chains/Hyperliquid/0x43edd7f3831b08fe70b7555ddd373c8bf65a9050",
+  "files": 0,
+  "referenceSource": "official-source/frax-oft-upgradeable/contracts/FraxOFTUpgradeable.sol",
+  "note": "另存官方发布资料，见 releaseEvidence。实现创建与代理升级分开核实，未独立确认当前指向。",
+  "status": "official_reference",
+  "releaseEvidence": [
+    {
+      "release": "OFT-1.2.0",
+      "role": "subject",
+      "implementation": "0xdaaf922a398bf17c335248c376c289b69dfa2095",
+      "path": "releases/OFT-1.2.0/chains/Hyperliquid/0xdaaf922a398bf17c335248c376c289b69dfa2095",
+      "creation_match": true,
+      "receipt": "success",
+      "current_pointer_verified": false
+    }
+  ]
+}

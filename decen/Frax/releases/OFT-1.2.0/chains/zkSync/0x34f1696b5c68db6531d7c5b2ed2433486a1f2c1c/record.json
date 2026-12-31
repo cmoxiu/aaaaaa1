@@ -1,0 +1,27 @@
+{
+  "group": "OFT-1.2.0",
+  "chain": "zkSync",
+  "chainId": 324,
+  "implementation": "0x34f1696b5c68db6531d7c5b2ed2433486a1f2c1c",
+  "contract": "WFRAXTokenOFTUpgradeable",
+  "build": "OFT-1.2.0/WFRAXTokenOFTUpgradeable",
+  "entry": "releases/OFT-1.2.0/sources/contracts/WFRAXTokenOFTUpgradeable.sol",
+  "path": "releases/OFT-1.2.0/chains/zkSync/0x34f1696b5c68db6531d7c5b2ed2433486a1f2c1c",
+  "targets": [
+    {
+      "key": "324-0xaf01ae13fb67ad2bb2d76f29a83961069a5f245f",
+      "proxy": "0xAf01aE13Fb67AD2bb2D76f29A83961069a5F245F",
+      "existing_basis": null,
+      "pin_file": "scripts/ops/V120/implementations/324.json",
+      "pin_positions": [
+        0
+      ],
+      "batch_file": "scripts/ops/V120/destinations/txs/UpgradeV120-324.json",
+      "batch_index": 0,
+      "activation_confirmed": false
+    }
+  ],
+  "creation": null,
+  "detail": "official_pin_and_upgrade_batch",
+  "current_pointer_verified": false
+}

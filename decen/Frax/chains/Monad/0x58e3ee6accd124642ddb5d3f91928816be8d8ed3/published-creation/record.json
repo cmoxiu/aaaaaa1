@@ -1,0 +1,48 @@
+{
+  "key": "143-0x58e3ee6accd124642ddb5d3f91928816be8d8ed3",
+  "chain": "Monad",
+  "chain_id": 143,
+  "address": "0x58e3ee6accd124642ddb5d3f91928816be8d8ed3",
+  "name": "OFT / frxUSD",
+  "role": "proxy",
+  "classification": "exact",
+  "primary_record": "04-05-Frax/chains/Monad/0x58e3ee6accd124642ddb5d3f91928816be8d8ed3/record.json",
+  "source": "04-05-Frax/creation-archive/sources/oft/node_modules/@fraxfinance/layerzero-v2-upgradeable/messagelib/contracts/upgradeable/proxy/TransparentUpgradeableProxy.sol",
+  "build": "04-05-Frax/creation-archive/builds/470948b2b.json",
+  "contract": "TransparentUpgradeableProxy",
+  "compiler": "0.8.22+commit.4fc1097e",
+  "creation_template_match": true,
+  "creation_code_sha256": "470948b2bb3955408df2e331e3f0cf8232068320556e3ac66047d930d8d14c0a",
+  "constructor_matches": true,
+  "arguments": [
+    "0x848Ea8e29600796e466a3eeAb4BAEc13407Fb5da",
+    "0x9C9dD956b413cdBD81690c9394a6B4D22afe6745",
+    "0x"
+  ],
+  "recorded_address_recomputed": true,
+  "receipt_status": "success",
+  "receipt": {
+    "transactionHash": "0x2e0406461e65a4343ea7d909df5b6df8d6ede7b7bfa67d8bdb3437a10186db4b",
+    "blockHash": "0x09d6bdc18946239ac73304b2cdd49ebc4d010ff8323b08e6e478cdba92abd151",
+    "blockNumber": "0x25b0df8",
+    "status": "0x1",
+    "from": "0x9c9dd956b413cdbd81690c9394a6b4d22afe6745",
+    "to": null,
+    "contractAddress": "0x58e3ee6accd124642ddb5d3f91928816be8d8ed3"
+  },
+  "broadcast": "frax-oft-upgradeable/broadcast/DeployFraxOFTFraxtalHub.s.sol/143/run-1764726116991.json",
+  "broadcast_url": "https://github.com/FraxFinance/frax-oft-upgradeable/blob/e9531acd21df724211455f20e049651670e6a70a/broadcast/DeployFraxOFTFraxtalHub.s.sol/143/run-1764726116991.json",
+  "source_revision": "0754c14abf3dc9d78dacf1aa05b930836b111b44",
+  "transaction_index": 15,
+  "transaction_type": "CREATE",
+  "transaction_hash": "0x2e0406461e65a4343ea7d909df5b6df8d6ede7b7bfa67d8bdb3437a10186db4b",
+  "transaction": {
+    "from": "0x9c9dd956b413cdbd81690c9394a6b4d22afe6745",
+    "to": null,
+    "nonce": "0x97",
+    "chainId": "0x8f"
+  },
+  "input_sha256": "75a5df253d4a9872d0b916bd8a7013eb1b9cf0603eaca00700fc619148a277db",
+  "input_bytes": 3632,
+  "current_onchain_state_verified": false
+}

@@ -1,0 +1,4021 @@
+[
+  {
+    "chain": "Arbitrum",
+    "chainId": 42161,
+    "address": "0x0000006D38568b00B457580b734e0076C62de659",
+    "names": [
+      "HopV2"
+    ],
+    "record": "chains/Arbitrum/0x0000006d38568b00b457580b734e0076c62de659/record.json",
+    "original_reference": "official-source/hop-v2/src/contracts/hop/RemoteHopV201.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "Hop-2.0.2",
+        "role": "subject",
+        "implementation": "0xcefa9c7fd4c9151d15019e7e3aef1eb341e22b13",
+        "path": "releases/Hop-2.0.2/chains/Arbitrum/0xcefa9c7fd4c9151d15019e7e3aef1eb341e22b13",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/hop-v2/src/contracts/hop/RemoteHopV201.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Arbitrum",
+    "chainId": 42161,
+    "address": "0x5Bff88cA1442c2496f7E475E9e7786383Bc070c0",
+    "names": [
+      "OFT / sfrxUSD"
+    ],
+    "record": "chains/Arbitrum/0x5bff88ca1442c2496f7e475e9e7786383bc070c0/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/frxUsd/SFrxUSDOFTUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0xdaaf922a398bf17c335248c376c289b69dfa2095",
+        "path": "releases/OFT-1.2.0/chains/Arbitrum/0xdaaf922a398bf17c335248c376c289b69dfa2095",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/frxUsd/SFrxUSDOFTUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Arbitrum",
+    "chainId": 42161,
+    "address": "0x80Eede496655FB9047dd39d9f418d5483ED600df",
+    "names": [
+      "OFT / frxUSD",
+      "frxUSD"
+    ],
+    "record": "chains/Arbitrum/0x80eede496655fb9047dd39d9f418d5483ed600df/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/frxUsd/FrxUSDOFTUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0x05a4a277866db17f20a118630fde7c35e0da2112",
+        "path": "releases/OFT-1.2.0/chains/Arbitrum/0x05a4a277866db17f20a118630fde7c35e0da2112",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/frxUsd/FrxUSDOFTUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "BSC",
+    "chainId": 56,
+    "address": "0x0000006D38568b00B457580b734e0076C62de659",
+    "names": [
+      "HopV2"
+    ],
+    "record": "chains/BSC/0x0000006d38568b00b457580b734e0076c62de659/record.json",
+    "original_reference": "official-source/hop-v2/src/contracts/hop/RemoteHopV201.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "Hop-2.0.2",
+        "role": "subject",
+        "implementation": "0xcefa9c7fd4c9151d15019e7e3aef1eb341e22b13",
+        "path": "releases/Hop-2.0.2/chains/BSC/0xcefa9c7fd4c9151d15019e7e3aef1eb341e22b13",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/hop-v2/src/contracts/hop/RemoteHopV201.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "BSC",
+    "chainId": 56,
+    "address": "0x3Ec3849C33291a9eF4c5dB86De593EB4A37fDe45",
+    "names": [
+      "OFT / sfrxETH"
+    ],
+    "record": "chains/BSC/0x3ec3849c33291a9ef4c5db86de593eb4a37fde45/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0xdaaf922a398bf17c335248c376c289b69dfa2095",
+        "path": "releases/OFT-1.2.0/chains/BSC/0xdaaf922a398bf17c335248c376c289b69dfa2095",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "BSC",
+    "chainId": 56,
+    "address": "0x43eDD7f3831b08FE70B7555ddD373C8bF65a9050",
+    "names": [
+      "OFT / frxETH"
+    ],
+    "record": "chains/BSC/0x43edd7f3831b08fe70b7555ddd373c8bf65a9050/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0xdaaf922a398bf17c335248c376c289b69dfa2095",
+        "path": "releases/OFT-1.2.0/chains/BSC/0xdaaf922a398bf17c335248c376c289b69dfa2095",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "BSC",
+    "chainId": 56,
+    "address": "0x5Bff88cA1442c2496f7E475E9e7786383Bc070c0",
+    "names": [
+      "OFT / sfrxUSD"
+    ],
+    "record": "chains/BSC/0x5bff88ca1442c2496f7e475e9e7786383bc070c0/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/frxUsd/SFrxUSDOFTUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0xe70c5fdd87c69e06acff6761928548c18e154834",
+        "path": "releases/OFT-1.2.0/chains/BSC/0xe70c5fdd87c69e06acff6761928548c18e154834",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/frxUsd/SFrxUSDOFTUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "BSC",
+    "chainId": 56,
+    "address": "0x64445f0aecC51E94aD52d8AC56b7190e764E561a",
+    "names": [
+      "OFT / WFRAX"
+    ],
+    "record": "chains/BSC/0x64445f0aecc51e94ad52d8ac56b7190e764e561a/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/WFRAXTokenOFTUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0x795c6c74506ef5889cbdebc3b04b1fbea0551644",
+        "path": "releases/OFT-1.2.0/chains/BSC/0x795c6c74506ef5889cbdebc3b04b1fbea0551644",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/WFRAXTokenOFTUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "BSC",
+    "chainId": 56,
+    "address": "0x80Eede496655FB9047dd39d9f418d5483ED600df",
+    "names": [
+      "OFT / frxUSD",
+      "frxUSD"
+    ],
+    "record": "chains/BSC/0x80eede496655fb9047dd39d9f418d5483ed600df/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/frxUsd/FrxUSDOFTUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0xe7bff72f843cc945a656e158696eb983dc1b3a66",
+        "path": "releases/OFT-1.2.0/chains/BSC/0xe7bff72f843cc945a656e158696eb983dc1b3a66",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/frxUsd/FrxUSDOFTUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Base",
+    "chainId": 8453,
+    "address": "0x0000006D38568b00B457580b734e0076C62de659",
+    "names": [
+      "HopV2"
+    ],
+    "record": "chains/Base/0x0000006d38568b00b457580b734e0076c62de659/record.json",
+    "original_reference": "official-source/hop-v2/src/contracts/hop/RemoteHopV201.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "Hop-2.0.2",
+        "role": "subject",
+        "implementation": "0xcefa9c7fd4c9151d15019e7e3aef1eb341e22b13",
+        "path": "releases/Hop-2.0.2/chains/Base/0xcefa9c7fd4c9151d15019e7e3aef1eb341e22b13",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/hop-v2/src/contracts/hop/RemoteHopV201.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Base",
+    "chainId": 8453,
+    "address": "0x0CEAC003B0d2479BebeC9f4b2EBAd0a803759bbf",
+    "names": [
+      "OFT / WFRAX"
+    ],
+    "record": "chains/Base/0x0ceac003b0d2479bebec9f4b2ebad0a803759bbf/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/WFRAXTokenOFTUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0xdaaf922a398bf17c335248c376c289b69dfa2095",
+        "path": "releases/OFT-1.2.0/chains/Base/0xdaaf922a398bf17c335248c376c289b69dfa2095",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/WFRAXTokenOFTUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Base",
+    "chainId": 8453,
+    "address": "0x192e0C7Cc9B263D93fa6d472De47bBefe1Fb12bA",
+    "names": [
+      "OFT / sfrxETH"
+    ],
+    "record": "chains/Base/0x192e0c7cc9b263d93fa6d472de47bbefe1fb12ba/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0x05a4a277866db17f20a118630fde7c35e0da2112",
+        "path": "releases/OFT-1.2.0/chains/Base/0x05a4a277866db17f20a118630fde7c35e0da2112",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Base",
+    "chainId": 8453,
+    "address": "0x7eb8d1E4E2D0C8b9bEDA7a97b305cF49F3eeE8dA",
+    "names": [
+      "OFT / frxETH"
+    ],
+    "record": "chains/Base/0x7eb8d1e4e2d0c8b9beda7a97b305cf49f3eee8da/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0x05a4a277866db17f20a118630fde7c35e0da2112",
+        "path": "releases/OFT-1.2.0/chains/Base/0x05a4a277866db17f20a118630fde7c35e0da2112",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Celo",
+    "chainId": 42220,
+    "address": "0x0000006D38568b00B457580b734e0076C62de659",
+    "names": [
+      "HopV2"
+    ],
+    "record": "chains/Celo/0x0000006d38568b00b457580b734e0076c62de659/record.json",
+    "original_reference": "official-source/hop-v2/src/contracts/hop/RemoteHopV201.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "Hop-2.0.2",
+        "role": "subject",
+        "implementation": "0xcefa9c7fd4c9151d15019e7e3aef1eb341e22b13",
+        "path": "releases/Hop-2.0.2/chains/Celo/0xcefa9c7fd4c9151d15019e7e3aef1eb341e22b13",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/hop-v2/src/contracts/hop/RemoteHopV201.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Celo",
+    "chainId": 42220,
+    "address": "0xbfCb6F2f811a0DA4D54386458bF888B769EbFc5F",
+    "names": [
+      "RemoteAdmin"
+    ],
+    "record": "chains/Celo/0xbfcb6f2f811a0da4d54386458bf888b769ebfc5f/record.json",
+    "original_reference": "official-source/hop-v2/src/contracts/RemoteAdmin.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "publication_status": "create2_factory_receipt",
+    "evidence": "../复核/第五轮/hop5.json",
+    "commit": "4282ff118d0a6eb75ea107b0df2fd234d5c84928",
+    "historical_source": "versions/Hop/hop-v2/4282ff118d/src/contracts/RemoteAdmin.sol",
+    "build": "b6209a07c584a9a9310605aa00a168764f391e209ad4b5887b763697013b5716",
+    "input_matches": true,
+    "receipt_consistent": true,
+    "entry_same_as_snapshot": true,
+    "publication": "broadcast/DeployRemoteHopV2Celo.s.sol/42220/run-latest.json",
+    "argument_basis": "transactions.arguments",
+    "result": "success",
+    "assessment": "历史源码复现创建输入，附一致成功回执",
+    "reference": "versions/Hop/hop-v2/4282ff118d/src/contracts/RemoteAdmin.sol",
+    "qualification": "成功回执指向 CREATE2 工厂，按官方记录重算创建地址一致。"
+  },
+  {
+    "chain": "Fraxtal",
+    "chainId": 252,
+    "address": "0x00000000d3FA2B7Cd549d9A1755104E54E1CF41c",
+    "names": [
+      "fraxswap / Router(Multihop)"
+    ],
+    "record": "chains/Fraxtal/0x00000000d3fa2b7cd549d9a1755104e54e1cf41c/record.json",
+    "original_reference": "official-source/frax-solidity-router/src/hardhat/contracts/Fraxswap/periphery/FraxswapRouterMultihop.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "classification": "reference_type_only_no_address_match_in_checked_release_files",
+    "evidence": "versions/Fraxtal/addresses.json",
+    "result": "reference",
+    "assessment": "只有类型参考，未找到地址相符的发布记录",
+    "reference": "official-source/frax-solidity-router/src/hardhat/contracts/Fraxswap/periphery/FraxswapRouterMultihop.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Fraxtal",
+    "chainId": 252,
+    "address": "0x00000000e18aFc20Afe54d4B2C8688bB60c06B36",
+    "names": [
+      "HopV2"
+    ],
+    "record": "chains/Fraxtal/0x00000000e18afc20afe54d4b2c8688bb60c06b36/record.json",
+    "original_reference": "official-source/hop-v2/src/contracts/hop/FraxtalHopV201.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "Hop-2.0.2",
+        "role": "subject",
+        "implementation": "0x190738266d9f8e71efb71357b294d713af650026",
+        "path": "releases/Hop-2.0.2/chains/Fraxtal/0x190738266d9f8e71efb71357b294d713af650026",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/hop-v2/src/contracts/hop/FraxtalHopV201.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Fraxtal",
+    "chainId": 252,
+    "address": "0x19928170D739139bfbBb6614007F8EEeD17DB0Ba",
+    "names": [
+      "bamm / BAMM Factory"
+    ],
+    "record": "chains/Fraxtal/0x19928170d739139bfbbb6614007f8eeed17db0ba/record.json",
+    "original_reference": "official-source/public-frax-bamm/src/contracts/factories/BAMMFactory.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "classification": "official_fork_test_type_only",
+    "evidence": "versions/Fraxtal/addresses.json",
+    "result": "reference",
+    "assessment": "官方测试引用地址和类型，缺部署版本证明",
+    "reference": "official-source/public-frax-bamm/src/contracts/factories/BAMMFactory.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Fraxtal",
+    "chainId": 252,
+    "address": "0x2606C2BbE377EDa9e38FFf300D422Ca7cCAB1e5d",
+    "names": [
+      "frxusd / Auction Factory",
+      "fxb / AuctionFactory"
+    ],
+    "record": "chains/Fraxtal/0x2606c2bbe377eda9e38fff300d422ca7ccab1e5d/record.json",
+    "original_reference": "official-source/frax-bonds/src/contracts/SlippageAuctionFactory.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "classification": "reference_type_only_no_address_match_in_checked_release_files",
+    "evidence": "versions/Fraxtal/addresses.json",
+    "result": "reference",
+    "assessment": "只有类型参考，未找到地址相符的发布记录",
+    "reference": "official-source/frax-bonds/src/contracts/SlippageAuctionFactory.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Fraxtal",
+    "chainId": 252,
+    "address": "0x334f19B2B6ab1B16eC65A7138dCEe22B60E1A60c",
+    "names": [
+      "frxusd / FXB 2026 Auction"
+    ],
+    "record": "chains/Fraxtal/0x334f19b2b6ab1b16ec65a7138dcee22b60e1a60c/record.json",
+    "original_reference": "official-source/frax-bonds/src/contracts/SlippageAuction.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "classification": "reference_type_only_no_address_match_in_checked_release_files",
+    "evidence": "versions/Fraxtal/addresses.json",
+    "result": "reference",
+    "assessment": "只有类型参考，未找到地址相符的发布记录",
+    "reference": "official-source/frax-bonds/src/contracts/SlippageAuction.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Fraxtal",
+    "chainId": 252,
+    "address": "0x34029e02821178B4387e12644896994f910D6E73",
+    "names": [
+      "RemoteAdmin"
+    ],
+    "record": "chains/Fraxtal/0x34029e02821178b4387e12644896994f910d6e73/record.json",
+    "original_reference": "official-source/hop-v2/src/contracts/RemoteAdmin.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "publication_status": "no_matching_creation",
+    "evidence": "../复核/第五轮/hop5.json",
+    "result": "reference",
+    "assessment": "所查发布记录无该地址的创建输入，仅有仓库参考",
+    "reference": "official-source/hop-v2/src/contracts/RemoteAdmin.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Fraxtal",
+    "chainId": 252,
+    "address": "0x36b3b471c7486Eb9583759681404c48d3c8CC813",
+    "names": [
+      "frxusd / FXB 2024 Auction"
+    ],
+    "record": "chains/Fraxtal/0x36b3b471c7486eb9583759681404c48d3c8cc813/record.json",
+    "original_reference": "official-source/frax-bonds/src/contracts/SlippageAuction.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "classification": "reference_type_only_no_address_match_in_checked_release_files",
+    "evidence": "versions/Fraxtal/addresses.json",
+    "result": "reference",
+    "assessment": "只有类型参考，未找到地址相符的发布记录",
+    "reference": "official-source/frax-bonds/src/contracts/SlippageAuction.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Fraxtal",
+    "chainId": 252,
+    "address": "0x3B1d8484b7036f62feD9D5EaE15B186Bd7C3E8b4",
+    "names": [
+      "bamm / FraxswapOracle"
+    ],
+    "record": "chains/Fraxtal/0x3b1d8484b7036f62fed9d5eae15b186bd7c3e8b4/record.json",
+    "original_reference": "official-source/public-frax-bamm/src/contracts/FraxswapOracle.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "classification": "official_fork_test_type_only",
+    "evidence": "versions/Fraxtal/addresses.json",
+    "result": "reference",
+    "assessment": "官方测试引用地址和类型，缺部署版本证明",
+    "reference": "official-source/public-frax-bamm/src/contracts/FraxswapOracle.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Fraxtal",
+    "chainId": 252,
+    "address": "0x3e6a2cBaFD864e09e6DAb9Cf035a0AbEa32bc0BC",
+    "names": [
+      "MintRedeemHop"
+    ],
+    "record": "chains/Fraxtal/0x3e6a2cbafd864e09e6dab9cf035a0abea32bc0bc/record.json",
+    "original_reference": "official-source/fraxtal-lz-hop/src/contracts/hop/FraxtalMintRedeemHop.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "publication_status": "create_address_receipt",
+    "evidence": "../复核/第五轮/hop5.json",
+    "commit": "01f0f5daf1a37dd9f8bef36c0cf686e1e78f3105",
+    "historical_source": "versions/Hop/fraxtal-lz-hop/01f0f5daf1/src/contracts/hop/FraxtalMintRedeemHop.sol",
+    "build": "3a1947b0b25cc4d5bbd5d6c0d3936008b8221ac30042d48c253cb410029eca6e",
+    "input_matches": true,
+    "receipt_consistent": true,
+    "entry_same_as_snapshot": false,
+    "publication": "broadcast/DeployFraxtalHop.sol/252/run-latest.json",
+    "argument_basis": "transactions.arguments",
+    "result": "success",
+    "assessment": "历史源码复现创建输入，附一致成功回执",
+    "reference": "versions/Hop/fraxtal-lz-hop/01f0f5daf1/src/contracts/hop/FraxtalMintRedeemHop.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Fraxtal",
+    "chainId": 252,
+    "address": "0x5eFcE1D6C8A71870Ee5b6850CaAe64405bA509C6",
+    "names": [
+      "bamm / Variable Interest Rate"
+    ],
+    "record": "chains/Fraxtal/0x5efce1d6c8a71870ee5b6850caae64405ba509c6/record.json",
+    "original_reference": "official-source/public-frax-bamm/src/contracts/VariableInterestRate.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "classification": "official_fork_test_type_only",
+    "evidence": "versions/Fraxtal/addresses.json",
+    "result": "reference",
+    "assessment": "官方测试引用地址和类型，缺部署版本证明",
+    "reference": "official-source/public-frax-bamm/src/contracts/VariableInterestRate.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Fraxtal",
+    "chainId": 252,
+    "address": "0x6c9f4E6089c8890AfEE2bcBA364C2712f88fA818",
+    "names": [
+      "frxusd / FXB 2027 Token",
+      "fxb / December 31, 2027"
+    ],
+    "record": "chains/Fraxtal/0x6c9f4e6089c8890afee2bcba364c2712f88fa818/record.json",
+    "original_reference": "official-source/frax-bonds/src/contracts/FXB.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "classification": "documented_historical_proxy_and_proposed_upgrade",
+    "evidence": "versions/Fraxtal/addresses.json",
+    "original_source": "versions/Fraxtal/v1-6910116b/src/contracts/FXB.sol",
+    "proposed_source": "versions/Fraxtal/proposed-4ef235e6/src/contracts/FXB_LFRAX.sol",
+    "proposed_implementation": "0xA7c3C04D0c762F7f3B8fdeeE195dB66160bdf2eB",
+    "historical_implementation": "0xfcc0d376af4c6a7ee966b14c810b772391e92153",
+    "upgrade_executed": null,
+    "result": "reference",
+    "assessment": "原版 1.1.0 与拟升级版 1.2.0 已分开，缺代理壳和当前版本证明",
+    "reference": "versions/Fraxtal/v1-6910116b/src/contracts/FXB.sol",
+    "qualification": "原仓库 2.0.0 属于新工厂及新发行方案，未按该版本认定现有地址。"
+  },
+  {
+    "chain": "Fraxtal",
+    "chainId": 252,
+    "address": "0x6e6B61369A4f549FF3A7c9E0CFA5F7E8Ada5CD22",
+    "names": [
+      "frxusd / FXB 2025 Auction"
+    ],
+    "record": "chains/Fraxtal/0x6e6b61369a4f549ff3a7c9e0cfa5f7e8ada5cd22/record.json",
+    "original_reference": "official-source/frax-bonds/src/contracts/SlippageAuction.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "classification": "reference_type_only_no_address_match_in_checked_release_files",
+    "evidence": "versions/Fraxtal/addresses.json",
+    "result": "reference",
+    "assessment": "只有类型参考，未找到地址相符的发布记录",
+    "reference": "official-source/frax-bonds/src/contracts/SlippageAuction.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Fraxtal",
+    "chainId": 252,
+    "address": "0x7ae2A0f3D9eF911A0a3f726FA9fbFCA25Dc18f7A",
+    "names": [
+      "fraxswap / Router(Regular)"
+    ],
+    "record": "chains/Fraxtal/0x7ae2a0f3d9ef911a0a3f726fa9fbfca25dc18f7a/record.json",
+    "original_reference": "official-source/frax-solidity-router/src/hardhat/contracts/Fraxswap/periphery/FraxswapRouter.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "classification": "reference_type_only_no_address_match_in_checked_release_files",
+    "evidence": "versions/Fraxtal/addresses.json",
+    "result": "reference",
+    "assessment": "只有类型参考，未找到地址相符的发布记录",
+    "reference": "official-source/frax-solidity-router/src/hardhat/contracts/Fraxswap/periphery/FraxswapRouter.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Fraxtal",
+    "chainId": 252,
+    "address": "0x88Aa7854D3b2dAA5e37E7Ce73A1F39669623a361",
+    "names": [
+      "Lockbox / sfrxUSD"
+    ],
+    "record": "chains/Fraxtal/0x88aa7854d3b2daa5e37e7ce73a1f39669623a361/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTMintableAdapterUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0xc6d5da387baf20931688e9a1116683a97fc5ae0c",
+        "path": "releases/OFT-1.2.0/chains/Fraxtal/0xc6d5da387baf20931688e9a1116683a97fc5ae0c",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTMintableAdapterUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Fraxtal",
+    "chainId": 252,
+    "address": "0x96A394058E2b84A89bac9667B19661Ed003cF5D4",
+    "names": [
+      "Lockbox / frxUSD"
+    ],
+    "record": "chains/Fraxtal/0x96a394058e2b84a89bac9667b19661ed003cf5d4/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTMintableAdapterUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0xee5cad1f02cf1cb5507c363077d0238b5fe71232",
+        "path": "releases/OFT-1.2.0/chains/Fraxtal/0xee5cad1f02cf1cb5507c363077d0238b5fe71232",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTMintableAdapterUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Fraxtal",
+    "chainId": 252,
+    "address": "0x999dfAbe3b1cc2EF66eB032Eea42FeA329bBa168",
+    "names": [
+      "Lockbox / sfrxETH"
+    ],
+    "record": "chains/Fraxtal/0x999dfabe3b1cc2ef66eb032eea42fea329bba168/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTAdapterUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0x6f097ac5e580ccd80cc16c982a6b38041eae2c76",
+        "path": "releases/OFT-1.2.0/chains/Fraxtal/0x6f097ac5e580ccd80cc16c982a6b38041eae2c76",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTAdapterUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Fraxtal",
+    "chainId": 252,
+    "address": "0x9aBFE1F8a999B0011ecD6116649AEe8D575F5604",
+    "names": [
+      "Lockbox / frxETH"
+    ],
+    "record": "chains/Fraxtal/0x9abfe1f8a999b0011ecd6116649aee8d575f5604/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTAdapterUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0x977cd936099345e7a96c7364e68e2cd71ebaae83",
+        "path": "releases/OFT-1.2.0/chains/Fraxtal/0x977cd936099345e7a96c7364e68e2cd71ebaae83",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTAdapterUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Fraxtal",
+    "chainId": 252,
+    "address": "0xacA9A33698cF96413A40A4eB9E87906ff40fC6CA",
+    "names": [
+      "frxusd / FXB 2025 Token",
+      "fxb / December 31, 2025"
+    ],
+    "record": "chains/Fraxtal/0xaca9a33698cf96413a40a4eb9e87906ff40fc6ca/record.json",
+    "original_reference": "official-source/frax-bonds/src/contracts/FXB.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "classification": "documented_historical_proxy_and_proposed_upgrade",
+    "evidence": "versions/Fraxtal/addresses.json",
+    "original_source": "versions/Fraxtal/v1-6910116b/src/contracts/FXB.sol",
+    "proposed_source": "versions/Fraxtal/proposed-4ef235e6/src/contracts/FXB_LFRAX.sol",
+    "proposed_implementation": "0xA7c3C04D0c762F7f3B8fdeeE195dB66160bdf2eB",
+    "historical_implementation": "0xfcc0d376af4c6a7ee966b14c810b772391e92153",
+    "upgrade_executed": null,
+    "result": "reference",
+    "assessment": "原版 1.1.0 与拟升级版 1.2.0 已分开，缺代理壳和当前版本证明",
+    "reference": "versions/Fraxtal/v1-6910116b/src/contracts/FXB.sol",
+    "qualification": "原仓库 2.0.0 属于新工厂及新发行方案，未按该版本认定现有地址。"
+  },
+  {
+    "chain": "Fraxtal",
+    "chainId": 252,
+    "address": "0xaFa1705021f65418e746D8664f4B8A58271f6De4",
+    "names": [
+      "frxusd / FXB Factory",
+      "fxb / FXBFactory"
+    ],
+    "record": "chains/Fraxtal/0xafa1705021f65418e746d8664f4b8a58271f6de4/record.json",
+    "original_reference": "official-source/frax-bonds/src/contracts/FXBFactory.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "classification": "official_factory_address_and_original_source_reference",
+    "evidence": "versions/Fraxtal/addresses.json",
+    "original_source": "versions/Fraxtal/v1-6910116b/src/contracts/FXBFactory.sol",
+    "result": "reference",
+    "assessment": "已补原工厂 1.1.0，缺地址版本证明",
+    "reference": "versions/Fraxtal/v1-6910116b/src/contracts/FXBFactory.sol",
+    "qualification": "原仓库 2.0.0 属于新工厂及新发行方案，未按该版本认定现有地址。"
+  },
+  {
+    "chain": "Fraxtal",
+    "chainId": 252,
+    "address": "0xb244fd19Cf3Ad348ac3784C3Ca48cdb2A1e50e7c",
+    "names": [
+      "bamm / Fraxswap Multihop Router"
+    ],
+    "record": "chains/Fraxtal/0xb244fd19cf3ad348ac3784c3ca48cdb2a1e50e7c/record.json",
+    "original_reference": "official-source/frax-solidity-router/src/hardhat/contracts/Fraxswap/periphery/FraxswapRouterMultihop.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "classification": "reference_type_only_no_address_match_in_checked_release_files",
+    "evidence": "versions/Fraxtal/addresses.json",
+    "result": "reference",
+    "assessment": "只有类型参考，未找到地址相符的发布记录",
+    "reference": "official-source/frax-solidity-router/src/hardhat/contracts/Fraxswap/periphery/FraxswapRouterMultihop.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Fraxtal",
+    "chainId": 252,
+    "address": "0xb29002BF776066BF8d73B3F0597cA8B894E30050",
+    "names": [
+      "frxusd / FXB 2029 Auction"
+    ],
+    "record": "chains/Fraxtal/0xb29002bf776066bf8d73b3f0597ca8b894e30050/record.json",
+    "original_reference": "official-source/frax-bonds/src/contracts/SlippageAuction.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "classification": "reference_type_only_no_address_match_in_checked_release_files",
+    "evidence": "versions/Fraxtal/addresses.json",
+    "result": "reference",
+    "assessment": "只有类型参考，未找到地址相符的发布记录",
+    "reference": "official-source/frax-bonds/src/contracts/SlippageAuction.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Fraxtal",
+    "chainId": 252,
+    "address": "0xc38173D34afaEA88Bc482813B3CD267bc8A1EA83",
+    "names": [
+      "frxusd / FXB 2055 Token",
+      "fxb / December 31, 2055"
+    ],
+    "record": "chains/Fraxtal/0xc38173d34afaea88bc482813b3cd267bc8a1ea83/record.json",
+    "original_reference": "official-source/frax-bonds/src/contracts/FXB.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "classification": "documented_historical_proxy_and_proposed_upgrade",
+    "evidence": "versions/Fraxtal/addresses.json",
+    "original_source": "versions/Fraxtal/v1-6910116b/src/contracts/FXB.sol",
+    "proposed_source": "versions/Fraxtal/proposed-4ef235e6/src/contracts/FXB_LFRAX.sol",
+    "proposed_implementation": "0xA7c3C04D0c762F7f3B8fdeeE195dB66160bdf2eB",
+    "historical_implementation": "0xfcc0d376af4c6a7ee966b14c810b772391e92153",
+    "upgrade_executed": null,
+    "result": "reference",
+    "assessment": "原版 1.1.0 与拟升级版 1.2.0 已分开，缺代理壳和当前版本证明",
+    "reference": "versions/Fraxtal/v1-6910116b/src/contracts/FXB.sol",
+    "qualification": "原仓库 2.0.0 属于新工厂及新发行方案，未按该版本认定现有地址。"
+  },
+  {
+    "chain": "Fraxtal",
+    "chainId": 252,
+    "address": "0xd86fBBd0c8715d2C1f40e451e5C3514e65E7576A",
+    "names": [
+      "Lockbox / WFRAX"
+    ],
+    "record": "chains/Fraxtal/0xd86fbbd0c8715d2c1f40e451e5c3514e65e7576a/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTAdapterUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0xb05db828c8499a0ec42778422aaea49c37c7a7b1",
+        "path": "releases/OFT-1.2.0/chains/Fraxtal/0xb05db828c8499a0ec42778422aaea49c37c7a7b1",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTAdapterUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Fraxtal",
+    "chainId": 252,
+    "address": "0xF1e2b576aF4C6a7eE966b14C810b772391e92153",
+    "names": [
+      "frxusd / FXB 2029 Token",
+      "fxb / December 31, 2029"
+    ],
+    "record": "chains/Fraxtal/0xf1e2b576af4c6a7ee966b14c810b772391e92153/record.json",
+    "original_reference": "official-source/frax-bonds/src/contracts/FXB.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "classification": "documented_historical_proxy_and_proposed_upgrade",
+    "evidence": "versions/Fraxtal/addresses.json",
+    "original_source": "versions/Fraxtal/v1-6910116b/src/contracts/FXB.sol",
+    "proposed_source": "versions/Fraxtal/proposed-4ef235e6/src/contracts/FXB_LFRAX.sol",
+    "proposed_implementation": "0xA7c3C04D0c762F7f3B8fdeeE195dB66160bdf2eB",
+    "historical_implementation": "0xfcc0d376af4c6a7ee966b14c810b772391e92153",
+    "upgrade_executed": null,
+    "result": "reference",
+    "assessment": "原版 1.1.0 与拟升级版 1.2.0 已分开，缺代理壳和当前版本证明",
+    "reference": "versions/Fraxtal/v1-6910116b/src/contracts/FXB.sol",
+    "qualification": "原仓库 2.0.0 属于新工厂及新发行方案，未按该版本认定现有地址。"
+  },
+  {
+    "chain": "Fraxtal",
+    "chainId": 252,
+    "address": "0xfc00000000000000000000000000000000000001",
+    "names": [
+      "frxusd / frxUSD",
+      "frxUSD"
+    ],
+    "record": "chains/Fraxtal/0xfc00000000000000000000000000000000000001/record.json",
+    "original_reference": "official-source/frax-tokens/src/contracts/fraxtal/frxUSD/FrxUSD.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "result": "reference",
+    "assessment": "已知代理及实现地址，3.0.0 只有测试预期，未锁定实现版本",
+    "reference": "official-source/frax-tokens/src/contracts/fraxtal/frxUSD/FrxUSD.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Fraxtal",
+    "chainId": 252,
+    "address": "0xfc00000000000000000000000000000000000003",
+    "names": [
+      "FPI"
+    ],
+    "record": "chains/Fraxtal/0xfc00000000000000000000000000000000000003/record.json",
+    "original_reference": "official-source/frax-tokens/src/contracts/fraxtal/fpi/FPI.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "result": "reference",
+    "assessment": "有历史代理壳和仓库参考，未确认实现地址",
+    "reference": "official-source/frax-tokens/src/contracts/fraxtal/fpi/FPI.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Fraxtal",
+    "chainId": 252,
+    "address": "0xFC00000000000000000000000000000000000005",
+    "names": [
+      "frxeth / sfrxETH",
+      "sfrxETH"
+    ],
+    "record": "chains/Fraxtal/0xfc00000000000000000000000000000000000005/record.json",
+    "original_reference": "official-source/frax-tokens/src/contracts/fraxtal/sfrxETH/SfrxETH.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "result": "reference",
+    "assessment": "有历史代理壳和仓库参考，未确认实现地址",
+    "reference": "official-source/frax-tokens/src/contracts/fraxtal/sfrxETH/SfrxETH.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Fraxtal",
+    "chainId": 252,
+    "address": "0xfc00000000000000000000000000000000000007",
+    "names": [
+      "frxBTC"
+    ],
+    "record": "chains/Fraxtal/0xfc00000000000000000000000000000000000007/record.json",
+    "original_reference": "official-source/frax-tokens/src/contracts/fraxtal/frxBTC/FrxBTC.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "result": "reference",
+    "assessment": "有历史代理壳和仓库参考，未确认实现地址",
+    "reference": "official-source/frax-tokens/src/contracts/fraxtal/frxBTC/FrxBTC.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Fraxtal",
+    "chainId": 252,
+    "address": "0xfC9f079e9D7Fa6080f61F8541870580Ee7af7CF2",
+    "names": [
+      "frxusd / FXB 2055 Auction"
+    ],
+    "record": "chains/Fraxtal/0xfc9f079e9d7fa6080f61f8541870580ee7af7cf2/record.json",
+    "original_reference": "official-source/frax-bonds/src/contracts/SlippageAuction.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "classification": "reference_type_only_no_address_match_in_checked_release_files",
+    "evidence": "versions/Fraxtal/addresses.json",
+    "result": "reference",
+    "assessment": "只有类型参考，未找到地址相符的发布记录",
+    "reference": "official-source/frax-bonds/src/contracts/SlippageAuction.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Fraxtal",
+    "chainId": 252,
+    "address": "0xff000000000000000000000000000000000001Fd",
+    "names": [
+      "LFRAX"
+    ],
+    "record": "chains/Fraxtal/0xff000000000000000000000000000000000001fd/record.json",
+    "original_reference": null,
+    "original_reference_group": false,
+    "current_pointer_verified": false,
+    "classification": "documented_proxy_type_with_inconsistent_candidate_role",
+    "evidence": "versions/Fraxtal/addresses.json",
+    "type_reference": "official-source/fraxtal-contracts/src/contracts/Fraxtal/universal/OptimismMintablePermitERC20.sol",
+    "candidate_role_ambiguous": true,
+    "proposed_implementation": "0x17FdBAdAc06C76C73Ea73b834341b02779C36AA0",
+    "result": "type_only",
+    "assessment": "已确认代理类型，候选地址角色表述冲突，当前实现未核实",
+    "reference": "official-source/fraxtal-contracts/src/contracts/Fraxtal/universal/OptimismMintablePermitERC20.sol",
+    "qualification": "常量和批次指向 LFRAX_IMPL，官方说明将同一地址写在工厂名称后。批次链号不符且未附执行回执。"
+  },
+  {
+    "chain": "Hyperliquid",
+    "chainId": 999,
+    "address": "0x0000006D38568b00B457580b734e0076C62de659",
+    "names": [
+      "HopV2"
+    ],
+    "record": "chains/Hyperliquid/0x0000006d38568b00b457580b734e0076c62de659/record.json",
+    "original_reference": "official-source/hop-v2/src/contracts/hop/RemoteHopV201.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "Hop-2.0.2",
+        "role": "subject",
+        "implementation": "0xcefa9c7fd4c9151d15019e7e3aef1eb341e22b13",
+        "path": "releases/Hop-2.0.2/chains/Hyperliquid/0xcefa9c7fd4c9151d15019e7e3aef1eb341e22b13",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/hop-v2/src/contracts/hop/RemoteHopV201.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Hyperliquid",
+    "chainId": 999,
+    "address": "0x3Ec3849C33291a9eF4c5dB86De593EB4A37fDe45",
+    "names": [
+      "OFT / sfrxETH"
+    ],
+    "record": "chains/Hyperliquid/0x3ec3849c33291a9ef4c5db86de593eb4a37fde45/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0xdaaf922a398bf17c335248c376c289b69dfa2095",
+        "path": "releases/OFT-1.2.0/chains/Hyperliquid/0xdaaf922a398bf17c335248c376c289b69dfa2095",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Hyperliquid",
+    "chainId": 999,
+    "address": "0x43eDD7f3831b08FE70B7555ddD373C8bF65a9050",
+    "names": [
+      "OFT / frxETH"
+    ],
+    "record": "chains/Hyperliquid/0x43edd7f3831b08fe70b7555ddd373c8bf65a9050/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0xdaaf922a398bf17c335248c376c289b69dfa2095",
+        "path": "releases/OFT-1.2.0/chains/Hyperliquid/0xdaaf922a398bf17c335248c376c289b69dfa2095",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Hyperliquid",
+    "chainId": 999,
+    "address": "0x5Bff88cA1442c2496f7E475E9e7786383Bc070c0",
+    "names": [
+      "OFT / sfrxUSD"
+    ],
+    "record": "chains/Hyperliquid/0x5bff88ca1442c2496f7e475e9e7786383bc070c0/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/frxUsd/SFrxUSDOFTUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0xe70c5fdd87c69e06acff6761928548c18e154834",
+        "path": "releases/OFT-1.2.0/chains/Hyperliquid/0xe70c5fdd87c69e06acff6761928548c18e154834",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/frxUsd/SFrxUSDOFTUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Hyperliquid",
+    "chainId": 999,
+    "address": "0x64445f0aecC51E94aD52d8AC56b7190e764E561a",
+    "names": [
+      "OFT / WFRAX"
+    ],
+    "record": "chains/Hyperliquid/0x64445f0aecc51e94ad52d8ac56b7190e764e561a/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/WFRAXTokenOFTUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0x795c6c74506ef5889cbdebc3b04b1fbea0551644",
+        "path": "releases/OFT-1.2.0/chains/Hyperliquid/0x795c6c74506ef5889cbdebc3b04b1fbea0551644",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/WFRAXTokenOFTUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Hyperliquid",
+    "chainId": 999,
+    "address": "0x80Eede496655FB9047dd39d9f418d5483ED600df",
+    "names": [
+      "OFT / frxUSD",
+      "frxUSD"
+    ],
+    "record": "chains/Hyperliquid/0x80eede496655fb9047dd39d9f418d5483ed600df/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/frxUsd/FrxUSDOFTUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0xe7bff72f843cc945a656e158696eb983dc1b3a66",
+        "path": "releases/OFT-1.2.0/chains/Hyperliquid/0xe7bff72f843cc945a656e158696eb983dc1b3a66",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/frxUsd/FrxUSDOFTUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Hyperliquid",
+    "chainId": 999,
+    "address": "0x954286118E93df807aB6f99aE0454f8710f0a8B9",
+    "names": [
+      "RemoteAdmin"
+    ],
+    "record": "chains/Hyperliquid/0x954286118e93df807ab6f99ae0454f8710f0a8b9/record.json",
+    "original_reference": "official-source/hop-v2/src/contracts/RemoteAdmin.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "publication_status": "pending",
+    "evidence": "../复核/第五轮/hop5.json",
+    "commit": "eb5226c1e5bc1811310af4fc636749635adea769",
+    "historical_source": "versions/Hop/hop-v2/eb5226c1e5/src/contracts/RemoteAdmin.sol",
+    "build": "b6209a07c584a9a9310605aa00a168764f391e209ad4b5887b763697013b5716",
+    "input_matches": true,
+    "receipt_consistent": false,
+    "entry_same_as_snapshot": true,
+    "publication": "broadcast/DeployRemoteHopV2Hyperliquid.s.sol/999/run-1772512554888.json",
+    "argument_basis": "transactions.arguments",
+    "result": "input_only",
+    "assessment": "创建输入匹配，缺成功回执",
+    "reference": "versions/Hop/hop-v2/eb5226c1e5/src/contracts/RemoteAdmin.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Hyperliquid",
+    "chainId": 999,
+    "address": "0xb85A8FDa7F5e52E32fa5582847CFfFee9456a5Dc",
+    "names": [
+      "MintRedeemHop"
+    ],
+    "record": "chains/Hyperliquid/0xb85a8fda7f5e52e32fa5582847cfffee9456a5dc/record.json",
+    "original_reference": "official-source/fraxtal-lz-hop/src/contracts/hop/RemoteMintRedeemHop.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "publication_status": "create_address_receipt",
+    "evidence": "../复核/第五轮/hop5.json",
+    "commit": "5e087ed5a2fb82e9e6995fafa6ae0d1d4284a8aa",
+    "historical_source": "versions/Hop/fraxtal-lz-hop/5e087ed5a2/src/contracts/hop/RemoteMintRedeemHop.sol",
+    "build": "fa326d1268a2575cea79d91299de37245bca4b8cde7356b81540be85bec9f917",
+    "input_matches": true,
+    "receipt_consistent": true,
+    "entry_same_as_snapshot": false,
+    "publication": "broadcast/DeployRemoteHopHyperliquid.sol/999/run-latest.json",
+    "argument_basis": "transactions.arguments",
+    "dependency_override": {
+      "package": "@openzeppelin/contracts",
+      "pinned": "5.4.0",
+      "used": "5.0.1",
+      "basis": "该提交入口与内部依赖与 Katana 对应历史源码逐字节相同。锁定 5.4.0 编译为 12,394 字节，与发布的 12,943 字节不符。仅将此包改为 Katana 记录锁定的 5.0.1，完整输入逐字节相同。未据此认定实际构建机的依赖版本。"
+    },
+    "result": "success",
+    "assessment": "历史源码复现创建输入，附一致成功回执，需调整依赖",
+    "reference": "versions/Hop/fraxtal-lz-hop/5e087ed5a2/src/contracts/hop/RemoteMintRedeemHop.sol",
+    "qualification": "OpenZeppelin 5.4.0 不能复现。用 5.0.1 后完全相符，实际构建环境仍未知。"
+  },
+  {
+    "chain": "Ink",
+    "chainId": 57073,
+    "address": "0x0000006D38568b00B457580b734e0076C62de659",
+    "names": [
+      "HopV2"
+    ],
+    "record": "chains/Ink/0x0000006d38568b00b457580b734e0076c62de659/record.json",
+    "original_reference": "official-source/hop-v2/src/contracts/hop/RemoteHopV201.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "Hop-2.0.2",
+        "role": "subject",
+        "implementation": "0xcefa9c7fd4c9151d15019e7e3aef1eb341e22b13",
+        "path": "releases/Hop-2.0.2/chains/Ink/0xcefa9c7fd4c9151d15019e7e3aef1eb341e22b13",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/hop-v2/src/contracts/hop/RemoteHopV201.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Ink",
+    "chainId": 57073,
+    "address": "0x3Ec3849C33291a9eF4c5dB86De593EB4A37fDe45",
+    "names": [
+      "OFT / sfrxETH"
+    ],
+    "record": "chains/Ink/0x3ec3849c33291a9ef4c5db86de593eb4a37fde45/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0xdaaf922a398bf17c335248c376c289b69dfa2095",
+        "path": "releases/OFT-1.2.0/chains/Ink/0xdaaf922a398bf17c335248c376c289b69dfa2095",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Ink",
+    "chainId": 57073,
+    "address": "0x43eDD7f3831b08FE70B7555ddD373C8bF65a9050",
+    "names": [
+      "OFT / frxETH"
+    ],
+    "record": "chains/Ink/0x43edd7f3831b08fe70b7555ddd373c8bf65a9050/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0xdaaf922a398bf17c335248c376c289b69dfa2095",
+        "path": "releases/OFT-1.2.0/chains/Ink/0xdaaf922a398bf17c335248c376c289b69dfa2095",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Ink",
+    "chainId": 57073,
+    "address": "0x452420df4AC1e3db5429b5FD629f3047482C543C",
+    "names": [
+      "MintRedeemHop"
+    ],
+    "record": "chains/Ink/0x452420df4ac1e3db5429b5fd629f3047482c543c/record.json",
+    "original_reference": "official-source/fraxtal-lz-hop/src/contracts/hop/RemoteMintRedeemHop.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "publication_status": "create_address_receipt",
+    "evidence": "../复核/第五轮/hop5.json",
+    "commit": "f9ad43dd5aa4bce58f2928876ef6a4917b79b335",
+    "historical_source": "versions/Hop/fraxtal-lz-hop/f9ad43dd5a/src/contracts/hop/RemoteMintRedeemHop.sol",
+    "build": "16913b63686ab4fcf807263798b93f53a5736120c9a13bc38cf89ec6fe9a2c53",
+    "input_matches": true,
+    "receipt_consistent": true,
+    "entry_same_as_snapshot": false,
+    "publication": "broadcast/DeployRemoteHopInk.sol/57073/run-latest.json",
+    "argument_basis": "transactions.arguments",
+    "result": "success",
+    "assessment": "历史源码复现创建输入，附一致成功回执",
+    "reference": "versions/Hop/fraxtal-lz-hop/f9ad43dd5a/src/contracts/hop/RemoteMintRedeemHop.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Ink",
+    "chainId": 57073,
+    "address": "0x5Bff88cA1442c2496f7E475E9e7786383Bc070c0",
+    "names": [
+      "OFT / sfrxUSD"
+    ],
+    "record": "chains/Ink/0x5bff88ca1442c2496f7e475e9e7786383bc070c0/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/frxUsd/SFrxUSDOFTUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0xe70c5fdd87c69e06acff6761928548c18e154834",
+        "path": "releases/OFT-1.2.0/chains/Ink/0xe70c5fdd87c69e06acff6761928548c18e154834",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/frxUsd/SFrxUSDOFTUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Ink",
+    "chainId": 57073,
+    "address": "0x64445f0aecC51E94aD52d8AC56b7190e764E561a",
+    "names": [
+      "OFT / WFRAX"
+    ],
+    "record": "chains/Ink/0x64445f0aecc51e94ad52d8ac56b7190e764e561a/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/WFRAXTokenOFTUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0x795c6c74506ef5889cbdebc3b04b1fbea0551644",
+        "path": "releases/OFT-1.2.0/chains/Ink/0x795c6c74506ef5889cbdebc3b04b1fbea0551644",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/WFRAXTokenOFTUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Ink",
+    "chainId": 57073,
+    "address": "0x80Eede496655FB9047dd39d9f418d5483ED600df",
+    "names": [
+      "OFT / frxUSD",
+      "frxUSD"
+    ],
+    "record": "chains/Ink/0x80eede496655fb9047dd39d9f418d5483ed600df/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/frxUsd/FrxUSDOFTUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0xe7bff72f843cc945a656e158696eb983dc1b3a66",
+        "path": "releases/OFT-1.2.0/chains/Ink/0xe7bff72f843cc945a656e158696eb983dc1b3a66",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/frxUsd/FrxUSDOFTUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Ink",
+    "chainId": 57073,
+    "address": "0x954286118E93df807aB6f99aE0454f8710f0a8B9",
+    "names": [
+      "RemoteAdmin"
+    ],
+    "record": "chains/Ink/0x954286118e93df807ab6f99ae0454f8710f0a8b9/record.json",
+    "original_reference": "official-source/hop-v2/src/contracts/RemoteAdmin.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "publication_status": "no_matching_creation",
+    "evidence": "../复核/第五轮/hop5.json",
+    "result": "reference",
+    "assessment": "所查发布记录无该地址的创建输入，仅有仓库参考",
+    "reference": "official-source/hop-v2/src/contracts/RemoteAdmin.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Katana",
+    "chainId": 747474,
+    "address": "0x0000006D38568b00B457580b734e0076C62de659",
+    "names": [
+      "HopV2"
+    ],
+    "record": "chains/Katana/0x0000006d38568b00b457580b734e0076c62de659/record.json",
+    "original_reference": "official-source/hop-v2/src/contracts/hop/RemoteHopV201.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "Hop-2.0.2",
+        "role": "subject",
+        "implementation": "0xcefa9c7fd4c9151d15019e7e3aef1eb341e22b13",
+        "path": "releases/Hop-2.0.2/chains/Katana/0xcefa9c7fd4c9151d15019e7e3aef1eb341e22b13",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/hop-v2/src/contracts/hop/RemoteHopV201.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Katana",
+    "chainId": 747474,
+    "address": "0x3Ec3849C33291a9eF4c5dB86De593EB4A37fDe45",
+    "names": [
+      "OFT / sfrxETH"
+    ],
+    "record": "chains/Katana/0x3ec3849c33291a9ef4c5db86de593eb4a37fde45/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0x05a4a277866db17f20a118630fde7c35e0da2112",
+        "path": "releases/OFT-1.2.0/chains/Katana/0x05a4a277866db17f20a118630fde7c35e0da2112",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Katana",
+    "chainId": 747474,
+    "address": "0x43eDD7f3831b08FE70B7555ddD373C8bF65a9050",
+    "names": [
+      "OFT / frxETH"
+    ],
+    "record": "chains/Katana/0x43edd7f3831b08fe70b7555ddd373c8bf65a9050/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0x05a4a277866db17f20a118630fde7c35e0da2112",
+        "path": "releases/OFT-1.2.0/chains/Katana/0x05a4a277866db17f20a118630fde7c35e0da2112",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Katana",
+    "chainId": 747474,
+    "address": "0x5Bff88cA1442c2496f7E475E9e7786383Bc070c0",
+    "names": [
+      "OFT / sfrxUSD"
+    ],
+    "record": "chains/Katana/0x5bff88ca1442c2496f7e475e9e7786383bc070c0/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/frxUsd/SFrxUSDOFTUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0xe7bff72f843cc945a656e158696eb983dc1b3a66",
+        "path": "releases/OFT-1.2.0/chains/Katana/0xe7bff72f843cc945a656e158696eb983dc1b3a66",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/frxUsd/SFrxUSDOFTUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Katana",
+    "chainId": 747474,
+    "address": "0x64445f0aecC51E94aD52d8AC56b7190e764E561a",
+    "names": [
+      "OFT / WFRAX"
+    ],
+    "record": "chains/Katana/0x64445f0aecc51e94ad52d8ac56b7190e764e561a/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/WFRAXTokenOFTUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0xdaaf922a398bf17c335248c376c289b69dfa2095",
+        "path": "releases/OFT-1.2.0/chains/Katana/0xdaaf922a398bf17c335248c376c289b69dfa2095",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/WFRAXTokenOFTUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Katana",
+    "chainId": 747474,
+    "address": "0x80Eede496655FB9047dd39d9f418d5483ED600df",
+    "names": [
+      "OFT / frxUSD",
+      "frxUSD"
+    ],
+    "record": "chains/Katana/0x80eede496655fb9047dd39d9f418d5483ed600df/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/frxUsd/FrxUSDOFTUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0x7d412dfc7eef6b04d0af258830b203f05598a5a8",
+        "path": "releases/OFT-1.2.0/chains/Katana/0x7d412dfc7eef6b04d0af258830b203f05598a5a8",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/frxUsd/FrxUSDOFTUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Katana",
+    "chainId": 747474,
+    "address": "0xF6f45CCB5E85D1400067ee66F9e168f83e86124E",
+    "names": [
+      "MintRedeemHop"
+    ],
+    "record": "chains/Katana/0xf6f45ccb5e85d1400067ee66f9e168f83e86124e/record.json",
+    "original_reference": "official-source/fraxtal-lz-hop/src/contracts/hop/RemoteMintRedeemHop.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "publication_status": "create_address_receipt",
+    "evidence": "../复核/第五轮/hop5.json",
+    "commit": "f93f1d834919f3c527bf07584608a7ad8ac9253b",
+    "historical_source": "versions/Hop/fraxtal-lz-hop/f93f1d8349/src/contracts/hop/RemoteMintRedeemHop.sol",
+    "build": "50cb6e5a6279c5f6f34785ff402670459ab343474a120fbaed68e17a370a7448",
+    "input_matches": true,
+    "receipt_consistent": true,
+    "entry_same_as_snapshot": false,
+    "publication": "broadcast/DeployRemoteHopKatana.sol/747474/run-latest.json",
+    "argument_basis": "transactions.arguments",
+    "result": "success",
+    "assessment": "历史源码复现创建输入，附一致成功回执",
+    "reference": "versions/Hop/fraxtal-lz-hop/f93f1d8349/src/contracts/hop/RemoteMintRedeemHop.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Linea",
+    "chainId": 59144,
+    "address": "0x0000006D38568b00B457580b734e0076C62de659",
+    "names": [
+      "HopV2"
+    ],
+    "record": "chains/Linea/0x0000006d38568b00b457580b734e0076c62de659/record.json",
+    "original_reference": "official-source/hop-v2/src/contracts/hop/RemoteHopV201.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "Hop-2.0.2",
+        "role": "subject",
+        "implementation": "0xcefa9c7fd4c9151d15019e7e3aef1eb341e22b13",
+        "path": "releases/Hop-2.0.2/chains/Linea/0xcefa9c7fd4c9151d15019e7e3aef1eb341e22b13",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/hop-v2/src/contracts/hop/RemoteHopV201.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Linea",
+    "chainId": 59144,
+    "address": "0x383Eac7CcaA89684b8277cBabC25BCa8b13B7Aa2",
+    "names": [
+      "OFT / sfrxETH"
+    ],
+    "record": "chains/Linea/0x383eac7ccaa89684b8277cbabc25bca8b13b7aa2/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0xdaaf922a398bf17c335248c376c289b69dfa2095",
+        "path": "releases/OFT-1.2.0/chains/Linea/0xdaaf922a398bf17c335248c376c289b69dfa2095",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Linea",
+    "chainId": 59144,
+    "address": "0x5217Ab28ECE654Aab2C68efedb6A22739df6C3D5",
+    "names": [
+      "OFT / WFRAX"
+    ],
+    "record": "chains/Linea/0x5217ab28ece654aab2c68efedb6a22739df6c3d5/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/WFRAXTokenOFTUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0x795c6c74506ef5889cbdebc3b04b1fbea0551644",
+        "path": "releases/OFT-1.2.0/chains/Linea/0x795c6c74506ef5889cbdebc3b04b1fbea0551644",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/WFRAXTokenOFTUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Linea",
+    "chainId": 59144,
+    "address": "0x592a48c0FB9c7f8BF1701cB0136b90DEa2A5B7B6",
+    "names": [
+      "OFT / sfrxUSD"
+    ],
+    "record": "chains/Linea/0x592a48c0fb9c7f8bf1701cb0136b90dea2a5b7b6/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/frxUsd/SFrxUSDOFTUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0xe70c5fdd87c69e06acff6761928548c18e154834",
+        "path": "releases/OFT-1.2.0/chains/Linea/0xe70c5fdd87c69e06acff6761928548c18e154834",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/frxUsd/SFrxUSDOFTUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Linea",
+    "chainId": 59144,
+    "address": "0xB1aFD04774c02AE84692619448B08BA79F19b1ff",
+    "names": [
+      "OFT / frxETH"
+    ],
+    "record": "chains/Linea/0xb1afd04774c02ae84692619448b08ba79f19b1ff/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0xdaaf922a398bf17c335248c376c289b69dfa2095",
+        "path": "releases/OFT-1.2.0/chains/Linea/0xdaaf922a398bf17c335248c376c289b69dfa2095",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Monad",
+    "chainId": 143,
+    "address": "0x0000006D38568b00B457580b734e0076C62de659",
+    "names": [
+      "HopV2"
+    ],
+    "record": "chains/Monad/0x0000006d38568b00b457580b734e0076c62de659/record.json",
+    "original_reference": "official-source/hop-v2/src/contracts/hop/RemoteHopV201.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "Hop-2.0.2",
+        "role": "subject",
+        "implementation": "0xcefa9c7fd4c9151d15019e7e3aef1eb341e22b13",
+        "path": "releases/Hop-2.0.2/chains/Monad/0xcefa9c7fd4c9151d15019e7e3aef1eb341e22b13",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/hop-v2/src/contracts/hop/RemoteHopV201.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Monad",
+    "chainId": 143,
+    "address": "0x137643f7b2c189173867b3391f6629cab46f0f1a",
+    "names": [
+      "OFT / sfrxUSD"
+    ],
+    "record": "chains/Monad/0x137643f7b2c189173867b3391f6629cab46f0f1a/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/frxUsd/SFrxUSDOFTUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0x9ea657a9a40d398389f521de000a06ae4e43b6d4",
+        "path": "releases/OFT-1.2.0/chains/Monad/0x9ea657a9a40d398389f521de000a06ae4e43b6d4",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/frxUsd/SFrxUSDOFTUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Monad",
+    "chainId": 143,
+    "address": "0x288f9d76019469bfeb56bb77d86afa2bf563b75b",
+    "names": [
+      "OFT / frxETH"
+    ],
+    "record": "chains/Monad/0x288f9d76019469bfeb56bb77d86afa2bf563b75b/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0x95620302c0850593435e52bb027ddb0329190a53",
+        "path": "releases/OFT-1.2.0/chains/Monad/0x95620302c0850593435e52bb027ddb0329190a53",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Monad",
+    "chainId": 143,
+    "address": "0x29acc7c504665a5ea95344796f784095f0cfcc58",
+    "names": [
+      "OFT / WFRAX"
+    ],
+    "record": "chains/Monad/0x29acc7c504665a5ea95344796f784095f0cfcc58/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/WFRAXTokenOFTUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0xa9d8c167bf89be571a8c5125ae49fe2c0b3e58d5",
+        "path": "releases/OFT-1.2.0/chains/Monad/0xa9d8c167bf89be571a8c5125ae49fe2c0b3e58d5",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/WFRAXTokenOFTUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Monad",
+    "chainId": 143,
+    "address": "0x3b4cf37a3335f21c945a40088404c715525fcb29",
+    "names": [
+      "OFT / sfrxETH"
+    ],
+    "record": "chains/Monad/0x3b4cf37a3335f21c945a40088404c715525fcb29/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0x95620302c0850593435e52bb027ddb0329190a53",
+        "path": "releases/OFT-1.2.0/chains/Monad/0x95620302c0850593435e52bb027ddb0329190a53",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Monad",
+    "chainId": 143,
+    "address": "0x4bE0942c2CbFd741DB5906CF2831c1AF29fcEa55",
+    "names": [
+      "RemoteAdmin"
+    ],
+    "record": "chains/Monad/0x4be0942c2cbfd741db5906cf2831c1af29fcea55/record.json",
+    "original_reference": "official-source/hop-v2/src/contracts/RemoteAdmin.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "publication_status": "no_matching_creation",
+    "evidence": "../复核/第五轮/hop5.json",
+    "result": "reference",
+    "assessment": "所查发布记录无该地址的创建输入，仅有仓库参考",
+    "reference": "official-source/hop-v2/src/contracts/RemoteAdmin.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Monad",
+    "chainId": 143,
+    "address": "0x58e3ee6accd124642ddb5d3f91928816be8d8ed3",
+    "names": [
+      "OFT / frxUSD",
+      "frxUSD"
+    ],
+    "record": "chains/Monad/0x58e3ee6accd124642ddb5d3f91928816be8d8ed3/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/frxUsd/FrxUSDOFTUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0x595d0b828ebd17a6493879dd45e74003c5b2ddd5",
+        "path": "releases/OFT-1.2.0/chains/Monad/0x595d0b828ebd17a6493879dd45e74003c5b2ddd5",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/frxUsd/FrxUSDOFTUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Monad",
+    "chainId": 143,
+    "address": "0x92e6892706053ee85fc1178affcb3803118d2c4f",
+    "names": [
+      "MintRedeemHop"
+    ],
+    "record": "chains/Monad/0x92e6892706053ee85fc1178affcb3803118d2c4f/record.json",
+    "original_reference": "official-source/fraxtal-lz-hop/src/contracts/hop/RemoteMintRedeemHop.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "publication_status": "create_address_receipt",
+    "evidence": "../复核/第五轮/hop5.json",
+    "commit": "9a194d00a479de344663d10c6c2bb50015fedf3b",
+    "historical_source": "versions/Hop/fraxtal-lz-hop/9a194d00a4/src/contracts/hop/RemoteMintRedeemHop.sol",
+    "build": "05f2b3a8a23fb2b05a0a7941143a3545cafb672d29097af85cebee9f4ab9cce2",
+    "input_matches": true,
+    "receipt_consistent": true,
+    "entry_same_as_snapshot": false,
+    "publication": "broadcast/DeployRemoteHopMonad.sol/143/run-latest.json",
+    "argument_basis": "transactions.arguments",
+    "result": "success",
+    "assessment": "历史源码复现创建输入，附一致成功回执",
+    "reference": "versions/Hop/fraxtal-lz-hop/9a194d00a4/src/contracts/hop/RemoteMintRedeemHop.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Optimism",
+    "chainId": 10,
+    "address": "0x0000006D38568b00B457580b734e0076C62de659",
+    "names": [
+      "HopV2"
+    ],
+    "record": "chains/Optimism/0x0000006d38568b00b457580b734e0076c62de659/record.json",
+    "original_reference": "official-source/hop-v2/src/contracts/hop/RemoteHopV201.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "Hop-2.0.2",
+        "role": "subject",
+        "implementation": "0xcefa9c7fd4c9151d15019e7e3aef1eb341e22b13",
+        "path": "releases/Hop-2.0.2/chains/Optimism/0xcefa9c7fd4c9151d15019e7e3aef1eb341e22b13",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/hop-v2/src/contracts/hop/RemoteHopV201.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Plume",
+    "chainId": 98866,
+    "address": "0x0000006D38568b00B457580b734e0076C62de659",
+    "names": [
+      "HopV2"
+    ],
+    "record": "chains/Plume/0x0000006d38568b00b457580b734e0076c62de659/record.json",
+    "original_reference": "official-source/hop-v2/src/contracts/hop/RemoteHopV201.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "Hop-2.0.2",
+        "role": "subject",
+        "implementation": "0xcefa9c7fd4c9151d15019e7e3aef1eb341e22b13",
+        "path": "releases/Hop-2.0.2/chains/Plume/0xcefa9c7fd4c9151d15019e7e3aef1eb341e22b13",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/hop-v2/src/contracts/hop/RemoteHopV201.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Plume",
+    "chainId": 98866,
+    "address": "0x3Ec3849C33291a9eF4c5dB86De593EB4A37fDe45",
+    "names": [
+      "OFT / sfrxETH"
+    ],
+    "record": "chains/Plume/0x3ec3849c33291a9ef4c5db86de593eb4a37fde45/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0xdaaf922a398bf17c335248c376c289b69dfa2095",
+        "path": "releases/OFT-1.2.0/chains/Plume/0xdaaf922a398bf17c335248c376c289b69dfa2095",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Plume",
+    "chainId": 98866,
+    "address": "0x43eDD7f3831b08FE70B7555ddD373C8bF65a9050",
+    "names": [
+      "OFT / frxETH"
+    ],
+    "record": "chains/Plume/0x43edd7f3831b08fe70b7555ddd373c8bf65a9050/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0xdaaf922a398bf17c335248c376c289b69dfa2095",
+        "path": "releases/OFT-1.2.0/chains/Plume/0xdaaf922a398bf17c335248c376c289b69dfa2095",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Plume",
+    "chainId": 98866,
+    "address": "0x5Bff88cA1442c2496f7E475E9e7786383Bc070c0",
+    "names": [
+      "OFT / sfrxUSD"
+    ],
+    "record": "chains/Plume/0x5bff88ca1442c2496f7e475e9e7786383bc070c0/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/frxUsd/SFrxUSDOFTUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0xe70c5fdd87c69e06acff6761928548c18e154834",
+        "path": "releases/OFT-1.2.0/chains/Plume/0xe70c5fdd87c69e06acff6761928548c18e154834",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/frxUsd/SFrxUSDOFTUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Plume",
+    "chainId": 98866,
+    "address": "0x64445f0aecC51E94aD52d8AC56b7190e764E561a",
+    "names": [
+      "OFT / WFRAX"
+    ],
+    "record": "chains/Plume/0x64445f0aecc51e94ad52d8ac56b7190e764e561a/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/WFRAXTokenOFTUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0x795c6c74506ef5889cbdebc3b04b1fbea0551644",
+        "path": "releases/OFT-1.2.0/chains/Plume/0x795c6c74506ef5889cbdebc3b04b1fbea0551644",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/WFRAXTokenOFTUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Plume",
+    "chainId": 98866,
+    "address": "0x80Eede496655FB9047dd39d9f418d5483ED600df",
+    "names": [
+      "OFT / frxUSD",
+      "frxUSD"
+    ],
+    "record": "chains/Plume/0x80eede496655fb9047dd39d9f418d5483ed600df/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/frxUsd/FrxUSDOFTUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0xe7bff72f843cc945a656e158696eb983dc1b3a66",
+        "path": "releases/OFT-1.2.0/chains/Plume/0xe7bff72f843cc945a656e158696eb983dc1b3a66",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/frxUsd/FrxUSDOFTUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Plume",
+    "chainId": 98866,
+    "address": "0x954286118E93df807aB6f99aE0454f8710f0a8B9",
+    "names": [
+      "RemoteAdmin"
+    ],
+    "record": "chains/Plume/0x954286118e93df807ab6f99ae0454f8710f0a8b9/record.json",
+    "original_reference": "official-source/hop-v2/src/contracts/RemoteAdmin.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "publication_status": "no_matching_creation",
+    "evidence": "../复核/第五轮/hop5.json",
+    "result": "reference",
+    "assessment": "所查发布记录无该地址的创建输入，仅有仓库参考",
+    "reference": "official-source/hop-v2/src/contracts/RemoteAdmin.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Plume",
+    "chainId": 98866,
+    "address": "0xa71f2204EDDB8d84F411A0C712687FAe5002e7Fb",
+    "names": [
+      "MintRedeemHop"
+    ],
+    "record": "chains/Plume/0xa71f2204eddb8d84f411a0c712687fae5002e7fb/record.json",
+    "original_reference": "official-source/fraxtal-lz-hop/src/contracts/hop/RemoteMintRedeemHop.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "publication_status": "create_address_receipt",
+    "evidence": "../复核/第五轮/hop5.json",
+    "commit": "01ae5284efee6e47e2e8e44aa0a9e24bff3f3f47",
+    "historical_source": "versions/Hop/fraxtal-lz-hop/01ae5284ef/src/contracts/hop/RemoteMintRedeemHop.sol",
+    "build": "e68817933bbd0f5765957c081f085d7b3b75853e5ab1146a340a07024f32079b",
+    "input_matches": true,
+    "receipt_consistent": true,
+    "entry_same_as_snapshot": false,
+    "publication": "broadcast/DeployRemoteHopPlume.sol/98866/run-latest.json",
+    "argument_basis": "transactions.arguments",
+    "result": "success",
+    "assessment": "历史源码复现创建输入，附一致成功回执",
+    "reference": "versions/Hop/fraxtal-lz-hop/01ae5284ef/src/contracts/hop/RemoteMintRedeemHop.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Polygon",
+    "chainId": 137,
+    "address": "0x0000006D38568b00B457580b734e0076C62de659",
+    "names": [
+      "HopV2"
+    ],
+    "record": "chains/Polygon/0x0000006d38568b00b457580b734e0076c62de659/record.json",
+    "original_reference": "official-source/hop-v2/src/contracts/hop/RemoteHopV201.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "Hop-2.0.2",
+        "role": "subject",
+        "implementation": "0xcefa9c7fd4c9151d15019e7e3aef1eb341e22b13",
+        "path": "releases/Hop-2.0.2/chains/Polygon/0xcefa9c7fd4c9151d15019e7e3aef1eb341e22b13",
+        "creation_match": true,
+        "receipt": "pending",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "input_only",
+    "assessment": "实现创建代码匹配，缺成功回执",
+    "reference": "official-source/hop-v2/src/contracts/hop/RemoteHopV201.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Sei",
+    "chainId": 1329,
+    "address": "0x0000006D38568b00B457580b734e0076C62de659",
+    "names": [
+      "HopV2"
+    ],
+    "record": "chains/Sei/0x0000006d38568b00b457580b734e0076c62de659/record.json",
+    "original_reference": "official-source/hop-v2/src/contracts/hop/RemoteHopV201.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "Hop-2.0.2",
+        "role": "subject",
+        "implementation": "0xcefa9c7fd4c9151d15019e7e3aef1eb341e22b13",
+        "path": "releases/Hop-2.0.2/chains/Sei/0xcefa9c7fd4c9151d15019e7e3aef1eb341e22b13",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/hop-v2/src/contracts/hop/RemoteHopV201.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Sei",
+    "chainId": 1329,
+    "address": "0x3Ec3849C33291a9eF4c5dB86De593EB4A37fDe45",
+    "names": [
+      "OFT / sfrxETH"
+    ],
+    "record": "chains/Sei/0x3ec3849c33291a9ef4c5db86de593eb4a37fde45/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0xdcd2ee53fb631981aad03b5b97d01b1bae70f7b0",
+        "path": "releases/OFT-1.2.0/chains/Sei/0xdcd2ee53fb631981aad03b5b97d01b1bae70f7b0",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Sei",
+    "chainId": 1329,
+    "address": "0x43eDD7f3831b08FE70B7555ddD373C8bF65a9050",
+    "names": [
+      "OFT / frxETH"
+    ],
+    "record": "chains/Sei/0x43edd7f3831b08fe70b7555ddd373c8bf65a9050/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0xdcd2ee53fb631981aad03b5b97d01b1bae70f7b0",
+        "path": "releases/OFT-1.2.0/chains/Sei/0xdcd2ee53fb631981aad03b5b97d01b1bae70f7b0",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Sei",
+    "chainId": 1329,
+    "address": "0x5Bff88cA1442c2496f7E475E9e7786383Bc070c0",
+    "names": [
+      "OFT / sfrxUSD"
+    ],
+    "record": "chains/Sei/0x5bff88ca1442c2496f7e475e9e7786383bc070c0/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/frxUsd/SFrxUSDOFTUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0x921241205a1032a53ff1cad8800e7f3d5f8fb8e3",
+        "path": "releases/OFT-1.2.0/chains/Sei/0x921241205a1032a53ff1cad8800e7f3d5f8fb8e3",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/frxUsd/SFrxUSDOFTUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Sei",
+    "chainId": 1329,
+    "address": "0x64445f0aecC51E94aD52d8AC56b7190e764E561a",
+    "names": [
+      "OFT / WFRAX"
+    ],
+    "record": "chains/Sei/0x64445f0aecc51e94ad52d8ac56b7190e764e561a/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/WFRAXTokenOFTUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0x0b323d0459d630fa2bea59dda3236f5d6d109d98",
+        "path": "releases/OFT-1.2.0/chains/Sei/0x0b323d0459d630fa2bea59dda3236f5d6d109d98",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/WFRAXTokenOFTUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Sei",
+    "chainId": 1329,
+    "address": "0x80Eede496655FB9047dd39d9f418d5483ED600df",
+    "names": [
+      "OFT / frxUSD",
+      "frxUSD"
+    ],
+    "record": "chains/Sei/0x80eede496655fb9047dd39d9f418d5483ed600df/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/frxUsd/FrxUSDOFTUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0xb05db828c8499a0ec42778422aaea49c37c7a7b1",
+        "path": "releases/OFT-1.2.0/chains/Sei/0xb05db828c8499a0ec42778422aaea49c37c7a7b1",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/frxUsd/FrxUSDOFTUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Sei",
+    "chainId": 1329,
+    "address": "0x954286118E93df807aB6f99aE0454f8710f0a8B9",
+    "names": [
+      "RemoteAdmin"
+    ],
+    "record": "chains/Sei/0x954286118e93df807ab6f99ae0454f8710f0a8b9/record.json",
+    "original_reference": "official-source/hop-v2/src/contracts/RemoteAdmin.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "publication_status": "no_matching_creation",
+    "evidence": "../复核/第五轮/hop5.json",
+    "result": "reference",
+    "assessment": "所查发布记录无该地址的创建输入，仅有仓库参考",
+    "reference": "official-source/hop-v2/src/contracts/RemoteAdmin.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Somnia",
+    "chainId": 5031,
+    "address": "0x00000000883279097A49dB1f2af954EAd0C77E3c",
+    "names": [
+      "OFT / sfrxETH"
+    ],
+    "record": "chains/Somnia/0x00000000883279097a49db1f2af954ead0c77e3c/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0xa093cf2c332364b19bebc3531168987e115b5748",
+        "path": "releases/OFT-1.2.0/chains/Somnia/0xa093cf2c332364b19bebc3531168987e115b5748",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Somnia",
+    "chainId": 5031,
+    "address": "0x000000008c3930dCA540bB9B3A5D0ee78FcA9A4c",
+    "names": [
+      "OFT / frxETH"
+    ],
+    "record": "chains/Somnia/0x000000008c3930dca540bb9b3a5d0ee78fca9a4c/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0xa093cf2c332364b19bebc3531168987e115b5748",
+        "path": "releases/OFT-1.2.0/chains/Somnia/0xa093cf2c332364b19bebc3531168987e115b5748",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Somnia",
+    "chainId": 5031,
+    "address": "0x00000000D61733e7A393A10A5B48c311AbE8f1E5",
+    "names": [
+      "OFT / frxUSD",
+      "frxUSD"
+    ],
+    "record": "chains/Somnia/0x00000000d61733e7a393a10a5b48c311abe8f1e5/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/frxUsd/FrxUSDOFTUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0x2f029ff7e543b13389bf8b4d7f9997098b2a8326",
+        "path": "releases/OFT-1.2.0/chains/Somnia/0x2f029ff7e543b13389bf8b4d7f9997098b2a8326",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/frxUsd/FrxUSDOFTUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Somnia",
+    "chainId": 5031,
+    "address": "0x00000000E9CE0f293D1Ce552768b187eBA8a56D4",
+    "names": [
+      "OFT / WFRAX"
+    ],
+    "record": "chains/Somnia/0x00000000e9ce0f293d1ce552768b187eba8a56d4/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/WFRAXTokenOFTUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0xd39822e8ef895dce3471a0a80e162cb8548ffd41",
+        "path": "releases/OFT-1.2.0/chains/Somnia/0xd39822e8ef895dce3471a0a80e162cb8548ffd41",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/WFRAXTokenOFTUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Somnia",
+    "chainId": 5031,
+    "address": "0x00000000fD8C4B8A413A06821456801295921a71",
+    "names": [
+      "OFT / sfrxUSD"
+    ],
+    "record": "chains/Somnia/0x00000000fd8c4b8a413a06821456801295921a71/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/frxUsd/SFrxUSDOFTUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0x1714fc5aa9736b05fd68bc658a7ec3996d1d3ccd",
+        "path": "releases/OFT-1.2.0/chains/Somnia/0x1714fc5aa9736b05fd68bc658a7ec3996d1d3ccd",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/frxUsd/SFrxUSDOFTUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Somnia",
+    "chainId": 5031,
+    "address": "0x0000006D38568b00B457580b734e0076C62de659",
+    "names": [
+      "HopV2"
+    ],
+    "record": "chains/Somnia/0x0000006d38568b00b457580b734e0076c62de659/record.json",
+    "original_reference": "official-source/hop-v2/src/contracts/hop/RemoteHopV201.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "Hop-2.0.2",
+        "role": "subject",
+        "implementation": "0xcefa9c7fd4c9151d15019e7e3aef1eb341e22b13",
+        "path": "releases/Hop-2.0.2/chains/Somnia/0xcefa9c7fd4c9151d15019e7e3aef1eb341e22b13",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/hop-v2/src/contracts/hop/RemoteHopV201.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Somnia",
+    "chainId": 5031,
+    "address": "0xbfCb6F2f811a0DA4D54386458bF888B769EbFc5F",
+    "names": [
+      "RemoteAdmin"
+    ],
+    "record": "chains/Somnia/0xbfcb6f2f811a0da4d54386458bf888b769ebfc5f/record.json",
+    "original_reference": "official-source/hop-v2/src/contracts/RemoteAdmin.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "publication_status": "receipt_hash_destination_conflict",
+    "evidence": "../复核/第五轮/hop5.json",
+    "commit": "efa33327af1493e7e6debb6b42521012ffba23cf",
+    "historical_source": "versions/Hop/hop-v2/efa33327af/src/contracts/RemoteAdmin.sol",
+    "build": "b6209a07c584a9a9310605aa00a168764f391e209ad4b5887b763697013b5716",
+    "input_matches": true,
+    "receipt_consistent": false,
+    "entry_same_as_snapshot": true,
+    "publication": "broadcast/DeployRemoteHopV2Somnia.s.sol/5031/run-latest.json",
+    "argument_basis": "transactions.arguments",
+    "result": "input_only",
+    "assessment": "创建输入匹配，回执与交易不符",
+    "reference": "versions/Hop/hop-v2/efa33327af/src/contracts/RemoteAdmin.sol",
+    "qualification": "两份不同交易哈希的记录均存在回执目的地址与交易不符，均不计作一致回执。"
+  },
+  {
+    "chain": "Somnia",
+    "chainId": 5031,
+    "address": "0xE9e53734D2b67Ae263089d7a5dE1F5d97ab8cBDD",
+    "names": [
+      "MintRedeemHop"
+    ],
+    "record": "chains/Somnia/0xe9e53734d2b67ae263089d7a5de1f5d97ab8cbdd/record.json",
+    "original_reference": "official-source/fraxtal-lz-hop/src/contracts/hop/RemoteMintRedeemHop.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "publication_status": "create_address_receipt",
+    "evidence": "../复核/第五轮/hop5.json",
+    "commit": "1285a2110e746554aca41905b17fe2b9c84a83b5",
+    "historical_source": "versions/Hop/fraxtal-lz-hop/1285a2110e/src/contracts/hop/RemoteMintRedeemHop.sol",
+    "build": "7a8b87290ad8957e326ffa72441c9afcaed5f270a6028ba0c6fbdb388b686f73",
+    "input_matches": true,
+    "receipt_consistent": true,
+    "entry_same_as_snapshot": false,
+    "publication": "broadcast/DeployRemoteHopSomnia.sol/5031/run-latest.json",
+    "argument_basis": "transactions.arguments",
+    "result": "success",
+    "assessment": "历史源码复现创建输入，附一致成功回执",
+    "reference": "versions/Hop/fraxtal-lz-hop/1285a2110e/src/contracts/hop/RemoteMintRedeemHop.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Sonic",
+    "chainId": 146,
+    "address": "0x0000006D38568b00B457580b734e0076C62de659",
+    "names": [
+      "HopV2"
+    ],
+    "record": "chains/Sonic/0x0000006d38568b00b457580b734e0076c62de659/record.json",
+    "original_reference": "official-source/hop-v2/src/contracts/hop/RemoteHopV201.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "Hop-2.0.2",
+        "role": "subject",
+        "implementation": "0xcefa9c7fd4c9151d15019e7e3aef1eb341e22b13",
+        "path": "releases/Hop-2.0.2/chains/Sonic/0xcefa9c7fd4c9151d15019e7e3aef1eb341e22b13",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/hop-v2/src/contracts/hop/RemoteHopV201.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Sonic",
+    "chainId": 146,
+    "address": "0x3Ec3849C33291a9eF4c5dB86De593EB4A37fDe45",
+    "names": [
+      "OFT / sfrxETH"
+    ],
+    "record": "chains/Sonic/0x3ec3849c33291a9ef4c5db86de593eb4a37fde45/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0xe7bff72f843cc945a656e158696eb983dc1b3a66",
+        "path": "releases/OFT-1.2.0/chains/Sonic/0xe7bff72f843cc945a656e158696eb983dc1b3a66",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Sonic",
+    "chainId": 146,
+    "address": "0x43eDD7f3831b08FE70B7555ddD373C8bF65a9050",
+    "names": [
+      "OFT / frxETH"
+    ],
+    "record": "chains/Sonic/0x43edd7f3831b08fe70b7555ddd373c8bf65a9050/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0xe7bff72f843cc945a656e158696eb983dc1b3a66",
+        "path": "releases/OFT-1.2.0/chains/Sonic/0xe7bff72f843cc945a656e158696eb983dc1b3a66",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Sonic",
+    "chainId": 146,
+    "address": "0x5Bff88cA1442c2496f7E475E9e7786383Bc070c0",
+    "names": [
+      "OFT / sfrxUSD"
+    ],
+    "record": "chains/Sonic/0x5bff88ca1442c2496f7e475e9e7786383bc070c0/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/frxUsd/SFrxUSDOFTUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0xdaaf922a398bf17c335248c376c289b69dfa2095",
+        "path": "releases/OFT-1.2.0/chains/Sonic/0xdaaf922a398bf17c335248c376c289b69dfa2095",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/frxUsd/SFrxUSDOFTUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Sonic",
+    "chainId": 146,
+    "address": "0x64445f0aecC51E94aD52d8AC56b7190e764E561a",
+    "names": [
+      "OFT / WFRAX"
+    ],
+    "record": "chains/Sonic/0x64445f0aecc51e94ad52d8ac56b7190e764e561a/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/WFRAXTokenOFTUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0xe70c5fdd87c69e06acff6761928548c18e154834",
+        "path": "releases/OFT-1.2.0/chains/Sonic/0xe70c5fdd87c69e06acff6761928548c18e154834",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/WFRAXTokenOFTUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Sonic",
+    "chainId": 146,
+    "address": "0x80Eede496655FB9047dd39d9f418d5483ED600df",
+    "names": [
+      "OFT / frxUSD",
+      "frxUSD"
+    ],
+    "record": "chains/Sonic/0x80eede496655fb9047dd39d9f418d5483ed600df/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/frxUsd/FrxUSDOFTUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0x05a4a277866db17f20a118630fde7c35e0da2112",
+        "path": "releases/OFT-1.2.0/chains/Sonic/0x05a4a277866db17f20a118630fde7c35e0da2112",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/frxUsd/FrxUSDOFTUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Sonic",
+    "chainId": 146,
+    "address": "0xf6115Bb9b6A4b3660dA409cB7afF1fb773efaD0b",
+    "names": [
+      "MintRedeemHop"
+    ],
+    "record": "chains/Sonic/0xf6115bb9b6a4b3660da409cb7aff1fb773efad0b/record.json",
+    "original_reference": "official-source/fraxtal-lz-hop/src/contracts/hop/RemoteMintRedeemHop.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "publication_status": "create_address_receipt",
+    "evidence": "../复核/第五轮/hop5.json",
+    "commit": "01f0f5daf1a37dd9f8bef36c0cf686e1e78f3105",
+    "historical_source": "versions/Hop/fraxtal-lz-hop/01f0f5daf1/src/contracts/hop/RemoteMintRedeemHop.sol",
+    "build": "16913b63686ab4fcf807263798b93f53a5736120c9a13bc38cf89ec6fe9a2c53",
+    "input_matches": true,
+    "receipt_consistent": true,
+    "entry_same_as_snapshot": false,
+    "publication": "broadcast/DeployRemoteHopSonic.sol/146/run-latest.json",
+    "argument_basis": "transactions.arguments",
+    "result": "success",
+    "assessment": "历史源码复现创建输入，附一致成功回执",
+    "reference": "versions/Hop/fraxtal-lz-hop/01f0f5daf1/src/contracts/hop/RemoteMintRedeemHop.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Stable",
+    "chainId": 988,
+    "address": "0x954286118E93df807aB6f99aE0454f8710f0a8B9",
+    "names": [
+      "RemoteAdmin"
+    ],
+    "record": "chains/Stable/0x954286118e93df807ab6f99ae0454f8710f0a8b9/record.json",
+    "original_reference": "official-source/hop-v2/src/contracts/RemoteAdmin.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "publication_status": "no_matching_creation",
+    "evidence": "../复核/第五轮/hop5.json",
+    "result": "reference",
+    "assessment": "所查发布记录无该地址的创建输入，仅有仓库参考",
+    "reference": "official-source/hop-v2/src/contracts/RemoteAdmin.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Stable",
+    "chainId": 988,
+    "address": "0xA27eCe4f3108655dCE7d8aD684B780a2163928A1",
+    "names": [
+      "MintRedeemHop"
+    ],
+    "record": "chains/Stable/0xa27ece4f3108655dce7d8ad684b780a2163928a1/record.json",
+    "original_reference": "official-source/fraxtal-lz-hop/src/contracts/hop/RemoteMintRedeemHop.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "publication_status": "create_address_receipt",
+    "evidence": "../复核/第五轮/hop5.json",
+    "commit": "fb4faa7fcecd9f51b846ff6410315bf4a1e68f1b",
+    "historical_source": "versions/Hop/fraxtal-lz-hop/fb4faa7fce/src/contracts/hop/RemoteMintRedeemHop.sol",
+    "build": "05f2b3a8a23fb2b05a0a7941143a3545cafb672d29097af85cebee9f4ab9cce2",
+    "input_matches": true,
+    "receipt_consistent": true,
+    "entry_same_as_snapshot": false,
+    "publication": "broadcast/DeployRemoteHopStable.sol/988/run-latest.json",
+    "argument_basis": "transactions.arguments",
+    "result": "success",
+    "assessment": "历史源码复现创建输入，附一致成功回执",
+    "reference": "versions/Hop/fraxtal-lz-hop/fb4faa7fce/src/contracts/hop/RemoteMintRedeemHop.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Tempo",
+    "chainId": 4217,
+    "address": "0x00000000883279097A49dB1f2af954EAd0C77E3c",
+    "names": [
+      "OFT / sfrxETH"
+    ],
+    "record": "chains/Tempo/0x00000000883279097a49db1f2af954ead0c77e3c/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTUpgradeableTempo.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0xc488281cd33a177fbfd926def11fdef64e3f600a",
+        "path": "releases/OFT-1.2.0/chains/Tempo/0xc488281cd33a177fbfd926def11fdef64e3f600a",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      },
+      {
+        "release": "Tempo-2026-03",
+        "role": "subject",
+        "implementation": "0x3cf546bab0ce157794834f8fa3d9170b36e55989",
+        "path": "releases/Tempo-2026-03/chains/Tempo/0x3cf546bab0ce157794834f8fa3d9170b36e55989",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "3 月代理壳、实现创建及设置均有证据，当前版本未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTUpgradeableTempo.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Tempo",
+    "chainId": 4217,
+    "address": "0x000000008c3930dCA540bB9B3A5D0ee78FcA9A4c",
+    "names": [
+      "OFT / frxETH"
+    ],
+    "record": "chains/Tempo/0x000000008c3930dca540bb9b3a5d0ee78fca9a4c/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTUpgradeableTempo.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0xc488281cd33a177fbfd926def11fdef64e3f600a",
+        "path": "releases/OFT-1.2.0/chains/Tempo/0xc488281cd33a177fbfd926def11fdef64e3f600a",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      },
+      {
+        "release": "Tempo-2026-03",
+        "role": "subject",
+        "implementation": "0xdb0feac2227fb4cd887b0eceb8dd074802552794",
+        "path": "releases/Tempo-2026-03/chains/Tempo/0xdb0feac2227fb4cd887b0eceb8dd074802552794",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "3 月代理壳、实现创建及设置均有证据，当前版本未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTUpgradeableTempo.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Tempo",
+    "chainId": 4217,
+    "address": "0x00000000D61733e7A393A10A5B48c311AbE8f1E5",
+    "names": [
+      "OFT / frxUSD"
+    ],
+    "record": "chains/Tempo/0x00000000d61733e7a393a10a5b48c311abe8f1e5/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTMintableAdapterUpgradeableTIP20.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0xc587603aefde5c5001ff2fee5b32ef6a5549782f",
+        "path": "releases/OFT-1.2.0/chains/Tempo/0xc587603aefde5c5001ff2fee5b32ef6a5549782f",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      },
+      {
+        "release": "Tempo-2026-03",
+        "role": "subject",
+        "implementation": "0xb90035361706a8299f9ec505ffd26598ab2cbaf5",
+        "path": "releases/Tempo-2026-03/chains/Tempo/0xb90035361706a8299f9ec505ffd26598ab2cbaf5",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "3 月代理壳、实现创建及设置均有证据，当前版本未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTMintableAdapterUpgradeableTIP20.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Tempo",
+    "chainId": 4217,
+    "address": "0x00000000E9CE0f293D1Ce552768b187eBA8a56D4",
+    "names": [
+      "OFT / WFRAX"
+    ],
+    "record": "chains/Tempo/0x00000000e9ce0f293d1ce552768b187eba8a56d4/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTUpgradeableTempo.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0xc488281cd33a177fbfd926def11fdef64e3f600a",
+        "path": "releases/OFT-1.2.0/chains/Tempo/0xc488281cd33a177fbfd926def11fdef64e3f600a",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      },
+      {
+        "release": "Tempo-2026-03",
+        "role": "subject",
+        "implementation": "0xcdb811527345f3bb76e8a9bd8d4b865624504337",
+        "path": "releases/Tempo-2026-03/chains/Tempo/0xcdb811527345f3bb76e8a9bd8d4b865624504337",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "3 月代理壳、实现创建及设置均有证据，当前版本未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTUpgradeableTempo.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Tempo",
+    "chainId": 4217,
+    "address": "0x00000000fD8C4B8A413A06821456801295921a71",
+    "names": [
+      "OFT / sfrxUSD"
+    ],
+    "record": "chains/Tempo/0x00000000fd8c4b8a413a06821456801295921a71/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTUpgradeableTempo.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0xc488281cd33a177fbfd926def11fdef64e3f600a",
+        "path": "releases/OFT-1.2.0/chains/Tempo/0xc488281cd33a177fbfd926def11fdef64e3f600a",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      },
+      {
+        "release": "Tempo-2026-03",
+        "role": "subject",
+        "implementation": "0x5a2c5b3bb5f1865149bc090bd6cfe9bcdbc61f75",
+        "path": "releases/Tempo-2026-03/chains/Tempo/0x5a2c5b3bb5f1865149bc090bd6cfe9bcdbc61f75",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "3 月代理壳、实现创建及设置均有证据，当前版本未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTUpgradeableTempo.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Tempo",
+    "chainId": 4217,
+    "address": "0x0000006D38568b00B457580b734e0076C62de659",
+    "names": [
+      "HopV2"
+    ],
+    "record": "chains/Tempo/0x0000006d38568b00b457580b734e0076c62de659/record.json",
+    "original_reference": "official-source/hop-v2/src/contracts/hop/RemoteHopV201Tempo.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "Hop-2.0.2",
+        "role": "subject",
+        "implementation": "0x8c48927557f6c1d55e82f3145b730b3aebf8c058",
+        "path": "releases/Hop-2.0.2/chains/Tempo/0x8c48927557f6c1d55e82f3145b730b3aebf8c058",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/hop-v2/src/contracts/hop/RemoteHopV201Tempo.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Tempo",
+    "chainId": 4217,
+    "address": "0x05b4a311Aac6658C0FA1e0247Be898aae8a8581f",
+    "names": [
+      "RemoteAdmin"
+    ],
+    "record": "chains/Tempo/0x05b4a311aac6658c0fa1e0247be898aae8a8581f/record.json",
+    "original_reference": "official-source/hop-v2/src/contracts/RemoteAdmin.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "publication_status": "create_address_receipt",
+    "evidence": "../复核/第五轮/hop5.json",
+    "commit": "6afcfaa20976aa78bf88c8ebdd4c170f21aee97f",
+    "historical_source": "versions/Hop/hop-v2/6afcfaa209/src/contracts/RemoteAdmin.sol",
+    "build": "39340fc033e21dea67caef84ea9341d2aa6153cb0bfffc60adce13ff59618725",
+    "input_matches": true,
+    "receipt_consistent": true,
+    "entry_same_as_snapshot": true,
+    "publication": "broadcast/FixRemoteAdminTempo.s.sol/4217/run-latest.json",
+    "argument_basis": "inferred_last_3_address_words",
+    "result": "success",
+    "assessment": "历史源码复现创建输入，附一致成功回执",
+    "reference": "versions/Hop/hop-v2/6afcfaa209/src/contracts/RemoteAdmin.sol",
+    "qualification": "原记录未给出参数列表。三个地址按构造函数签名从输入末尾还原。"
+  },
+  {
+    "chain": "Tempo",
+    "chainId": 4217,
+    "address": "0x2cfcA4A7ecE48860bfb78B7BD7Bd8CC9Ef75DaA3",
+    "names": [
+      "TempoFeeInclusiveWrapper"
+    ],
+    "record": "chains/Tempo/0x2cfca4a7ece48860bfb78b7bd7bd8cc9ef75daa3/record.json",
+    "original_reference": "official-source/hop-v2/src/contracts/hop/TempoFeeInclusiveWrapper.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "result": "reference",
+    "assessment": "仓库入口可编译，未确认部署版本",
+    "reference": "official-source/hop-v2/src/contracts/hop/TempoFeeInclusiveWrapper.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Tempo",
+    "chainId": 4217,
+    "address": "0x766c2BD9C6dDc5BeE9ACd7D4C8ADD5b969952969",
+    "names": [
+      "FrxUSDPolicyAdminTempo (Proxy)"
+    ],
+    "record": "chains/Tempo/0x766c2bd9c6ddc5bee9acd7d4c8add5b969952969/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/frxUsd/FrxUSDPolicyAdminTempo.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "Tempo-2026-03",
+        "role": "subject",
+        "implementation": "0xb7e34f51ec7417e3e0afb91bd5e33657d911a8d7",
+        "path": "releases/Tempo-2026-03/chains/Tempo/0xb7e34f51ec7417e3e0afb91bd5e33657d911a8d7",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "3 月代理壳、实现创建及设置均有证据，当前版本未确认",
+    "reference": "releases/Tempo-2026-03/sources/contracts/frxUsd/FrxUSDPolicyAdminTempo.sol",
+    "qualification": "默认入口为 2026 年 3 月有创建与设置回执的历史实现。仓库快照另存，两份源码均标为 1.0.0，内容不同。未确认代理当前指向。"
+  },
+  {
+    "chain": "Tempo",
+    "chainId": 4217,
+    "address": "0xDCe111dBBc88BF5D826B4dF5105010EA77db73cB",
+    "names": [
+      "MintRedeemHop"
+    ],
+    "record": "chains/Tempo/0xdce111dbbc88bf5d826b4df5105010ea77db73cb/record.json",
+    "original_reference": "official-source/fraxtal-lz-hop/src/contracts/hop/RemoteMintRedeemHopTempo.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "publication_status": "create_address_receipt",
+    "evidence": "../复核/第五轮/hop5.json",
+    "commit": "018261ce60143116b1c7e25c037457949af9b5f1",
+    "historical_source": "versions/Hop/fraxtal-lz-hop/018261ce60/src/contracts/hop/RemoteMintRedeemHopTempo.sol",
+    "build": "6064a9f3bfccc251c68c0ae522431be34e4511de052d9fdd6c3457fd4de19262",
+    "input_matches": true,
+    "receipt_consistent": true,
+    "entry_same_as_snapshot": true,
+    "publication": "broadcast/DeployRemoteHopTempo.sol/4217/run-latest.json",
+    "argument_basis": "transactions.arguments",
+    "result": "success",
+    "assessment": "历史源码复现创建输入，附一致成功回执",
+    "reference": "versions/Hop/fraxtal-lz-hop/018261ce60/src/contracts/hop/RemoteMintRedeemHopTempo.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Unichain",
+    "chainId": 130,
+    "address": "0x0000006D38568b00B457580b734e0076C62de659",
+    "names": [
+      "HopV2"
+    ],
+    "record": "chains/Unichain/0x0000006d38568b00b457580b734e0076c62de659/record.json",
+    "original_reference": "official-source/hop-v2/src/contracts/hop/RemoteHopV201.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "Hop-2.0.2",
+        "role": "subject",
+        "implementation": "0xcefa9c7fd4c9151d15019e7e3aef1eb341e22b13",
+        "path": "releases/Hop-2.0.2/chains/Unichain/0xcefa9c7fd4c9151d15019e7e3aef1eb341e22b13",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/hop-v2/src/contracts/hop/RemoteHopV201.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Unichain",
+    "chainId": 130,
+    "address": "0x3Ec3849C33291a9eF4c5dB86De593EB4A37fDe45",
+    "names": [
+      "OFT / sfrxETH"
+    ],
+    "record": "chains/Unichain/0x3ec3849c33291a9ef4c5db86de593eb4a37fde45/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0xdaaf922a398bf17c335248c376c289b69dfa2095",
+        "path": "releases/OFT-1.2.0/chains/Unichain/0xdaaf922a398bf17c335248c376c289b69dfa2095",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Unichain",
+    "chainId": 130,
+    "address": "0x43eDD7f3831b08FE70B7555ddD373C8bF65a9050",
+    "names": [
+      "OFT / frxETH"
+    ],
+    "record": "chains/Unichain/0x43edd7f3831b08fe70b7555ddd373c8bf65a9050/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0xdaaf922a398bf17c335248c376c289b69dfa2095",
+        "path": "releases/OFT-1.2.0/chains/Unichain/0xdaaf922a398bf17c335248c376c289b69dfa2095",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Unichain",
+    "chainId": 130,
+    "address": "0x5Bff88cA1442c2496f7E475E9e7786383Bc070c0",
+    "names": [
+      "OFT / sfrxUSD"
+    ],
+    "record": "chains/Unichain/0x5bff88ca1442c2496f7e475e9e7786383bc070c0/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/frxUsd/SFrxUSDOFTUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0xe70c5fdd87c69e06acff6761928548c18e154834",
+        "path": "releases/OFT-1.2.0/chains/Unichain/0xe70c5fdd87c69e06acff6761928548c18e154834",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/frxUsd/SFrxUSDOFTUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Unichain",
+    "chainId": 130,
+    "address": "0x64445f0aecC51E94aD52d8AC56b7190e764E561a",
+    "names": [
+      "OFT / WFRAX"
+    ],
+    "record": "chains/Unichain/0x64445f0aecc51e94ad52d8ac56b7190e764e561a/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/WFRAXTokenOFTUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0x795c6c74506ef5889cbdebc3b04b1fbea0551644",
+        "path": "releases/OFT-1.2.0/chains/Unichain/0x795c6c74506ef5889cbdebc3b04b1fbea0551644",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/WFRAXTokenOFTUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Unichain",
+    "chainId": 130,
+    "address": "0x80Eede496655FB9047dd39d9f418d5483ED600df",
+    "names": [
+      "OFT / frxUSD",
+      "frxUSD"
+    ],
+    "record": "chains/Unichain/0x80eede496655fb9047dd39d9f418d5483ed600df/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/frxUsd/FrxUSDOFTUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0xe7bff72f843cc945a656e158696eb983dc1b3a66",
+        "path": "releases/OFT-1.2.0/chains/Unichain/0xe7bff72f843cc945a656e158696eb983dc1b3a66",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/frxUsd/FrxUSDOFTUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Unichain",
+    "chainId": 130,
+    "address": "0x954286118E93df807aB6f99aE0454f8710f0a8B9",
+    "names": [
+      "RemoteAdmin"
+    ],
+    "record": "chains/Unichain/0x954286118e93df807ab6f99ae0454f8710f0a8b9/record.json",
+    "original_reference": "official-source/hop-v2/src/contracts/RemoteAdmin.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "publication_status": "no_matching_creation",
+    "evidence": "../复核/第五轮/hop5.json",
+    "result": "reference",
+    "assessment": "所查发布记录无该地址的创建输入，仅有仓库参考",
+    "reference": "official-source/hop-v2/src/contracts/RemoteAdmin.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Unichain",
+    "chainId": 130,
+    "address": "0x983aF86c94Fe3963989c22CeeEb6eA8Eac32D263",
+    "names": [
+      "MintRedeemHop"
+    ],
+    "record": "chains/Unichain/0x983af86c94fe3963989c22ceeeb6ea8eac32d263/record.json",
+    "original_reference": "official-source/fraxtal-lz-hop/src/contracts/hop/RemoteMintRedeemHop.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "publication_status": "create_address_receipt",
+    "evidence": "../复核/第五轮/hop5.json",
+    "commit": "6a446c0d4be5e0afdc123606d3e9f02084ae500a",
+    "historical_source": "versions/Hop/fraxtal-lz-hop/6a446c0d4b/src/contracts/hop/RemoteMintRedeemHop.sol",
+    "build": "3025aa78984f250a5a3add494d35856edd66190a72e0de217b2d923bbb511d11",
+    "input_matches": true,
+    "receipt_consistent": true,
+    "entry_same_as_snapshot": false,
+    "publication": "broadcast/DeployRemoteHopUnichain.sol/130/run-latest.json",
+    "argument_basis": "transactions.arguments",
+    "result": "success",
+    "assessment": "历史源码复现创建输入，附一致成功回执",
+    "reference": "versions/Hop/fraxtal-lz-hop/6a446c0d4b/src/contracts/hop/RemoteMintRedeemHop.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Worldchain",
+    "chainId": 480,
+    "address": "0x0000006D38568b00B457580b734e0076C62de659",
+    "names": [
+      "HopV2"
+    ],
+    "record": "chains/Worldchain/0x0000006d38568b00b457580b734e0076c62de659/record.json",
+    "original_reference": "official-source/hop-v2/src/contracts/hop/RemoteHopV201.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "Hop-2.0.2",
+        "role": "subject",
+        "implementation": "0xcefa9c7fd4c9151d15019e7e3aef1eb341e22b13",
+        "path": "releases/Hop-2.0.2/chains/Worldchain/0xcefa9c7fd4c9151d15019e7e3aef1eb341e22b13",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/hop-v2/src/contracts/hop/RemoteHopV201.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Worldchain",
+    "chainId": 480,
+    "address": "0x111ddab65Af5fF96b674400246699ED40F550De1",
+    "names": [
+      "MintRedeemHop"
+    ],
+    "record": "chains/Worldchain/0x111ddab65af5ff96b674400246699ed40f550de1/record.json",
+    "original_reference": "official-source/fraxtal-lz-hop/src/contracts/hop/RemoteMintRedeemHop.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "publication_status": "create_address_receipt",
+    "evidence": "../复核/第五轮/hop5.json",
+    "commit": "28d10beb295514851c48db68dc6c1d0a0094e6a6",
+    "historical_source": "versions/Hop/fraxtal-lz-hop/28d10beb29/src/contracts/hop/RemoteMintRedeemHop.sol",
+    "build": "3025aa78984f250a5a3add494d35856edd66190a72e0de217b2d923bbb511d11",
+    "input_matches": true,
+    "receipt_consistent": true,
+    "entry_same_as_snapshot": false,
+    "publication": "broadcast/DeployRemoteHopWorldchain.sol/480/run-latest.json",
+    "argument_basis": "transactions.arguments",
+    "result": "success",
+    "assessment": "历史源码复现创建输入，附一致成功回执",
+    "reference": "versions/Hop/fraxtal-lz-hop/28d10beb29/src/contracts/hop/RemoteMintRedeemHop.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Worldchain",
+    "chainId": 480,
+    "address": "0x3Ec3849C33291a9eF4c5dB86De593EB4A37fDe45",
+    "names": [
+      "OFT / sfrxETH"
+    ],
+    "record": "chains/Worldchain/0x3ec3849c33291a9ef4c5db86de593eb4a37fde45/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0xdaaf922a398bf17c335248c376c289b69dfa2095",
+        "path": "releases/OFT-1.2.0/chains/Worldchain/0xdaaf922a398bf17c335248c376c289b69dfa2095",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Worldchain",
+    "chainId": 480,
+    "address": "0x43eDD7f3831b08FE70B7555ddD373C8bF65a9050",
+    "names": [
+      "OFT / frxETH"
+    ],
+    "record": "chains/Worldchain/0x43edd7f3831b08fe70b7555ddd373c8bf65a9050/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0xdaaf922a398bf17c335248c376c289b69dfa2095",
+        "path": "releases/OFT-1.2.0/chains/Worldchain/0xdaaf922a398bf17c335248c376c289b69dfa2095",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Worldchain",
+    "chainId": 480,
+    "address": "0x5Bff88cA1442c2496f7E475E9e7786383Bc070c0",
+    "names": [
+      "OFT / sfrxUSD"
+    ],
+    "record": "chains/Worldchain/0x5bff88ca1442c2496f7e475e9e7786383bc070c0/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/frxUsd/SFrxUSDOFTUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0xe70c5fdd87c69e06acff6761928548c18e154834",
+        "path": "releases/OFT-1.2.0/chains/Worldchain/0xe70c5fdd87c69e06acff6761928548c18e154834",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/frxUsd/SFrxUSDOFTUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Worldchain",
+    "chainId": 480,
+    "address": "0x64445f0aecC51E94aD52d8AC56b7190e764E561a",
+    "names": [
+      "OFT / WFRAX"
+    ],
+    "record": "chains/Worldchain/0x64445f0aecc51e94ad52d8ac56b7190e764e561a/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/WFRAXTokenOFTUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0x795c6c74506ef5889cbdebc3b04b1fbea0551644",
+        "path": "releases/OFT-1.2.0/chains/Worldchain/0x795c6c74506ef5889cbdebc3b04b1fbea0551644",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/WFRAXTokenOFTUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Worldchain",
+    "chainId": 480,
+    "address": "0x80Eede496655FB9047dd39d9f418d5483ED600df",
+    "names": [
+      "OFT / frxUSD",
+      "frxUSD"
+    ],
+    "record": "chains/Worldchain/0x80eede496655fb9047dd39d9f418d5483ed600df/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/frxUsd/FrxUSDOFTUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0xe7bff72f843cc945a656e158696eb983dc1b3a66",
+        "path": "releases/OFT-1.2.0/chains/Worldchain/0xe7bff72f843cc945a656e158696eb983dc1b3a66",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/frxUsd/FrxUSDOFTUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "Worldchain",
+    "chainId": 480,
+    "address": "0x954286118E93df807aB6f99aE0454f8710f0a8B9",
+    "names": [
+      "RemoteAdmin"
+    ],
+    "record": "chains/Worldchain/0x954286118e93df807ab6f99ae0454f8710f0a8b9/record.json",
+    "original_reference": "official-source/hop-v2/src/contracts/RemoteAdmin.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "publication_status": "no_matching_creation",
+    "evidence": "../复核/第五轮/hop5.json",
+    "result": "reference",
+    "assessment": "所查发布记录无该地址的创建输入，仅有仓库参考",
+    "reference": "official-source/hop-v2/src/contracts/RemoteAdmin.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "X-Layer",
+    "chainId": 196,
+    "address": "0x0000006D38568b00B457580b734e0076C62de659",
+    "names": [
+      "HopV2"
+    ],
+    "record": "chains/X-Layer/0x0000006d38568b00b457580b734e0076c62de659/record.json",
+    "original_reference": "official-source/hop-v2/src/contracts/hop/RemoteHopV201.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "Hop-2.0.2",
+        "role": "subject",
+        "implementation": "0xcefa9c7fd4c9151d15019e7e3aef1eb341e22b13",
+        "path": "releases/Hop-2.0.2/chains/X-Layer/0xcefa9c7fd4c9151d15019e7e3aef1eb341e22b13",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/hop-v2/src/contracts/hop/RemoteHopV201.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "X-Layer",
+    "chainId": 196,
+    "address": "0x3Ec3849C33291a9eF4c5dB86De593EB4A37fDe45",
+    "names": [
+      "OFT / sfrxETH"
+    ],
+    "record": "chains/X-Layer/0x3ec3849c33291a9ef4c5db86de593eb4a37fde45/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0x05a4a277866db17f20a118630fde7c35e0da2112",
+        "path": "releases/OFT-1.2.0/chains/X-Layer/0x05a4a277866db17f20a118630fde7c35e0da2112",
+        "creation_match": true,
+        "receipt": "missing",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "input_only",
+    "assessment": "实现创建代码匹配，缺成功回执",
+    "reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "X-Layer",
+    "chainId": 196,
+    "address": "0x43eDD7f3831b08FE70B7555ddD373C8bF65a9050",
+    "names": [
+      "OFT / frxETH"
+    ],
+    "record": "chains/X-Layer/0x43edd7f3831b08fe70b7555ddd373c8bf65a9050/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0x05a4a277866db17f20a118630fde7c35e0da2112",
+        "path": "releases/OFT-1.2.0/chains/X-Layer/0x05a4a277866db17f20a118630fde7c35e0da2112",
+        "creation_match": true,
+        "receipt": "missing",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "input_only",
+    "assessment": "实现创建代码匹配，缺成功回执",
+    "reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "X-Layer",
+    "chainId": 196,
+    "address": "0x45c6852A5188Ce1905567EA83454329bd4982007",
+    "names": [
+      "MintRedeemHop"
+    ],
+    "record": "chains/X-Layer/0x45c6852a5188ce1905567ea83454329bd4982007/record.json",
+    "original_reference": "official-source/fraxtal-lz-hop/src/contracts/hop/RemoteMintRedeemHop.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "publication_status": "create_address_receipt",
+    "evidence": "../复核/第五轮/hop5.json",
+    "commit": "f9ad43dd5aa4bce58f2928876ef6a4917b79b335",
+    "historical_source": "versions/Hop/fraxtal-lz-hop/f9ad43dd5a/src/contracts/hop/RemoteMintRedeemHop.sol",
+    "build": "16913b63686ab4fcf807263798b93f53a5736120c9a13bc38cf89ec6fe9a2c53",
+    "input_matches": true,
+    "receipt_consistent": true,
+    "entry_same_as_snapshot": false,
+    "publication": "broadcast/DeployRemoteHopXlayer.sol/196/run-latest.json",
+    "argument_basis": "transactions.arguments",
+    "result": "success",
+    "assessment": "历史源码复现创建输入，附一致成功回执",
+    "reference": "versions/Hop/fraxtal-lz-hop/f9ad43dd5a/src/contracts/hop/RemoteMintRedeemHop.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "X-Layer",
+    "chainId": 196,
+    "address": "0x5Bff88cA1442c2496f7E475E9e7786383Bc070c0",
+    "names": [
+      "OFT / sfrxUSD"
+    ],
+    "record": "chains/X-Layer/0x5bff88ca1442c2496f7e475e9e7786383bc070c0/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/frxUsd/SFrxUSDOFTUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0xe7bff72f843cc945a656e158696eb983dc1b3a66",
+        "path": "releases/OFT-1.2.0/chains/X-Layer/0xe7bff72f843cc945a656e158696eb983dc1b3a66",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/frxUsd/SFrxUSDOFTUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "X-Layer",
+    "chainId": 196,
+    "address": "0x64445f0aecC51E94aD52d8AC56b7190e764E561a",
+    "names": [
+      "OFT / WFRAX"
+    ],
+    "record": "chains/X-Layer/0x64445f0aecc51e94ad52d8ac56b7190e764e561a/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/WFRAXTokenOFTUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0xdaaf922a398bf17c335248c376c289b69dfa2095",
+        "path": "releases/OFT-1.2.0/chains/X-Layer/0xdaaf922a398bf17c335248c376c289b69dfa2095",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/WFRAXTokenOFTUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "X-Layer",
+    "chainId": 196,
+    "address": "0x80Eede496655FB9047dd39d9f418d5483ED600df",
+    "names": [
+      "OFT / frxUSD",
+      "frxUSD"
+    ],
+    "record": "chains/X-Layer/0x80eede496655fb9047dd39d9f418d5483ed600df/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/frxUsd/FrxUSDOFTUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0x7d412dfc7eef6b04d0af258830b203f05598a5a8",
+        "path": "releases/OFT-1.2.0/chains/X-Layer/0x7d412dfc7eef6b04d0af258830b203f05598a5a8",
+        "creation_match": true,
+        "receipt": "success",
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "success",
+    "assessment": "实现创建代码匹配，有成功回执，当前指向未确认",
+    "reference": "official-source/frax-oft-upgradeable/contracts/frxUsd/FrxUSDOFTUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "X-Layer",
+    "chainId": 196,
+    "address": "0x954286118E93df807aB6f99aE0454f8710f0a8B9",
+    "names": [
+      "RemoteAdmin"
+    ],
+    "record": "chains/X-Layer/0x954286118e93df807ab6f99ae0454f8710f0a8b9/record.json",
+    "original_reference": "official-source/hop-v2/src/contracts/RemoteAdmin.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "publication_status": "no_matching_creation",
+    "evidence": "../复核/第五轮/hop5.json",
+    "result": "reference",
+    "assessment": "所查发布记录无该地址的创建输入，仅有仓库参考",
+    "reference": "official-source/hop-v2/src/contracts/RemoteAdmin.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "zkSync",
+    "chainId": 324,
+    "address": "0x000000000E0E120FCAc7b4d98e9E35E1DE6fdadb",
+    "names": [
+      "RemoteAdmin"
+    ],
+    "record": "chains/zkSync/0x000000000e0e120fcac7b4d98e9e35e1de6fdadb/record.json",
+    "original_reference": "official-source/hop-v2/src/contracts/RemoteAdmin.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "publication_status": "zksync_factory_dep_receipt",
+    "evidence": "../复核/第五轮/hop5.json",
+    "commit": "8e943fb33e16d24d469a43d8ae946d5d13e3740a",
+    "historical_source": "versions/Hop/hop-v2/8e943fb33e/src/contracts/RemoteAdmin.sol",
+    "build": null,
+    "input_matches": null,
+    "receipt_consistent": null,
+    "entry_same_as_snapshot": true,
+    "publication": "broadcast/DeployRemoteHopV2ZkSync.s.sol/324/run-latest.json",
+    "argument_basis": "additionalContracts.initCode",
+    "result": "native_uncompiled",
+    "assessment": "有 zkSync 原生字节码与回执，历史源码未复编匹配",
+    "reference": "official-source/hop-v2/src/contracts/RemoteAdmin.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "zkSync",
+    "chainId": 324,
+    "address": "0x0000006D38568b00B457580b734e0076C62de659",
+    "names": [
+      "HopV2"
+    ],
+    "record": "chains/zkSync/0x0000006d38568b00b457580b734e0076c62de659/record.json",
+    "original_reference": "official-source/hop-v2/src/contracts/hop/RemoteHopV201.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "Hop-2.0.2",
+        "role": "subject",
+        "implementation": "0xcefa9c7fd4c9151d15019e7e3aef1eb341e22b13",
+        "path": "releases/Hop-2.0.2/chains/zkSync/0xcefa9c7fd4c9151d15019e7e3aef1eb341e22b13",
+        "creation_match": false,
+        "receipt": null,
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "published_only",
+    "assessment": "仅发布地址及源码参考，缺创建记录",
+    "reference": "official-source/hop-v2/src/contracts/hop/RemoteHopV201.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "zkSync",
+    "chainId": 324,
+    "address": "0x9F87fbb47C33Cd0614E43500b9511018116F79eE",
+    "names": [
+      "OFT / sfrxUSD"
+    ],
+    "record": "chains/zkSync/0x9f87fbb47c33cd0614e43500b9511018116f79ee/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/frxUsd/SFrxUSDOFTUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0xd2c8d8925d165b16eb27c7585a89fd977908d8ae",
+        "path": "releases/OFT-1.2.0/chains/zkSync/0xd2c8d8925d165b16eb27c7585a89fd977908d8ae",
+        "creation_match": false,
+        "receipt": null,
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "published_only",
+    "assessment": "仅发布地址及源码参考，缺创建记录",
+    "reference": "official-source/frax-oft-upgradeable/contracts/frxUsd/SFrxUSDOFTUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "zkSync",
+    "chainId": 324,
+    "address": "0xa05e9f9b97c963b5651ed6a50fae46625a8c400b",
+    "names": [
+      "MintRedeemHop"
+    ],
+    "record": "chains/zkSync/0xa05e9f9b97c963b5651ed6a50fae46625a8c400b/record.json",
+    "original_reference": "official-source/fraxtal-lz-hop/src/contracts/hop/RemoteMintRedeemHop.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "publication_status": "zksync_factory_dep_receipt",
+    "evidence": "../复核/第五轮/hop5.json",
+    "commit": "c328b013cdd4c55e54e5c92c8b7d8937870182df",
+    "historical_source": "versions/Hop/fraxtal-lz-hop/c328b013cd/src/contracts/hop/RemoteMintRedeemHop.sol",
+    "build": null,
+    "input_matches": null,
+    "receipt_consistent": null,
+    "entry_same_as_snapshot": false,
+    "publication": "broadcast/DeployRemoteHopZkSync.sol/324/run-latest.json",
+    "argument_basis": "additionalContracts.initCode",
+    "result": "native_uncompiled",
+    "assessment": "有 zkSync 原生字节码与回执，历史源码未复编匹配",
+    "reference": "official-source/fraxtal-lz-hop/src/contracts/hop/RemoteMintRedeemHop.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "zkSync",
+    "chainId": 324,
+    "address": "0xAf01aE13Fb67AD2bb2D76f29A83961069a5F245F",
+    "names": [
+      "OFT / WFRAX"
+    ],
+    "record": "chains/zkSync/0xaf01ae13fb67ad2bb2d76f29a83961069a5f245f/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/WFRAXTokenOFTUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0x34f1696b5c68db6531d7c5b2ed2433486a1f2c1c",
+        "path": "releases/OFT-1.2.0/chains/zkSync/0x34f1696b5c68db6531d7c5b2ed2433486a1f2c1c",
+        "creation_match": false,
+        "receipt": null,
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "published_only",
+    "assessment": "仅发布地址及源码参考，缺创建记录",
+    "reference": "official-source/frax-oft-upgradeable/contracts/WFRAXTokenOFTUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "zkSync",
+    "chainId": 324,
+    "address": "0xc7Ab797019156b543B7a3fBF5A99ECDab9eb4440",
+    "names": [
+      "OFT / frxETH"
+    ],
+    "record": "chains/zkSync/0xc7ab797019156b543b7a3fbf5a99ecdab9eb4440/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0x10b7592d40ffe6a6fae289e51889fa1098b019f9",
+        "path": "releases/OFT-1.2.0/chains/zkSync/0x10b7592d40ffe6a6fae289e51889fa1098b019f9",
+        "creation_match": false,
+        "receipt": null,
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "published_only",
+    "assessment": "仅发布地址及源码参考，缺创建记录",
+    "reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "zkSync",
+    "chainId": 324,
+    "address": "0xEa77c590Bb36c43ef7139cE649cFBCFD6163170d",
+    "names": [
+      "OFT / frxUSD",
+      "frxUSD"
+    ],
+    "record": "chains/zkSync/0xea77c590bb36c43ef7139ce649cfbcfd6163170d/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/frxUsd/FrxUSDOFTUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0x1231bca48c801da6ed8cc417f3a6e97b5a2dd380",
+        "path": "releases/OFT-1.2.0/chains/zkSync/0x1231bca48c801da6ed8cc417f3a6e97b5a2dd380",
+        "creation_match": false,
+        "receipt": null,
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "published_only",
+    "assessment": "仅发布地址及源码参考，缺创建记录",
+    "reference": "official-source/frax-oft-upgradeable/contracts/frxUsd/FrxUSDOFTUpgradeable.sol",
+    "qualification": ""
+  },
+  {
+    "chain": "zkSync",
+    "chainId": 324,
+    "address": "0xFD78FD3667DeF2F1097Ed221ec503AE477155394",
+    "names": [
+      "OFT / sfrxETH"
+    ],
+    "record": "chains/zkSync/0xfd78fd3667def2f1097ed221ec503ae477155394/record.json",
+    "original_reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTUpgradeable.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "releaseEvidence": [
+      {
+        "release": "OFT-1.2.0",
+        "role": "subject",
+        "implementation": "0x10b7592d40ffe6a6fae289e51889fa1098b019f9",
+        "path": "releases/OFT-1.2.0/chains/zkSync/0x10b7592d40ffe6a6fae289e51889fa1098b019f9",
+        "creation_match": false,
+        "receipt": null,
+        "current_pointer_verified": false
+      }
+    ],
+    "result": "published_only",
+    "assessment": "仅发布地址及源码参考，缺创建记录",
+    "reference": "official-source/frax-oft-upgradeable/contracts/FraxOFTUpgradeable.sol",
+    "qualification": ""
+  }
+]

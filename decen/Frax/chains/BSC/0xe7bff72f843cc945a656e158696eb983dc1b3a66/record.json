@@ -1,0 +1,28 @@
+{
+  "chain": "BSC",
+  "chainId": 56,
+  "address": "0xE7bFf72F843CC945a656e158696eb983dc1b3A66",
+  "names": [
+    "Implementation / OFT / frxUSD"
+  ],
+  "references": [],
+  "role": "implementation",
+  "implementationFor": [
+    "0x80Eede496655FB9047dd39d9f418d5483ED600df"
+  ],
+  "path": "chains/BSC/0xe7bff72f843cc945a656e158696eb983dc1b3a66",
+  "files": 0,
+  "referenceSource": "official-source/frax-oft-upgradeable/contracts/frxUsd/FrxUSDOFTUpgradeable.sol",
+  "status": "official_reference",
+  "releaseEvidence": [
+    {
+      "release": "OFT-1.2.0",
+      "role": "implementation",
+      "implementation": "0xe7bff72f843cc945a656e158696eb983dc1b3a66",
+      "path": "releases/OFT-1.2.0/chains/BSC/0xe7bff72f843cc945a656e158696eb983dc1b3a66",
+      "creation_match": true,
+      "receipt": "success",
+      "current_pointer_verified": false
+    }
+  ]
+}

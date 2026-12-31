@@ -1,0 +1,21 @@
+{
+  "chain": "Robinhood",
+  "chainId": 4663,
+  "address": "0xa4dCb15E851cC4F14498cc9B0158c317672Df7b5",
+  "names": [
+    "Implementation / OFT / sfrxUSD"
+  ],
+  "references": [],
+  "role": "implementation",
+  "implementationFor": [
+    "0x00000000fD8C4B8A413A06821456801295921a71"
+  ],
+  "path": "chains/Robinhood/0xa4dcb15e851cc4f14498cc9b0158c317672df7b5",
+  "files": 62,
+  "provider": "Sourcify",
+  "contract": "SFrxUSDOFTUpgradeable",
+  "proxy": false,
+  "match": "match",
+  "runtimeMatch": "match",
+  "status": "address_source"
+}

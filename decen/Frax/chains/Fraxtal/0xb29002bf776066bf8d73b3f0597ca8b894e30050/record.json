@@ -1,0 +1,35 @@
+{
+  "chain": "Fraxtal",
+  "chainId": 252,
+  "address": "0xb29002BF776066BF8d73B3F0597cA8B894E30050",
+  "names": [
+    "frxusd / FXB 2029 Auction"
+  ],
+  "references": [
+    "frxusd_addresses.mdx#L78"
+  ],
+  "role": "documented",
+  "path": "chains/Fraxtal/0xb29002bf776066bf8d73b3f0597ca8b894e30050",
+  "files": 0,
+  "referenceSource": "official-source/frax-bonds/src/contracts/SlippageAuction.sol",
+  "note": "只有类型参考，未找到地址相符的发布记录。",
+  "status": "official_reference",
+  "versionEvidence": {
+    "chain": "Fraxtal",
+    "chainId": 252,
+    "address": "0xb29002BF776066BF8d73B3F0597cA8B894E30050",
+    "names": [
+      "frxusd / FXB 2029 Auction"
+    ],
+    "record": "chains/Fraxtal/0xb29002bf776066bf8d73b3f0597ca8b894e30050/record.json",
+    "original_reference": "official-source/frax-bonds/src/contracts/SlippageAuction.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "classification": "reference_type_only_no_address_match_in_checked_release_files",
+    "evidence": "versions/Fraxtal/addresses.json",
+    "result": "reference",
+    "assessment": "只有类型参考，未找到地址相符的发布记录",
+    "reference": "official-source/frax-bonds/src/contracts/SlippageAuction.sol",
+    "qualification": ""
+  }
+}

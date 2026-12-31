@@ -1,0 +1,30 @@
+{
+  "chain": "Ethereum",
+  "chainId": 1,
+  "address": "0xcf62F905562626CfcDD2261162a51fd02Fc9c5b6",
+  "names": [
+    "frxusd / sfrxUSD",
+    "sfrxUSD"
+  ],
+  "references": [
+    "frxusd_addresses.mdx#L21",
+    "frax-tokens.mdx#L20"
+  ],
+  "role": "documented",
+  "path": "chains/Ethereum/0xcf62f905562626cfcdd2261162a51fd02fc9c5b6",
+  "files": 12,
+  "provider": "Sourcify",
+  "contract": "TransparentUpgradeableProxy",
+  "proxy": true,
+  "match": "match",
+  "runtimeMatch": "match",
+  "implementations": [
+    {
+      "address": "0xAad4A1D92053a62cE7a787641d8b4E5883e96700",
+      "basis": "Sourcify",
+      "files": 50,
+      "path": "chains/Ethereum/0xaad4a1d92053a62ce7a787641d8b4e5883e96700"
+    }
+  ],
+  "status": "proxy_and_implementation"
+}

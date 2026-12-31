@@ -1,0 +1,20 @@
+{
+  "chain": "Base",
+  "chainId": 8453,
+  "address": "0x07dB789aD17573e5169eDEfe14df91CC305715AA",
+  "names": [
+    "RemoteAdmin"
+  ],
+  "references": [
+    "crosschain_addresses.mdx#L163"
+  ],
+  "role": "documented",
+  "path": "chains/Base/0x07db789ad17573e5169edefe14df91cc305715aa",
+  "files": 2,
+  "provider": "Sourcify",
+  "contract": "RemoteAdmin",
+  "proxy": false,
+  "match": "match",
+  "runtimeMatch": "match",
+  "status": "address_source"
+}

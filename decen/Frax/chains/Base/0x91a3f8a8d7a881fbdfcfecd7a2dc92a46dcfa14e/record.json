@@ -1,0 +1,29 @@
+{
+  "chain": "Base",
+  "chainId": 8453,
+  "address": "0x91A3f8a8d7a881fBDfcfEcd7A2Dc92a46DCfa14e",
+  "names": [
+    "OFT / sfrxUSD"
+  ],
+  "references": [
+    "crosschain_addresses.mdx#L49"
+  ],
+  "role": "documented",
+  "path": "chains/Base/0x91a3f8a8d7a881fbdfcfecd7a2dc92a46dcfa14e",
+  "files": 9,
+  "provider": "Sourcify",
+  "contract": "TransparentUpgradeableProxy",
+  "proxy": true,
+  "match": "exact_match",
+  "runtimeMatch": "exact_match",
+  "implementations": [
+    {
+      "address": "0xE7bFf72F843CC945a656e158696eb983dc1b3A66",
+      "basis": "Sourcify",
+      "files": 62,
+      "path": "chains/Base/0xe7bff72f843cc945a656e158696eb983dc1b3a66"
+    }
+  ],
+  "status": "proxy_and_implementation",
+  "published_source_files": 17
+}

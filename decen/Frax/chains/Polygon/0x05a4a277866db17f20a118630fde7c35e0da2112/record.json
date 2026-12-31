@@ -1,0 +1,21 @@
+{
+  "chain": "Polygon",
+  "chainId": 137,
+  "address": "0x05a4a277866db17f20A118630FdE7C35e0da2112",
+  "names": [
+    "Implementation / OFT / frxUSD"
+  ],
+  "references": [],
+  "role": "implementation",
+  "implementationFor": [
+    "0x80Eede496655FB9047dd39d9f418d5483ED600df"
+  ],
+  "path": "chains/Polygon/0x05a4a277866db17f20a118630fde7c35e0da2112",
+  "files": 67,
+  "provider": "Sourcify",
+  "contract": "FrxUSDOFTUpgradeable",
+  "proxy": false,
+  "match": "match",
+  "runtimeMatch": "match",
+  "status": "address_source"
+}

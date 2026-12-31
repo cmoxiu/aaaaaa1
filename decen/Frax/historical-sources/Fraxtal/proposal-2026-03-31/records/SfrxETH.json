@@ -1,0 +1,116 @@
+{
+  "key": "252-0xfc00000000000000000000000000000000000005",
+  "chain_id": 252,
+  "proxy": "0xfc00000000000000000000000000000000000005",
+  "name": "sfrxETH",
+  "entry": "source-a9c2cdd/src/contracts/fraxtal/sfrxETH/SfrxETH.sol",
+  "contract": "SfrxETH",
+  "source_ref": "a9c2cdd0d91e62f1c89ef00e3302f1ce2847714d",
+  "published_in": "417220262e5ee62c93f424d6c41d9eb25f76ecdf",
+  "source_declared_version": "1.0.0",
+  "prior_record": "04-05-Frax/chains/Fraxtal/0xfc00000000000000000000000000000000000005/record.json",
+  "prior_archive_implementation": null,
+  "round_5_assessment": "有历史代理壳和仓库参考，未确认实现地址",
+  "proposal": {
+    "index": 5,
+    "chain_id": 252,
+    "created_at_utc": "2026-03-31T21:10:01+00:00",
+    "proxy": "0xfc00000000000000000000000000000000000005",
+    "implementation_proposed": "0x4818aab499ec0f5d816968899bf69ecd5c39f354",
+    "original": {
+      "data": "0x9623609d000000000000000000000000fc000000000000000000000000000000000000050000000000000000000000004818aab499ec0f5d816968899bf69ecd5c39f3540000000000000000000000000000000000000000000000000000000000000060000000000000000000000000000000000000000000000000000000000000000418160ddd00000000000000000000000000000000000000000000000000000000",
+      "operation": 0,
+      "to": "0xfC0000000000000000000000000000000000000a",
+      "value": "0"
+    }
+  },
+  "earlier_2025_proposal_only": {
+    "index": 5,
+    "chain_id": 252,
+    "created_at_utc": "2025-12-02T19:13:27+00:00",
+    "proxy": "0xfc00000000000000000000000000000000000005",
+    "implementation_proposed": "0xd3e09b109c90d98c0afc09ff961f299b2bffb9fe",
+    "original": {
+      "data": "0x9623609d000000000000000000000000fc00000000000000000000000000000000000005000000000000000000000000d3e09b109c90d98c0afc09ff961f299b2bffb9fe0000000000000000000000000000000000000000000000000000000000000060000000000000000000000000000000000000000000000000000000000000000418160ddd00000000000000000000000000000000000000000000000000000000",
+      "operation": 0,
+      "to": "0xfC0000000000000000000000000000000000000a",
+      "value": "0"
+    }
+  },
+  "script_lines": [
+    14,
+    23,
+    51,
+    108,
+    112
+  ],
+  "transaction_index": 5,
+  "transaction_fields": {
+    "hash": "0x33a3db0da26c547666d2fcbe608278fe8a7211baeab1d27201145a91e562404b",
+    "transactionType": "CREATE",
+    "contractName": "SfrxETH",
+    "contractAddress": "0x4818aab499ec0f5d816968899bf69ecd5c39f354",
+    "function": null,
+    "arguments": null,
+    "additionalContracts": [],
+    "isFixedGasLimit": false
+  },
+  "transaction_without_input": {
+    "from": "0x54f9b12743a7deec0ea48721683cbebedc6e17bc",
+    "gas": "0x1ea333",
+    "value": "0x0",
+    "nonce": "0x21",
+    "chainId": "0xfc"
+  },
+  "creation_input": {
+    "path": "creation-inputs/a21c2d79e6035fba30c556d170817d08327d658ff3d2c049119b85688468bc13.bin",
+    "sha256": "a21c2d79e6035fba30c556d170817d08327d658ff3d2c049119b85688468bc13",
+    "bytes": 7693,
+    "constructor_arguments": [],
+    "constructor_abi_suffix": "0x",
+    "original_arguments_field": null
+  },
+  "earlier_run": {
+    "index": 5,
+    "contract_address": "0xbb2180ebd78ce97360503434ed37fcf4a1df61c3",
+    "transaction_hash": null,
+    "receipt_count": 0,
+    "identical_input": true
+  },
+  "computed_create_address": "0x4818aab499ec0f5d816968899bf69ecd5c39f354",
+  "receipt_by_transaction_hash": {
+    "index": 2,
+    "fields": {
+      "transactionHash": "0x33a3db0da26c547666d2fcbe608278fe8a7211baeab1d27201145a91e562404b",
+      "transactionIndex": "0x3",
+      "contractAddress": "0xc43b147bf863779693cd5d92afd5c143c79e91e8",
+      "status": "0x1",
+      "blockHash": "0xf756f1e67d240671f584279d38d8e044df141179a86b7d599df83a36be5ac943",
+      "blockNumber": "0x2082d72",
+      "from": "0x54f9b12743a7deec0ea48721683cbebedc6e17bc",
+      "to": null,
+      "gasUsed": "0x1790eb",
+      "type": "0x2"
+    }
+  },
+  "receipt_by_contract_address": {
+    "index": 5,
+    "fields": {
+      "transactionHash": "0xd2fa07ffeaf77c15efd6b062aad2a6f04b30b05c915987f992784af4c69c79d0",
+      "transactionIndex": "0x6",
+      "contractAddress": "0x4818aab499ec0f5d816968899bf69ecd5c39f354",
+      "status": "0x1",
+      "blockHash": "0xf756f1e67d240671f584279d38d8e044df141179a86b7d599df83a36be5ac943",
+      "blockNumber": "0x2082d72",
+      "from": "0x54f9b12743a7deec0ea48721683cbebedc6e17bc",
+      "to": null,
+      "gasUsed": "0x17913b",
+      "type": "0x2"
+    }
+  },
+  "receipt_hash_and_address_same_record": false,
+  "classification": "published_creation_receipt_conflict",
+  "safe_execution_proven": false,
+  "current_implementation_proven": false,
+  "notes": "按交易哈希与按创建地址分别找到不同回执。两者分列，均不据此认定该笔创建交易已确认。"
+}

@@ -1,0 +1,20 @@
+{
+  "chain": "Celo",
+  "chainId": 42220,
+  "address": "0x3Fe759e54D619a655650ac64622aCE94BD6b6394",
+  "names": [
+    "MintRedeemHop"
+  ],
+  "references": [
+    "stake.mdx#L54"
+  ],
+  "role": "documented",
+  "path": "chains/Celo/0x3fe759e54d619a655650ac64622ace94bd6b6394",
+  "files": 33,
+  "provider": "Sourcify",
+  "contract": "RemoteMintRedeemHop",
+  "proxy": false,
+  "match": "match",
+  "runtimeMatch": "match",
+  "status": "address_source"
+}

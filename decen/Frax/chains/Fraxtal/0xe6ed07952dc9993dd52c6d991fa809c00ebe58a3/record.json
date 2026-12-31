@@ -1,0 +1,22 @@
+{
+  "chain": "Fraxtal",
+  "chainId": 252,
+  "address": "0xE6ed07952dC9993DD52c6d991Fa809C00eBE58a3",
+  "names": [
+    "frxusd / FXB AMO",
+    "fxb / FXB AMO"
+  ],
+  "references": [
+    "frxusd_addresses.mdx#L103",
+    "fxb_addresses.mdx#L36"
+  ],
+  "role": "documented",
+  "path": "chains/Fraxtal/0xe6ed07952dc9993dd52c6d991fa809c00ebe58a3",
+  "files": 30,
+  "provider": "Sourcify",
+  "contract": "FxbAMO",
+  "proxy": false,
+  "match": "match",
+  "runtimeMatch": "match",
+  "status": "address_source"
+}

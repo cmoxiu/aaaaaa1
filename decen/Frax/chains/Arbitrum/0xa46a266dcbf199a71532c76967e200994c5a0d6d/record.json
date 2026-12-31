@@ -1,0 +1,20 @@
+{
+  "chain": "Arbitrum",
+  "chainId": 42161,
+  "address": "0xa46A266dCBf199a71532c76967e200994C5A0D6d",
+  "names": [
+    "MintRedeemHop"
+  ],
+  "references": [
+    "stake.mdx#L50"
+  ],
+  "role": "documented",
+  "path": "chains/Arbitrum/0xa46a266dcbf199a71532c76967e200994c5a0d6d",
+  "files": 32,
+  "provider": "Sourcify",
+  "contract": "RemoteMintRedeemHop",
+  "proxy": false,
+  "match": "match",
+  "runtimeMatch": "match",
+  "status": "address_source"
+}

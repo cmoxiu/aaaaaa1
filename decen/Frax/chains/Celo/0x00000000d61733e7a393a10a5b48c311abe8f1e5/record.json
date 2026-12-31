@@ -1,0 +1,31 @@
+{
+  "chain": "Celo",
+  "chainId": 42220,
+  "address": "0x00000000D61733e7A393A10A5B48c311AbE8f1E5",
+  "names": [
+    "OFT / frxUSD",
+    "frxUSD"
+  ],
+  "references": [
+    "crosschain_addresses.mdx#L64",
+    "frxusd-frxusd-contracts.mdx#L22"
+  ],
+  "role": "documented",
+  "path": "chains/Celo/0x00000000d61733e7a393a10a5b48c311abe8f1e5",
+  "files": 9,
+  "provider": "Sourcify",
+  "contract": "TransparentUpgradeableProxy",
+  "proxy": true,
+  "match": "match",
+  "runtimeMatch": "match",
+  "implementations": [
+    {
+      "address": "0xe9F94d978E9aFA0E732c7595530645627C62f871",
+      "basis": "Sourcify",
+      "files": 67,
+      "path": "chains/Celo/0xe9f94d978e9afa0e732c7595530645627c62f871"
+    }
+  ],
+  "status": "proxy_and_implementation",
+  "published_source_files": 17
+}

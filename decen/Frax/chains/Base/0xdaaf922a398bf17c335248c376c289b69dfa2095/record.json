@@ -1,0 +1,28 @@
+{
+  "chain": "Base",
+  "chainId": 8453,
+  "address": "0xdAaf922A398Bf17c335248c376C289B69dFa2095",
+  "names": [
+    "Implementation / OFT / WFRAX"
+  ],
+  "references": [],
+  "role": "implementation",
+  "implementationFor": [
+    "0x0CEAC003B0d2479BebeC9f4b2EBAd0a803759bbf"
+  ],
+  "path": "chains/Base/0xdaaf922a398bf17c335248c376c289b69dfa2095",
+  "files": 0,
+  "referenceSource": "official-source/frax-oft-upgradeable/contracts/WFRAXTokenOFTUpgradeable.sol",
+  "status": "official_reference",
+  "releaseEvidence": [
+    {
+      "release": "OFT-1.2.0",
+      "role": "implementation",
+      "implementation": "0xdaaf922a398bf17c335248c376c289b69dfa2095",
+      "path": "releases/OFT-1.2.0/chains/Base/0xdaaf922a398bf17c335248c376c289b69dfa2095",
+      "creation_match": true,
+      "receipt": "success",
+      "current_pointer_verified": false
+    }
+  ]
+}

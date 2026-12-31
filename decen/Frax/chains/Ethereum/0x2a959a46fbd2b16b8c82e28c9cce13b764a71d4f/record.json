@@ -1,0 +1,21 @@
+{
+  "chain": "Ethereum",
+  "chainId": 1,
+  "address": "0x2a959A46FBD2b16b8C82E28c9Cce13B764A71d4F",
+  "names": [
+    "Implementation / Lockbox / sfrxETH"
+  ],
+  "references": [],
+  "role": "implementation",
+  "implementationFor": [
+    "0xbBc424e58ED38dd911309611ae2d7A23014Bd960"
+  ],
+  "path": "chains/Ethereum/0x2a959a46fbd2b16b8c82e28c9cce13b764a71d4f",
+  "files": 41,
+  "provider": "Sourcify",
+  "contract": "FraxOFTAdapterUpgradeable",
+  "proxy": false,
+  "match": "match",
+  "runtimeMatch": "match",
+  "status": "address_source"
+}

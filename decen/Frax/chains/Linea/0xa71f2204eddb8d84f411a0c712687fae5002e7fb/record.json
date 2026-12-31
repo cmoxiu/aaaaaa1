@@ -1,0 +1,20 @@
+{
+  "chain": "Linea",
+  "chainId": 59144,
+  "address": "0xa71f2204EDDB8d84F411A0C712687FAe5002e7Fb",
+  "names": [
+    "MintRedeemHop"
+  ],
+  "references": [
+    "stake.mdx#L58"
+  ],
+  "role": "documented",
+  "path": "chains/Linea/0xa71f2204eddb8d84f411a0c712687fae5002e7fb",
+  "files": 32,
+  "provider": "Sourcify",
+  "contract": "RemoteMintRedeemHop",
+  "proxy": false,
+  "match": "match",
+  "runtimeMatch": "match",
+  "status": "address_source"
+}

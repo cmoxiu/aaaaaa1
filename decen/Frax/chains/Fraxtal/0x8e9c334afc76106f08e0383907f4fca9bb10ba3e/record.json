@@ -1,0 +1,20 @@
+{
+  "chain": "Fraxtal",
+  "chainId": 252,
+  "address": "0x8e9C334afc76106F08E0383907F4Fca9bB10BA3e",
+  "names": [
+    "frxusd / FXB 2026 Token"
+  ],
+  "references": [
+    "frxusd_addresses.mdx#L55"
+  ],
+  "role": "documented",
+  "path": "chains/Fraxtal/0x8e9c334afc76106f08e0383907f4fca9bb10ba3e",
+  "files": 21,
+  "provider": "Sourcify",
+  "contract": "OptimismMintablePermitERC20",
+  "proxy": false,
+  "match": "match",
+  "runtimeMatch": "match",
+  "status": "address_source"
+}

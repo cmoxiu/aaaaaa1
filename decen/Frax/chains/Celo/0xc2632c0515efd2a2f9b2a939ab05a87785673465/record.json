@@ -1,0 +1,22 @@
+{
+  "chain": "Celo",
+  "chainId": 42220,
+  "address": "0xc2632c0515efD2A2F9b2a939ab05A87785673465",
+  "names": [
+    "Implementation / OFT / frxETH"
+  ],
+  "references": [],
+  "role": "implementation",
+  "implementationFor": [
+    "0x000000008c3930dCA540bB9B3A5D0ee78FcA9A4c",
+    "0x00000000883279097A49dB1f2af954EAd0C77E3c"
+  ],
+  "path": "chains/Celo/0xc2632c0515efd2a2f9b2a939ab05a87785673465",
+  "files": 62,
+  "provider": "Sourcify",
+  "contract": "FraxOFTUpgradeable",
+  "proxy": false,
+  "match": "match",
+  "runtimeMatch": "match",
+  "status": "address_source"
+}

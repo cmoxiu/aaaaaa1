@@ -1,0 +1,21 @@
+{
+  "chain": "Ethereum",
+  "chainId": 1,
+  "address": "0x5c19D7C2838769ED3c5a1E506600940e62fF901F",
+  "names": [
+    "Implementation / frxusd / frxUSD"
+  ],
+  "references": [],
+  "role": "implementation",
+  "implementationFor": [
+    "0xCAcd6fd266aF91b8AeD52aCCc382b4e165586E29"
+  ],
+  "path": "chains/Ethereum/0x5c19d7c2838769ed3c5a1e506600940e62ff901f",
+  "files": 30,
+  "provider": "Sourcify",
+  "contract": "FrxUSD",
+  "proxy": false,
+  "match": "match",
+  "runtimeMatch": "match",
+  "status": "address_source"
+}

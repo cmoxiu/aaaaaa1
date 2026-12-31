@@ -1,0 +1,59 @@
+{
+  "group": "Tempo-2026-03",
+  "chain": "Tempo",
+  "chainId": 4217,
+  "implementation": "0xdb0feac2227fb4cd887b0eceb8dd074802552794",
+  "contract": "FraxOFTUpgradeableTempo",
+  "build": "Tempo-2026-03/FraxOFTUpgradeableTempo",
+  "entry": "releases/Tempo-2026-03/sources/contracts/FraxOFTUpgradeableTempo.sol",
+  "path": "releases/Tempo-2026-03/chains/Tempo/0xdb0feac2227fb4cd887b0eceb8dd074802552794",
+  "targets": [
+    {
+      "key": "4217-0x000000008c3930dca540bb9b3a5d0ee78fca9a4c",
+      "proxy": "0x000000008c3930dCA540bB9B3A5D0ee78FcA9A4c",
+      "existing_basis": null,
+      "shell_creation": {
+        "build": "Tempo-2026-03/TransparentUpgradeableProxy",
+        "address": "0x000000008c3930dca540bb9b3a5d0ee78fca9a4c",
+        "source": "broadcast/DeployFraxOFTFraxtalHubTempo.s.sol/4217/run-latest.json",
+        "commit_field": "61b7ff9",
+        "transaction_index": 28,
+        "transaction_hash": "0xe8f25b3ec952e2dd26db59baa856d2a59531deca3c5a6a0e9fb46ff4a00ee3e1",
+        "creation_type": "CREATE2",
+        "prefix_bytes": 32,
+        "constructor_arguments_hex": "00000000000000000000000000000000271e584357e2a07f275f8dff97189eaa00000000000000000000000054f9b12743a7deec0ea48721683cbebedc6e17bc00000000000000000000000000000000000000000000000000000000000000600000000000000000000000000000000000000000000000000000000000000000",
+        "libraries": {},
+        "input_sha256": "c4e6018210239c3a0496cd6cfe3844aec6bba319a2328478294686968fa38d86",
+        "creation_code_sha256": "5cd05ebe3e2444cd84b1cd878123ef318a7bbdc82e55957ae87ff4a36883521f",
+        "receipt": "success",
+        "block": 7745987,
+        "comparison": "exact_creation_input"
+      },
+      "initial_assignment": {
+        "transaction_hash": "0x9727bc6e0d8f879df49d218c043d334379e8ca88a50087d68b80e11e49f687a9",
+        "implementation": "0xdb0feac2227fb4cd887b0eceb8dd074802552794",
+        "block": 7745991,
+        "receipt": "success"
+      }
+    }
+  ],
+  "creation": {
+    "build": "Tempo-2026-03/FraxOFTUpgradeableTempo",
+    "address": "0xdb0feac2227fb4cd887b0eceb8dd074802552794",
+    "source": "broadcast/DeployFraxOFTFraxtalHubTempo.s.sol/4217/run-latest.json",
+    "commit_field": "61b7ff9",
+    "transaction_index": 27,
+    "transaction_hash": "0x7e1d6b3ac3494e24a24a6576a729fd234f53bb14ec9fe8e6d49d1487479536d6",
+    "creation_type": "CREATE",
+    "prefix_bytes": 0,
+    "constructor_arguments_hex": "00000000000000000000000020bb7c2e2f4e5ca2b4c57060d1ae2615245dcc9c",
+    "libraries": {},
+    "input_sha256": "aa41b0a1755761055a3fd5ef339acd3768029303a6acb7be694ffd2a97f72e8e",
+    "creation_code_sha256": "10e76109de0d87168e18017dacae5c773ffa99830ea79d85087d902df29e7137",
+    "receipt": "success",
+    "block": 7745984,
+    "comparison": "exact_creation_input"
+  },
+  "detail": "historical_assignment_2026_03_04_utc",
+  "current_pointer_verified": false
+}

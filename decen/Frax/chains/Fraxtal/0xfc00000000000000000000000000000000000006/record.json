@@ -1,0 +1,22 @@
+{
+  "chain": "Fraxtal",
+  "chainId": 252,
+  "address": "0xfc00000000000000000000000000000000000006",
+  "names": [
+    "frxeth / frxETH",
+    "frxETH"
+  ],
+  "references": [
+    "frxeth_addresses.mdx#L14",
+    "frax-tokens.mdx#L15"
+  ],
+  "role": "documented",
+  "path": "chains/Fraxtal/0xfc00000000000000000000000000000000000006",
+  "files": 11,
+  "provider": "Sourcify",
+  "contract": "wfrxETH",
+  "proxy": false,
+  "match": "match",
+  "runtimeMatch": "match",
+  "status": "address_source"
+}

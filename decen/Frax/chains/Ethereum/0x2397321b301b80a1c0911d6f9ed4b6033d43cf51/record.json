@@ -1,0 +1,20 @@
+{
+  "chain": "Ethereum",
+  "chainId": 1,
+  "address": "0x2397321b301B80A1C0911d6f9ED4b6033d43cF51",
+  "names": [
+    "fpi / Controller Pool"
+  ],
+  "references": [
+    "fpi_addresses.mdx#L28"
+  ],
+  "role": "documented",
+  "path": "chains/Ethereum/0x2397321b301b80a1c0911d6f9ed4b6033d43cf51",
+  "files": 1,
+  "provider": "Sourcify",
+  "contract": "FPIControllerPool",
+  "proxy": false,
+  "match": "match",
+  "runtimeMatch": "match",
+  "status": "address_source"
+}

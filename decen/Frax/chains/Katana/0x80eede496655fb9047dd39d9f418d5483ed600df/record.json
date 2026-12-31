@@ -1,0 +1,30 @@
+{
+  "chain": "Katana",
+  "chainId": 747474,
+  "address": "0x80Eede496655FB9047dd39d9f418d5483ED600df",
+  "names": [
+    "OFT / frxUSD",
+    "frxUSD"
+  ],
+  "references": [
+    "crosschain_addresses.mdx#L48",
+    "frxusd-frxusd-contracts.mdx#L25"
+  ],
+  "role": "documented",
+  "path": "chains/Katana/0x80eede496655fb9047dd39d9f418d5483ed600df",
+  "files": 0,
+  "referenceSource": "official-source/frax-oft-upgradeable/contracts/frxUsd/FrxUSDOFTUpgradeable.sol",
+  "note": "另存官方发布资料，见 releaseEvidence。实现创建与代理升级分开核实，未独立确认当前指向。",
+  "status": "official_reference",
+  "releaseEvidence": [
+    {
+      "release": "OFT-1.2.0",
+      "role": "subject",
+      "implementation": "0x7d412dfc7eef6b04d0af258830b203f05598a5a8",
+      "path": "releases/OFT-1.2.0/chains/Katana/0x7d412dfc7eef6b04d0af258830b203f05598a5a8",
+      "creation_match": true,
+      "receipt": "success",
+      "current_pointer_verified": false
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "key": "324-0xaf01ae13fb67ad2bb2d76f29a83961069a5f245f",
+  "chain": "zkSync",
+  "chain_id": 324,
+  "address": "0xAf01aE13Fb67AD2bb2D76f29A83961069a5F245F",
+  "name": "OFT / WFRAX",
+  "role": "proxy",
+  "classification": "native_not_recompiled",
+  "primary_record": "04-05-Frax/chains/zkSync/0xaf01ae13fb67ad2bb2d76f29a83961069a5f245f/record.json",
+  "source_reference": "04-05-Frax/creation-archive/sources/oft/node_modules/@fraxfinance/layerzero-v2-upgradeable/messagelib/contracts/upgradeable/proxy/TransparentUpgradeableProxy.sol",
+  "reference_family": "oft",
+  "source_revision": "d4bcd337276fa086d0a94339e406346a4606ab72",
+  "source_dependencies": "Frax LayerZero e1470197e0cffe0d89dd9c776762c8fdcfc1e160 and OpenZeppelin 4.9.6",
+  "broadcast_url": "https://github.com/FraxFinance/frax-oft-upgradeable/blob/e9531acd21df724211455f20e049651670e6a70a/broadcast/DeployFraxOFTProtocolFraxtalHub.s.sol/324/run-1741883142.json",
+  "broadcast_blob": "fc9434fe6303419cbd9a84dfaee7c20e9cd57b57",
+  "broadcast_sha256": "ac35c7a1e15984ef49e789bf2cf5bbb3f3486feae1a2121485cc3346ea12e8d6",
+  "transaction_hash": "0xc67079f5a8a99a7eb3c81ddfcc13babf7c02478d2faf18385aaea394eb05d02e",
+  "transaction_index": 3,
+  "transaction": {
+    "from": "0x9c9dd956b413cdbd81690c9394a6b4d22afe6745",
+    "to": "0x0000000000000000000000000000000000008006",
+    "nonce": "0x3",
+    "chainId": "0x144"
+  },
+  "receipt": {
+    "transactionHash": "0xc67079f5a8a99a7eb3c81ddfcc13babf7c02478d2faf18385aaea394eb05d02e",
+    "blockHash": "0x1540fa18d2a21ead20510dedfc1c05b83b18885524c1481fc1400216fa6d71b2",
+    "blockNumber": "0x36efff3",
+    "status": "0x1",
+    "from": "0x9c9dd956b413cdbd81690c9394a6b4d22afe6745",
+    "to": "0x0000000000000000000000000000000000008006",
+    "contractAddress": "0xaf01ae13fb67ad2bb2d76f29a83961069a5f245f"
+  },
+  "deployment_log": {
+    "address": "0x0000000000000000000000000000000000008006",
+    "topics": [
+      "0x290afdae231a3fc0bbae8b1af63698b0a1d79b21ad17df0342dfb952fe74f8e5",
+      "0x0000000000000000000000009c9dd956b413cdbd81690c9394a6b4d22afe6745",
+      "0x0100016fe03330cd07f3b1795bdc6e4b9f631f9f56fe11f2e499274d54190fd5",
+      "0x000000000000000000000000af01ae13fb67ad2bb2d76f29a83961069a5f245f"
+    ],
+    "data": "0x",
+    "logIndex": "0x20",
+    "transactionHash": "0xc67079f5a8a99a7eb3c81ddfcc13babf7c02478d2faf18385aaea394eb05d02e",
+    "blockNumber": "0x36efff3"
+  },
+  "native_bytecode_sha256": "9ec5a2bee03330cd07f3b1795bdc6e4b9f631f9f56fe11f2e499274d54190fd5",
+  "native_bytecode_length": 11744,
+  "zk_bytecode_hash": "0x0100016fe03330cd07f3b1795bdc6e4b9f631f9f56fe11f2e499274d54190fd5",
+  "init_code": "0x00000000000000000000000004701bfc99392f0f0dc109621769d94cd3cc8cf70000000000000000000000009c9dd956b413cdbd81690c9394a6b4d22afe674500000000000000000000000000000000000000000000000000000000000000600000000000000000000000000000000000000000000000000000000000000000",
+  "current_onchain_state_verified": false,
+  "verified_compiler_match": false
+}

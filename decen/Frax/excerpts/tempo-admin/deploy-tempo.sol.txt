@@ -1,0 +1,17 @@
+file https://github.com/FraxFinance/frax-oft-upgradeable/blob/61b7ff96f8902f790c5034ecb399aba07e844d83/scripts/FraxtalHub/1_DeployFraxOFTFraxtalHub/DeployFraxOFTFraxtalHubTempo.s.sol
+sha256 d6fbeba0059b5f6fea9282dc6eeca72979e3813ba07b849b15fd9d60c23e9b51
+13  import { FrxUSDPolicyAdminTempo } from "contracts/frxUsd/FrxUSDPolicyAdminTempo.sol";
+148      function deployFrxUSDPolicyAdminTempo(address token) internal returns (address implementation, address proxy) {
+149          // Deploy implementation
+150          implementation = address(new FrxUSDPolicyAdminTempo());
+151  
+152          // Deploy proxy
+153          proxy = address(new TransparentUpgradeableProxy(implementationMock, _proxyTempAdmin(), ""));
+154  
+155          // Initialize - this creates a BLACKLIST policy in TIP-403 Registry
+156          bytes memory initializeArgs = abi.encodeWithSelector(FrxUSDPolicyAdminTempo.initialize.selector, msg.sender);
+157          TransparentUpgradeableProxy(payable(proxy)).upgradeToAndCall({
+158              newImplementation: implementation,
+159              data: initializeArgs
+160          });
+161          TransparentUpgradeableProxy(payable(proxy)).changeAdmin(proxyAdmin);

@@ -1,0 +1,29 @@
+{
+  "chain": "Linea",
+  "chainId": 59144,
+  "address": "0xdAaf922A398Bf17c335248c376C289B69dFa2095",
+  "names": [
+    "Implementation / OFT / frxETH"
+  ],
+  "references": [],
+  "role": "implementation",
+  "implementationFor": [
+    "0xB1aFD04774c02AE84692619448B08BA79F19b1ff",
+    "0x383Eac7CcaA89684b8277cBabC25BCa8b13B7Aa2"
+  ],
+  "path": "chains/Linea/0xdaaf922a398bf17c335248c376c289b69dfa2095",
+  "files": 0,
+  "referenceSource": "official-source/frax-oft-upgradeable/contracts/FraxOFTUpgradeable.sol",
+  "status": "official_reference",
+  "releaseEvidence": [
+    {
+      "release": "OFT-1.2.0",
+      "role": "implementation",
+      "implementation": "0xdaaf922a398bf17c335248c376c289b69dfa2095",
+      "path": "releases/OFT-1.2.0/chains/Linea/0xdaaf922a398bf17c335248c376c289b69dfa2095",
+      "creation_match": true,
+      "receipt": "success",
+      "current_pointer_verified": false
+    }
+  ]
+}

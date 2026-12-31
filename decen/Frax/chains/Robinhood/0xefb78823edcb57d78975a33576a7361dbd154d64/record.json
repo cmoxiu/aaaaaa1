@@ -1,0 +1,20 @@
+{
+  "chain": "Robinhood",
+  "chainId": 4663,
+  "address": "0xEfb78823eDCB57d78975a33576A7361dBD154d64",
+  "names": [
+    "MintRedeemHop"
+  ],
+  "references": [
+    "stake.mdx#L63"
+  ],
+  "role": "documented",
+  "path": "chains/Robinhood/0xefb78823edcb57d78975a33576a7361dbd154d64",
+  "files": 33,
+  "provider": "Sourcify",
+  "contract": "RemoteMintRedeemHop",
+  "proxy": false,
+  "match": "match",
+  "runtimeMatch": "match",
+  "status": "address_source"
+}

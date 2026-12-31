@@ -1,0 +1,36 @@
+{
+  "group": "Hop-2.0.2",
+  "chain": "Sonic",
+  "chainId": 146,
+  "implementation": "0xcefa9c7fd4c9151d15019e7e3aef1eb341e22b13",
+  "contract": "RemoteHopV201",
+  "build": "Hop-2.0.2/RemoteHopV201",
+  "entry": "releases/Hop-2.0.2/sources/src/contracts/hop/RemoteHopV201.sol",
+  "path": "releases/Hop-2.0.2/chains/Sonic/0xcefa9c7fd4c9151d15019e7e3aef1eb341e22b13",
+  "targets": [
+    {
+      "key": "146-0x0000006d38568b00b457580b734e0076c62de659",
+      "proxy": "0x0000006D38568b00B457580b734e0076C62de659",
+      "existing_basis": "Hop v2.0.2 published deployment, activation unconfirmed"
+    }
+  ],
+  "creation": {
+    "build": "Hop-2.0.2/RemoteHopV201",
+    "address": "0xcefa9c7fd4c9151d15019e7e3aef1eb341e22b13",
+    "source": "hop-v2/broadcast/UpgradeRemoteHopV2.s.sol/146/run-latest.json",
+    "commit_field": "43f99bc",
+    "transaction_index": 0,
+    "transaction_hash": "0x03ef5dac57be819843b4676971f0a5dd88151b505d63da845ceae11479c3f66c",
+    "creation_type": "CREATE2",
+    "prefix_bytes": 32,
+    "constructor_arguments_hex": "",
+    "libraries": {},
+    "input_sha256": "e9656e656603fbe05250fff891e73fec45bedf9866f9af78daa62527d99ec966",
+    "creation_code_sha256": "8b4ed47248d2ab0db406ddaa70e9032721ff4327931b51bc761c359222bd5440",
+    "receipt": "success",
+    "block": 81632878,
+    "comparison": "exact_creation_input"
+  },
+  "detail": "official_hop_2.0.2_release",
+  "current_pointer_verified": false
+}

@@ -1,0 +1,38 @@
+{
+  "chain": "Tempo",
+  "chainId": 4217,
+  "address": "0x00000000883279097A49dB1f2af954EAd0C77E3c",
+  "names": [
+    "OFT / sfrxETH"
+  ],
+  "references": [
+    "crosschain_addresses.mdx#L67",
+    "crosschain_tempo.mdx#L40"
+  ],
+  "role": "documented",
+  "path": "chains/Tempo/0x00000000883279097a49db1f2af954ead0c77e3c",
+  "files": 0,
+  "referenceSource": "official-source/frax-oft-upgradeable/contracts/FraxOFTUpgradeableTempo.sol",
+  "note": "另存官方发布资料，见 releaseEvidence。实现创建与代理升级分开核实，未独立确认当前指向。",
+  "status": "official_reference",
+  "releaseEvidence": [
+    {
+      "release": "OFT-1.2.0",
+      "role": "subject",
+      "implementation": "0xc488281cd33a177fbfd926def11fdef64e3f600a",
+      "path": "releases/OFT-1.2.0/chains/Tempo/0xc488281cd33a177fbfd926def11fdef64e3f600a",
+      "creation_match": true,
+      "receipt": "success",
+      "current_pointer_verified": false
+    },
+    {
+      "release": "Tempo-2026-03",
+      "role": "subject",
+      "implementation": "0x3cf546bab0ce157794834f8fa3d9170b36e55989",
+      "path": "releases/Tempo-2026-03/chains/Tempo/0x3cf546bab0ce157794834f8fa3d9170b36e55989",
+      "creation_match": true,
+      "receipt": "success",
+      "current_pointer_verified": false
+    }
+  ]
+}

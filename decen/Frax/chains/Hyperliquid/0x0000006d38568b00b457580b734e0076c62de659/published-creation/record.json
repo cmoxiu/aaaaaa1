@@ -1,0 +1,40 @@
+{
+  "key": "999-0x0000006d38568b00b457580b734e0076c62de659",
+  "chain": "Hyperliquid",
+  "chain_id": 999,
+  "address": "0x0000006D38568b00B457580b734e0076C62de659",
+  "name": "HopV2",
+  "role": "proxy",
+  "classification": "unconfirmed_receipt",
+  "primary_record": "04-05-Frax/chains/Hyperliquid/0x0000006d38568b00b457580b734e0076c62de659/record.json",
+  "source": "04-05-Frax/creation-archive/sources/hop/node_modules/frax-standard-solidity/src/FraxUpgradeableProxy.sol",
+  "build": "04-05-Frax/creation-archive/builds/7aa8ff32e.json",
+  "contract": "FraxUpgradeableProxy",
+  "compiler": "0.8.23+commit.f704f362",
+  "creation_template_match": true,
+  "creation_code_sha256": "7aa8ff32e257c52d57329a49d3b052319529eb2f753b8eb8c561f5bd56e9e875",
+  "constructor_matches": true,
+  "arguments": [
+    "0x0000000087ED0dD8b999aE6C7c30f95e9707a3C6",
+    "0x54F9b12743A7DeeC0ea48721683cbebedC6E17bC",
+    "0x"
+  ],
+  "recorded_address_recomputed": true,
+  "receipt_status": "missing",
+  "receipt": null,
+  "broadcast": "hop-v2/broadcast/DeployRemoteHopV2Hyperliquid.s.sol/999/run-1772512554888.json",
+  "broadcast_url": "https://github.com/FraxFinance/hop-v2/blob/58b6d128ec5b2b2db07f6d773f57f9d672fb4457/broadcast/DeployRemoteHopV2Hyperliquid.s.sol/999/run-1772512554888.json",
+  "source_revision": "eb5226c1e5bc1811310af4fc636749635adea769",
+  "transaction_index": 1,
+  "transaction_type": "CREATE2",
+  "transaction_hash": "0xf62dde557c4e311aca4ac586485896d4ac9075d5b9320ac40a005668e6ab8157",
+  "transaction": {
+    "from": "0x54f9b12743a7deec0ea48721683cbebedc6e17bc",
+    "to": "0x4e59b44847b379578588920ca78fbf26c0b4956c",
+    "nonce": "0x1",
+    "chainId": "0x3e7"
+  },
+  "input_sha256": "ba25ea4d4ed5c08ac75e8a2ab4ddd2a4891f23aa57ec25560d391a2c9f3e3276",
+  "input_bytes": 2574,
+  "current_onchain_state_verified": false
+}

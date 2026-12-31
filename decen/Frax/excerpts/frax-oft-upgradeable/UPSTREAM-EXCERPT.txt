@@ -1,0 +1,46 @@
+https://github.com/FraxFinance/frax-oft-upgradeable/blob/e9531acd21df724211455f20e049651670e6a70a/README.md#L108-L145
+### Contract design
+Overall, there are three types of LayerZero contracts that provide liquidity for users upon bridging:
+1. OFT
+  - Operates as an ERC20
+  - When tokens are sent to the chain, the OFT is minted
+  - When tokens are sent from the chain, the OFT is burned
+2. Adapter (aka lockbox)
+  - Holds a running balance of a Frax-protocol token
+  - When tokens are sent to the chain, the Adapter sends the Frax token from its' balance to the recipient
+  - When tokens are sent from the chain, the sender sends the Frax token to the Adapter
+3. Mintable Adapter (aka mint/burn lockbox)
+  - Holds no balance of Frax-protocol token
+  - When tokens are sent to the chain, the Mintable Adapter mints the Frax token to the recipient
+  - When tokens are sent from the chain, the Mintable Adapter burns the Frax token
+
+With the exception of Ethereum, Fraxtal and Tempo (frxUSD TIP20), Frax tokens are represented as an OFT.  For Ethereum and Fraxtal, Frax tokens are utilized in the following:
+
+#### frxUSD
+- Fraxtal (Mintable Adapter): `0x96A394058E2b84A89bac9667B19661Ed003cF5D4`
+- Ethereum (Mintable Adapter): `0x566a6442A5A6e9895B9dCA97cC7879D632c6e4B0`
+- Tempo (Mintable Adapter): `0x00000000D61733e7A393A10A5B48c311AbE8f1E5`
+
+#### sfrxUSD
+- Fraxtal (Mintable Adapter): `0x88Aa7854D3b2dAA5e37E7Ce73A1F39669623a361`
+- Ethereum (Mintable Adapter): `0x7311CEA93ccf5f4F7b789eE31eBA5D9B9290E126`
+
+#### frxETH
+- Fraxtal (Adapter): `0x9aBFE1F8a999B0011ecD6116649AEe8D575F5604`
+- Ethereum (Adapter): `0x1c1649A38f4A3c5A0c4a24070f688C525AB7D6E6`
+
+#### sfrxETH
+- Fraxtal (Adapter): `0x999dfAbe3b1cc2EF66eB032Eea42FeA329bBa168`
+- Ethereum (Adapter): `0xbBc424e58ED38dd911309611ae2d7A23014Bd960`
+
+#### WFRAX
+- Fraxtal (Adapter): `0xd86fBBd0c8715d2C1f40e451e5C3514e65E7576A`
+- Ethereum (OFT): `0x04ACaF8D2865c0714F79da09645C13FD2888977f`
+
+
+https://github.com/FraxFinance/frax-oft-upgradeable/blob/e9531acd21df724211455f20e049651670e6a70a/README.md#L200-L203
+### Solana
+- Admin: Chain-respective msig
+- OFT program (all tokens): `E1ht9dUh1ZkgWWRRPCuN3kExEoF2FXiyADXeN3XyMHaQ`
+- The bytes32 values below are the **OFT store PDAs** — the LayerZero OApp each EVM adapter holds in `peers(30168)` — not the SPL mints. Full account sets are in `deployments/solana-mainnet/*OFT.json`.
+

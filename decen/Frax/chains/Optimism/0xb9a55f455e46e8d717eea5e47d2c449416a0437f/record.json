@@ -1,0 +1,20 @@
+{
+  "chain": "Optimism",
+  "chainId": 10,
+  "address": "0xB9A55F455e46e8D717eEA5E47D2c449416A0437F",
+  "names": [
+    "fraxswap / Router"
+  ],
+  "references": [
+    "fraxswap_addresses.mdx#L29"
+  ],
+  "role": "documented",
+  "path": "chains/Optimism/0xb9a55f455e46e8d717eea5e47d2c449416a0437f",
+  "files": 1,
+  "provider": "Sourcify",
+  "contract": "FraxswapRouter",
+  "proxy": false,
+  "match": "match",
+  "runtimeMatch": "match",
+  "status": "address_source"
+}

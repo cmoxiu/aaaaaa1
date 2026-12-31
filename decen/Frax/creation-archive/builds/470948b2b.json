@@ -1,0 +1,61 @@
+{
+  "build_id": "470948b2b",
+  "entry": "04-05-Frax/creation-archive/sources/oft/node_modules/@fraxfinance/layerzero-v2-upgradeable/messagelib/contracts/upgradeable/proxy/TransparentUpgradeableProxy.sol",
+  "family": "oft",
+  "solc": "0.8.22+commit.4fc1097e",
+  "contract": "TransparentUpgradeableProxy",
+  "unit": "node_modules/@fraxfinance/layerzero-v2-upgradeable/messagelib/contracts/upgradeable/proxy/TransparentUpgradeableProxy.sol",
+  "source_count": 9,
+  "sources_root": "04-05-Frax/creation-archive/sources/oft",
+  "source_digests": {
+    "node_modules/@fraxfinance/layerzero-v2-upgradeable/messagelib/contracts/upgradeable/proxy/TransparentUpgradeableProxy.sol": "808e99b0e85a0918a3316e7d72b93a6cc0fece6f237dc7591e5bf94bcd2681db",
+    "node_modules/@openzeppelin/contracts/interfaces/IERC1967.sol": "dddc79fd955a7dbf954b63358f67be734da61a406bc610a90c91821a2ff84bc6",
+    "node_modules/@openzeppelin/contracts/interfaces/draft-IERC1822.sol": "38728bce05e2b518d0ef66d514dbfcdee5555aeac2d57729480bf1409ee63630",
+    "node_modules/@openzeppelin/contracts/proxy/ERC1967/ERC1967Proxy.sol": "f64dc961f262436fc9fd3235f16a8495fd43c8f1d98d0a750a376ea8c8d5365d",
+    "node_modules/@openzeppelin/contracts/proxy/ERC1967/ERC1967Upgrade.sol": "05f8710ad6a17e156b51e2c5baa87fd6281c4be50a891ad717d6cfa628301da8",
+    "node_modules/@openzeppelin/contracts/proxy/Proxy.sol": "b3b79c95884570b4d01629e13985aea8a3c71bc37c257e1ea7fae9f23cffe8c4",
+    "node_modules/@openzeppelin/contracts/proxy/beacon/IBeacon.sol": "6afea1d83856ed8e0495fe78109f674f925cfdc79fe2e24e854b1237e742f011",
+    "node_modules/@openzeppelin/contracts/utils/Address.sol": "8b85a2463eda119c2f42c34fa3d942b61aee65df381f48ed436fe8edb3a7d602",
+    "node_modules/@openzeppelin/contracts/utils/StorageSlot.sol": "51c993d87ee6096af06f8701d8497272751c8cc9c9c2b31e67a3087d5f2302df"
+  },
+  "standard_input_sha256": "ae831dd91c91a3f24e2981c103c142fd965cf9a7e2c16e792ba4c50c8ca9969f",
+  "compiled_output_sha256": "b6669d8f990e204036c482537d7a20427379396ef25e4b0b375caeaa5ee707b9",
+  "creation_sha256": "470948b2bb3955408df2e331e3f0cf8232068320556e3ac66047d930d8d14c0a",
+  "runtime_template_sha256": "55a0de19e344ecbc7177d3987d3c65730dcd950d8765fe3389346bbcbab23b50",
+  "settings": {
+    "evmVersion": "shanghai",
+    "libraries": {},
+    "metadata": {
+      "bytecodeHash": "ipfs"
+    },
+    "optimizer": {
+      "enabled": true,
+      "runs": 200
+    },
+    "outputSelection": {
+      "node_modules/@fraxfinance/layerzero-v2-upgradeable/messagelib/contracts/upgradeable/proxy/TransparentUpgradeableProxy.sol": {
+        "TransparentUpgradeableProxy": [
+          "abi",
+          "metadata",
+          "evm.bytecode.object",
+          "evm.deployedBytecode.object"
+        ]
+      }
+    },
+    "remappings": [
+      ":@fraxfinance/=node_modules/@fraxfinance/",
+      ":@layerzerolabs/=node_modules/@layerzerolabs/",
+      ":@openzeppelin-5/=node_modules/@openzeppelin-5/",
+      ":@openzeppelin/=node_modules/@openzeppelin/",
+      ":ds-test/=node_modules/@layerzerolabs/toolbox-foundry/lib/ds-test/",
+      ":forge-std/=node_modules/@layerzerolabs/toolbox-foundry/lib/forge-std/",
+      ":frax-standard-solidity/=node_modules/frax-standard-solidity/",
+      ":frax-std/=node_modules/frax-standard-solidity/src/",
+      ":frax-template/=node_modules/frax-template/",
+      ":hardhat-deploy/=node_modules/hardhat-deploy/",
+      ":hardhat/=node_modules/hardhat/",
+      ":solidity-bytes-utils/=node_modules/solidity-bytes-utils/",
+      ":solady/=node_modules/solady/"
+    ]
+  }
+}

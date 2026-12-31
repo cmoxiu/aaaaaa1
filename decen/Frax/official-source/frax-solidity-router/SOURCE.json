@@ -1,0 +1,29 @@
+{
+  "repository": "https://github.com/FraxFinance/frax-solidity",
+  "commit": "2702e7e147212b85a28e198a7eba1c3bab9119db",
+  "sha256": {
+    "LICENSE": "d74f0c66499a60013b9ab537c6a30479f47783187a9a785a56caea4f5593868f",
+    "src/hardhat/contracts/Fraxswap/periphery/FraxswapRouterMultihop.sol": "b40b089225f8c8e1ad2fddd3af7bf55659cf8b516c9d6816804f35e81788360f",
+    "src/hardhat/contracts/Fraxswap/periphery/FraxswapRouter.sol": "4d756ec62a59764d0b091110da4020db22bc80b7adcab956c33280eca2065dc5",
+    "src/hardhat/contracts/Fraxswap/periphery/interfaces/IERC20.sol": "2b63f199f838028184efefbcfd6cf2b9192624c3dae5dc1116ecbb15c36a67e8",
+    "src/hardhat/contracts/Fraxswap/core/interfaces/IFraxswapPair.sol": "c1b993a5d6b73671339566ea440b8ad30e485136d2bb4423720eed13cd4db071",
+    "src/hardhat/contracts/Fraxswap/periphery/interfaces/IWETH.sol": "60760053849b916b72386fef1126ab69c7482c2aa6b5fb836368eff42905cb30",
+    "src/hardhat/contracts/Fraxswap/core/interfaces/IUniswapV2FactoryV5.sol": "cb884cbc1e9f4d93f185c6dcfb148b283501e172bd67f3d4d8bb3ff77dbeed83",
+    "src/hardhat/contracts/Fraxswap/libraries/TransferHelper.sol": "22b87fd425d590e533ab7e52478cf72bdc4bde2672e0977c7eff7742e8f0737d",
+    "src/hardhat/contracts/Fraxswap/periphery/interfaces/IUniswapV2Router02V5.sol": "b1abf23f5512d9eecc8a72c5863aa242413644853c4fb983a2a28e9947854b5e",
+    "src/hardhat/contracts/Fraxswap/periphery/libraries/FraxswapRouterLibrary.sol": "6043c89c5c8260182c5395c619e2af59a05c757ac39a6a35794122350e5ae721",
+    "src/hardhat/contracts/Fraxswap/periphery/interfaces/IUniswapV2Router01V5.sol": "fe9032e84e0b890d6e0200297e1c21ac08e0b23a6460401372f9b9d5f40d674d",
+    "src/hardhat/contracts/Fraxswap/core/interfaces/IUniswapV2PairV5.sol": "3151f8c90847c36b6d475380181826b73b39d54d0474879ec94e057cc3def3e5"
+  },
+  "external_imports": [
+    "@openzeppelin/contracts/access/Ownable.sol",
+    "@openzeppelin/contracts/token/ERC20/IERC20.sol",
+    "@openzeppelin/contracts/utils/ReentrancyGuard.sol",
+    "@uniswap/v2-core/contracts/interfaces/IUniswapV2Pair.sol",
+    "@uniswap/v2-periphery/contracts/interfaces/IWETH.sol",
+    "@uniswap/v3-core/contracts/interfaces/IUniswapV3Pool.sol",
+    "@uniswap/v3-core/contracts/interfaces/callback/IUniswapV3SwapCallback.sol",
+    "@uniswap/v3-core/contracts/libraries/SafeCast.sol",
+    "@uniswap/v3-periphery/contracts/libraries/TransferHelper.sol"
+  ]
+}

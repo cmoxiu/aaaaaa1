@@ -1,0 +1,29 @@
+{
+  "chain": "Arbitrum",
+  "chainId": 42161,
+  "address": "0x43eDD7f3831b08FE70B7555ddD373C8bF65a9050",
+  "names": [
+    "OFT / frxETH"
+  ],
+  "references": [
+    "crosschain_addresses.mdx#L50"
+  ],
+  "role": "documented",
+  "path": "chains/Arbitrum/0x43edd7f3831b08fe70b7555ddd373c8bf65a9050",
+  "files": 9,
+  "provider": "Sourcify",
+  "contract": "TransparentUpgradeableProxy",
+  "proxy": true,
+  "match": "match",
+  "runtimeMatch": "match",
+  "implementations": [
+    {
+      "address": "0xE7bFf72F843CC945a656e158696eb983dc1b3A66",
+      "basis": "Sourcify",
+      "files": 62,
+      "path": "chains/Arbitrum/0xe7bff72f843cc945a656e158696eb983dc1b3a66"
+    }
+  ],
+  "status": "proxy_and_implementation",
+  "published_source_files": 17
+}

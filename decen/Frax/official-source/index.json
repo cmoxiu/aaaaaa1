@@ -1,0 +1,65 @@
+[
+  {
+    "path": "frax-bonds",
+    "repository": "https://github.com/FraxFinance/frax-bonds",
+    "commit": "4ef235e68c8277ad3dbc676762fffe663c9896fc",
+    "solidity": 8,
+    "rust": 0
+  },
+  {
+    "path": "frax-oft-upgradeable",
+    "repository": "https://github.com/FraxFinance/frax-oft-upgradeable",
+    "commit": "e9531acd21df724211455f20e049651670e6a70a",
+    "solidity": 26,
+    "rust": 20
+  },
+  {
+    "path": "frax-solidity-router",
+    "repository": "https://github.com/FraxFinance/frax-solidity",
+    "commit": "2702e7e147212b85a28e198a7eba1c3bab9119db",
+    "solidity": 11,
+    "rust": 0
+  },
+  {
+    "path": "frax-tokens",
+    "repository": "https://github.com/FraxFinance/frax-tokens",
+    "commit": "97eb4fa8c962729b2c399f7bc4ba40056c8f1cfa",
+    "solidity": 14,
+    "rust": 0
+  },
+  {
+    "path": "fraxlend",
+    "repository": "https://github.com/FraxFinance/fraxlend",
+    "commit": "2bed49d4dcc6702d92dede825c3424893517d841",
+    "solidity": 20,
+    "rust": 0
+  },
+  {
+    "path": "fraxtal-contracts",
+    "repository": "https://github.com/FraxFinance/fraxtal-contracts",
+    "commit": "7bfce185a306c96170e03fdbd65ae4a1a3e6cb1c",
+    "solidity": 5,
+    "rust": 0
+  },
+  {
+    "path": "fraxtal-lz-hop",
+    "repository": "https://github.com/FraxFinance/fraxtal-lz-hop",
+    "commit": "174d23e362b53262fec0f1c0f06fb8c87a37e65e",
+    "solidity": 10,
+    "rust": 0
+  },
+  {
+    "path": "hop-v2",
+    "repository": "https://github.com/FraxFinance/hop-v2",
+    "commit": "58b6d128ec5b2b2db07f6d773f57f9d672fb4457",
+    "solidity": 15,
+    "rust": 0
+  },
+  {
+    "path": "public-frax-bamm",
+    "repository": "https://github.com/FraxFinance/public-frax-bamm",
+    "commit": "24118b75edc5377dee23c53ae419405287b92295",
+    "solidity": 14,
+    "rust": 0
+  }
+]

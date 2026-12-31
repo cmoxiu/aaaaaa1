@@ -1,0 +1,97 @@
+{
+  "group": "OFT-1.2.0",
+  "chain": "Tempo",
+  "chainId": 4217,
+  "implementation": "0xc488281cd33a177fbfd926def11fdef64e3f600a",
+  "contract": "FraxOFTUpgradeableTempo",
+  "build": "OFT-1.2.0/FraxOFTUpgradeableTempo",
+  "entry": "releases/OFT-1.2.0/sources/contracts/FraxOFTUpgradeableTempo.sol",
+  "path": "releases/OFT-1.2.0/chains/Tempo/0xc488281cd33a177fbfd926def11fdef64e3f600a",
+  "targets": [
+    {
+      "key": "4217-0x00000000e9ce0f293d1ce552768b187eba8a56d4",
+      "proxy": "0x00000000E9CE0f293D1Ce552768b187eBA8a56D4",
+      "existing_basis": null,
+      "pin_file": "scripts/ops/V120/implementations/4217.json",
+      "pin_positions": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "batch_file": "scripts/ops/V120/destinations/txs/UpgradeV120-4217.json",
+      "batch_index": 0,
+      "activation_confirmed": false
+    },
+    {
+      "key": "4217-0x00000000fd8c4b8a413a06821456801295921a71",
+      "proxy": "0x00000000fD8C4B8A413A06821456801295921a71",
+      "existing_basis": null,
+      "pin_file": "scripts/ops/V120/implementations/4217.json",
+      "pin_positions": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "batch_file": "scripts/ops/V120/destinations/txs/UpgradeV120-4217.json",
+      "batch_index": 1,
+      "activation_confirmed": false
+    },
+    {
+      "key": "4217-0x00000000883279097a49db1f2af954ead0c77e3c",
+      "proxy": "0x00000000883279097A49dB1f2af954EAd0C77E3c",
+      "existing_basis": null,
+      "pin_file": "scripts/ops/V120/implementations/4217.json",
+      "pin_positions": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "batch_file": "scripts/ops/V120/destinations/txs/UpgradeV120-4217.json",
+      "batch_index": 2,
+      "activation_confirmed": false
+    },
+    {
+      "key": "4217-0x000000008c3930dca540bb9b3a5d0ee78fca9a4c",
+      "proxy": "0x000000008c3930dCA540bB9B3A5D0ee78FcA9A4c",
+      "existing_basis": null,
+      "pin_file": "scripts/ops/V120/implementations/4217.json",
+      "pin_positions": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "batch_file": "scripts/ops/V120/destinations/txs/UpgradeV120-4217.json",
+      "batch_index": 4,
+      "activation_confirmed": false
+    }
+  ],
+  "creation": {
+    "build": "OFT-1.2.0/FraxOFTUpgradeableTempo",
+    "address": "0xc488281cd33a177fbfd926def11fdef64e3f600a",
+    "source": "broadcast/UpgradeV120DestinationsTempo.s.sol/4217/run-latest.json",
+    "commit_field": "b32cf29c",
+    "transaction_index": 6,
+    "transaction_hash": "0xd41c54324aef2193ed8ca48f427e54150ce1860c23e85936de9c765c35e0b247",
+    "creation_type": "CREATE",
+    "prefix_bytes": 0,
+    "constructor_arguments_hex": "00000000000000000000000020bb7c2e2f4e5ca2b4c57060d1ae2615245dcc9c",
+    "libraries": {
+      "contracts/libraries/EIP3009Lib.sol:EIP3009Lib": "1539635f803c448b7fbeebe09dd94e17c33fae8e",
+      "contracts/libraries/EIP712Lib.sol:EIP712Lib": "7ea2f53bbd489ebc0195f3edb99ac4a87083ff55",
+      "contracts/libraries/PermitLib.sol:PermitLib": "24b8d15113493aed8f556df3d4ecc3842d3b39f8",
+      "contracts/libraries/RateLimiterLib.sol:RateLimiterLib": "3612e32988ca4db94b562d6341ce28f1299393f0",
+      "contracts/libraries/TempoAltTokenLib.sol:TempoAltTokenLib": "2d6433d9d67d121c234aea77ae82effd616a737f"
+    },
+    "input_sha256": "97e937b7fa796a68ad3a4f9518052ca256894d5e93ac7f0ca7c27fea684888fd",
+    "creation_code_sha256": "f575e16c060a67fd008edb011c459e10b7214a0ce347990f2557e39fb505cf00",
+    "receipt": "success",
+    "block": 45940248,
+    "comparison": "exact_creation_input"
+  },
+  "detail": "official_pin_and_upgrade_batch",
+  "current_pointer_verified": false
+}

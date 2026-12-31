@@ -1,0 +1,107 @@
+{
+  "EQJ4Lp2gxJDD5hs185aDcermYWdAi4cQeSKfnuqLAQYu": {
+    "name": "agent_registry",
+    "entry": "programs/agent_registry/src/lib.rs",
+    "files": 21,
+    "rustFiles": 20,
+    "repository": "https://github.com/SolanaAEP/saep",
+    "commit": "5162b1b882ba0530ff9380c39fb38e6058edc0e5",
+    "basis": "BOUNTY.md \u00a72.1 and declare_id!; Anchor.toml devnet and localnet. No claim of mainnet bytecode match.",
+    "programId": "EQJ4Lp2gxJDD5hs185aDcermYWdAi4cQeSKfnuqLAQYu",
+    "mainnet": {
+      "programAccountExecutableFlag": true,
+      "programDataAddress": "55EFk73hLGnk712RmW55TY2mXhzsouXjmkT7aFhQ831G",
+      "programDataValue": null,
+      "observedSlots": [
+        488187600,
+        488187601
+      ],
+      "verifiedBuild": false,
+      "note": "Two finalized RPC reads returned null for the referenced ProgramData. The upstream source is not proven to match a live deployment."
+    }
+  },
+  "GW161Wce7z4S2rdcSCPNGixn2YQajefNc4r3jUj9zZ5F": {
+    "name": "capability_registry",
+    "entry": "programs/capability_registry/src/lib.rs",
+    "files": 15,
+    "rustFiles": 14,
+    "repository": "https://github.com/SolanaAEP/saep",
+    "commit": "5162b1b882ba0530ff9380c39fb38e6058edc0e5",
+    "basis": "BOUNTY.md \u00a72.1 and declare_id!; Anchor.toml devnet and localnet. No claim of mainnet bytecode match.",
+    "programId": "GW161Wce7z4S2rdcSCPNGixn2YQajefNc4r3jUj9zZ5F",
+    "mainnet": {
+      "programAccountExecutableFlag": true,
+      "programDataAddress": "bsa7FGXXmDMhGKzyMDDCSiJ9eaJbkwWCzowqzThfDoM",
+      "programDataValue": null,
+      "observedSlots": [
+        488187600,
+        488187601
+      ],
+      "verifiedBuild": false,
+      "note": "Two finalized RPC reads returned null for the referenced ProgramData. The upstream source is not proven to match a live deployment."
+    }
+  },
+  "6boJQg4L6FRS7YZ5rFXfKUaXSy3eCKnW2SdrT3LJLizQ": {
+    "name": "treasury_standard",
+    "entry": "programs/treasury_standard/src/lib.rs",
+    "files": 26,
+    "rustFiles": 24,
+    "repository": "https://github.com/SolanaAEP/saep",
+    "commit": "5162b1b882ba0530ff9380c39fb38e6058edc0e5",
+    "basis": "BOUNTY.md \u00a72.1 and declare_id!; Anchor.toml devnet and localnet. No claim of mainnet bytecode match.",
+    "programId": "6boJQg4L6FRS7YZ5rFXfKUaXSy3eCKnW2SdrT3LJLizQ",
+    "mainnet": {
+      "programAccountExecutableFlag": true,
+      "programDataAddress": "GywV2RUcP8kLH5J7koPjQx4oZeBodJdrJ2Wh9xsNkRJP",
+      "programDataValue": null,
+      "observedSlots": [
+        488187600,
+        488187601
+      ],
+      "verifiedBuild": false,
+      "note": "Two finalized RPC reads returned null for the referenced ProgramData. The upstream source is not proven to match a live deployment."
+    }
+  },
+  "HiyqZ4q1GPPgx1EaxSuyBFKTzoPAYDPmnSfTX1vjbB8w": {
+    "name": "task_market",
+    "entry": "programs/task_market/src/lib.rs",
+    "files": 32,
+    "rustFiles": 31,
+    "repository": "https://github.com/SolanaAEP/saep",
+    "commit": "5162b1b882ba0530ff9380c39fb38e6058edc0e5",
+    "basis": "BOUNTY.md \u00a72.1 and declare_id!; Anchor.toml devnet and localnet. No claim of mainnet bytecode match.",
+    "programId": "HiyqZ4q1GPPgx1EaxSuyBFKTzoPAYDPmnSfTX1vjbB8w",
+    "mainnet": {
+      "programAccountExecutableFlag": true,
+      "programDataAddress": "DMjgPJ3v9jn45sJKFnHiAs1JQ7tP5TTpaGBPTiGzZQiW",
+      "programDataValue": null,
+      "observedSlots": [
+        488187600,
+        488187601
+      ],
+      "verifiedBuild": false,
+      "note": "Two finalized RPC reads returned null for the referenced ProgramData. The upstream source is not proven to match a live deployment."
+    }
+  },
+  "DcJx1p6bcNuFm4i5WMgK4uGZitc1bf4Ubc5d4sctZKVe": {
+    "name": "proof_verifier",
+    "entry": "programs/proof_verifier/src/lib.rs",
+    "files": 20,
+    "rustFiles": 19,
+    "repository": "https://github.com/SolanaAEP/saep",
+    "commit": "5162b1b882ba0530ff9380c39fb38e6058edc0e5",
+    "basis": "BOUNTY.md \u00a72.1 and declare_id!; Anchor.toml devnet and localnet. No claim of mainnet bytecode match.",
+    "programId": "DcJx1p6bcNuFm4i5WMgK4uGZitc1bf4Ubc5d4sctZKVe",
+    "mainnet": {
+      "programAccountExecutableFlag": true,
+      "programDataAddress": "EtHBdCCE9kq3wcqwoQdzUMz5NXvgaFcXpqVZTi7ihiRH",
+      "programDataValue": null,
+      "observedSlots": [
+        488187600,
+        488187601
+      ],
+      "verifiedBuild": false,
+      "note": "Two finalized RPC reads returned null for the referenced ProgramData. The upstream source is not proven to match a live deployment."
+    }
+  }
+}

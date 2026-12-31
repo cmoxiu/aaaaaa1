@@ -1,0 +1,44 @@
+{
+  "chain": "Somnia",
+  "chainId": 5031,
+  "address": "0xbfCb6F2f811a0DA4D54386458bF888B769EbFc5F",
+  "names": [
+    "RemoteAdmin"
+  ],
+  "references": [
+    "crosschain_addresses.mdx#L177"
+  ],
+  "role": "documented",
+  "path": "chains/Somnia/0xbfcb6f2f811a0da4d54386458bf888b769ebfc5f",
+  "files": 0,
+  "referenceSource": "versions/Hop/hop-v2/efa33327af/src/contracts/RemoteAdmin.sol",
+  "note": "创建输入匹配，回执与交易不符。两份不同交易哈希的记录均存在回执目的地址与交易不符，均不计作一致回执。",
+  "status": "official_reference",
+  "repositorySnapshot": "official-source/hop-v2/src/contracts/RemoteAdmin.sol",
+  "versionEvidence": {
+    "chain": "Somnia",
+    "chainId": 5031,
+    "address": "0xbfCb6F2f811a0DA4D54386458bF888B769EbFc5F",
+    "names": [
+      "RemoteAdmin"
+    ],
+    "record": "chains/Somnia/0xbfcb6f2f811a0da4d54386458bf888b769ebfc5f/record.json",
+    "original_reference": "official-source/hop-v2/src/contracts/RemoteAdmin.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "publication_status": "receipt_hash_destination_conflict",
+    "evidence": "../复核/第五轮/hop5.json",
+    "commit": "efa33327af1493e7e6debb6b42521012ffba23cf",
+    "historical_source": "versions/Hop/hop-v2/efa33327af/src/contracts/RemoteAdmin.sol",
+    "build": "b6209a07c584a9a9310605aa00a168764f391e209ad4b5887b763697013b5716",
+    "input_matches": true,
+    "receipt_consistent": false,
+    "entry_same_as_snapshot": true,
+    "publication": "broadcast/DeployRemoteHopV2Somnia.s.sol/5031/run-latest.json",
+    "argument_basis": "transactions.arguments",
+    "result": "input_only",
+    "assessment": "创建输入匹配，回执与交易不符",
+    "reference": "versions/Hop/hop-v2/efa33327af/src/contracts/RemoteAdmin.sol",
+    "qualification": "两份不同交易哈希的记录均存在回执目的地址与交易不符，均不计作一致回执。"
+  }
+}

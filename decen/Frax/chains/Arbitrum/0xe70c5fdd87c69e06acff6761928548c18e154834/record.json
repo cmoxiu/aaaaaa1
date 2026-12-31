@@ -1,0 +1,21 @@
+{
+  "chain": "Arbitrum",
+  "chainId": 42161,
+  "address": "0xe70c5fdD87C69e06aCff6761928548c18e154834",
+  "names": [
+    "Implementation / OFT / WFRAX"
+  ],
+  "references": [],
+  "role": "implementation",
+  "implementationFor": [
+    "0x64445f0aecC51E94aD52d8AC56b7190e764E561a"
+  ],
+  "path": "chains/Arbitrum/0xe70c5fdd87c69e06acff6761928548c18e154834",
+  "files": 62,
+  "provider": "Sourcify",
+  "contract": "WFRAXTokenOFTUpgradeable",
+  "proxy": false,
+  "match": "match",
+  "runtimeMatch": "match",
+  "status": "address_source"
+}

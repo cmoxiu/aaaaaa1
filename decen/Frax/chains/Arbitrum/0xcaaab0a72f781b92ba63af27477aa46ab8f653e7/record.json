@@ -1,0 +1,20 @@
+{
+  "chain": "Arbitrum",
+  "chainId": 42161,
+  "address": "0xCAAaB0A72f781B92bA63Af27477aA46aB8F653E7",
+  "names": [
+    "fraxswap / Router"
+  ],
+  "references": [
+    "fraxswap_addresses.mdx#L23"
+  ],
+  "role": "documented",
+  "path": "chains/Arbitrum/0xcaaab0a72f781b92ba63af27477aa46ab8f653e7",
+  "files": 1,
+  "provider": "Sourcify",
+  "contract": "FraxswapRouter",
+  "proxy": false,
+  "match": "match",
+  "runtimeMatch": "match",
+  "status": "address_source"
+}

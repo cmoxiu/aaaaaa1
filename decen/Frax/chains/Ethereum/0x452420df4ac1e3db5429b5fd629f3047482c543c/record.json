@@ -1,0 +1,20 @@
+{
+  "chain": "Ethereum",
+  "chainId": 1,
+  "address": "0x452420df4AC1e3db5429b5FD629f3047482C543C",
+  "names": [
+    "frxusd / FXB AMO"
+  ],
+  "references": [
+    "frxusd_addresses.mdx#L103"
+  ],
+  "role": "documented",
+  "path": "chains/Ethereum/0x452420df4ac1e3db5429b5fd629f3047482c543c",
+  "files": 30,
+  "provider": "Sourcify",
+  "contract": "FxbAMO",
+  "proxy": false,
+  "match": "match",
+  "runtimeMatch": "match",
+  "status": "address_source"
+}

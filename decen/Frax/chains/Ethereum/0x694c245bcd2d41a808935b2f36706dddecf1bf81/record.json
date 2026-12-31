@@ -1,0 +1,28 @@
+{
+  "chain": "Ethereum",
+  "chainId": 1,
+  "address": "0x694c245bcd2D41a808935B2f36706DDdECF1BF81",
+  "names": [
+    "FraxNetDepositFactory Beacon"
+  ],
+  "references": [
+    "fraxnet-addresses-fraxnet-deposit.mdx#L18"
+  ],
+  "role": "documented",
+  "path": "chains/Ethereum/0x694c245bcd2d41a808935b2f36706dddecf1bf81",
+  "files": 5,
+  "provider": "Sourcify",
+  "contract": "FraxBeacon",
+  "proxy": false,
+  "match": "match",
+  "runtimeMatch": "match",
+  "implementations": [
+    {
+      "address": "0x65e2a9c4bB9E18c81f361749F6913e6aB76DeA75",
+      "basis": "Frax docs",
+      "files": 24,
+      "path": "chains/Ethereum/0x65e2a9c4bb9e18c81f361749f6913e6ab76dea75"
+    }
+  ],
+  "status": "proxy_and_implementation"
+}

@@ -1,0 +1,20 @@
+{
+  "chain": "Polygon",
+  "chainId": 137,
+  "address": "0xE52D0337904D4D0519EF7487e707268E1DB6495F",
+  "names": [
+    "fraxswap / Router"
+  ],
+  "references": [
+    "fraxswap_addresses.mdx#L31"
+  ],
+  "role": "documented",
+  "path": "chains/Polygon/0xe52d0337904d4d0519ef7487e707268e1db6495f",
+  "files": 1,
+  "provider": "Sourcify",
+  "contract": "FraxswapRouter",
+  "proxy": false,
+  "match": "match",
+  "runtimeMatch": "match",
+  "status": "address_source"
+}

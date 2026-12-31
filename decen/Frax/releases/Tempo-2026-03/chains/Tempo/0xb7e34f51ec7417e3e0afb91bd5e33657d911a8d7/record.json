@@ -1,0 +1,59 @@
+{
+  "group": "Tempo-2026-03",
+  "chain": "Tempo",
+  "chainId": 4217,
+  "implementation": "0xb7e34f51ec7417e3e0afb91bd5e33657d911a8d7",
+  "contract": "FrxUSDPolicyAdminTempo",
+  "build": "Tempo-2026-03/FrxUSDPolicyAdminTempo",
+  "entry": "releases/Tempo-2026-03/sources/contracts/frxUsd/FrxUSDPolicyAdminTempo.sol",
+  "path": "releases/Tempo-2026-03/chains/Tempo/0xb7e34f51ec7417e3e0afb91bd5e33657d911a8d7",
+  "targets": [
+    {
+      "key": "4217-0x766c2bd9c6ddc5bee9acd7d4c8add5b969952969",
+      "proxy": "0x766c2BD9C6dDc5BeE9ACd7D4C8ADD5b969952969",
+      "existing_basis": null,
+      "shell_creation": {
+        "build": "Tempo-2026-03/TransparentUpgradeableProxy",
+        "address": "0x766c2bd9c6ddc5bee9acd7d4c8add5b969952969",
+        "source": "broadcast/DeployFraxOFTFraxtalHubTempo.s.sol/4217/run-latest.json",
+        "commit_field": "61b7ff9",
+        "transaction_index": 19,
+        "transaction_hash": "0x4e17e901ddef9d9f25b505be317fb3bf1bddc1337b8b50ed59f5e464111b6e40",
+        "creation_type": "CREATE",
+        "prefix_bytes": 0,
+        "constructor_arguments_hex": "00000000000000000000000000000000271e584357e2a07f275f8dff97189eaa00000000000000000000000054f9b12743a7deec0ea48721683cbebedc6e17bc00000000000000000000000000000000000000000000000000000000000000600000000000000000000000000000000000000000000000000000000000000000",
+        "libraries": {},
+        "input_sha256": "68a9644210ff145f4f3e6d87acf6c695cbe77c8b38496b9b7ff5272bda36b7d5",
+        "creation_code_sha256": "5cd05ebe3e2444cd84b1cd878123ef318a7bbdc82e55957ae87ff4a36883521f",
+        "receipt": "success",
+        "block": 7745956,
+        "comparison": "exact_creation_input"
+      },
+      "initial_assignment": {
+        "transaction_hash": "0xcc7e69e924c6c2ed5ff8c2c97c7e85b32c6f12e2d71a282ca5c4ed149066ffbd",
+        "implementation": "0xb7e34f51ec7417e3e0afb91bd5e33657d911a8d7",
+        "block": 7745960,
+        "receipt": "success"
+      }
+    }
+  ],
+  "creation": {
+    "build": "Tempo-2026-03/FrxUSDPolicyAdminTempo",
+    "address": "0xb7e34f51ec7417e3e0afb91bd5e33657d911a8d7",
+    "source": "broadcast/DeployFraxOFTFraxtalHubTempo.s.sol/4217/run-latest.json",
+    "commit_field": "61b7ff9",
+    "transaction_index": 18,
+    "transaction_hash": "0x7651d508e3c9e78df86036698842f65b89f52a00580a2791a87ca47eaa822a85",
+    "creation_type": "CREATE",
+    "prefix_bytes": 0,
+    "constructor_arguments_hex": "",
+    "libraries": {},
+    "input_sha256": "9f746179d033064fd9915b7db83daae398df0e5acd563de0fd4a36eade0b3788",
+    "creation_code_sha256": "9f746179d033064fd9915b7db83daae398df0e5acd563de0fd4a36eade0b3788",
+    "receipt": "success",
+    "block": 7745953,
+    "comparison": "exact_creation_input"
+  },
+  "detail": "historical_assignment_2026_03_04_utc",
+  "current_pointer_verified": false
+}

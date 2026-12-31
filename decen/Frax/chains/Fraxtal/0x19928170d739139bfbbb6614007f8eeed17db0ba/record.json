@@ -1,0 +1,35 @@
+{
+  "chain": "Fraxtal",
+  "chainId": 252,
+  "address": "0x19928170D739139bfbBb6614007F8EEeD17DB0Ba",
+  "names": [
+    "bamm / BAMM Factory"
+  ],
+  "references": [
+    "bamm_addresses.mdx#L17"
+  ],
+  "role": "documented",
+  "path": "chains/Fraxtal/0x19928170d739139bfbbb6614007f8eeed17db0ba",
+  "files": 0,
+  "referenceSource": "official-source/public-frax-bamm/src/contracts/factories/BAMMFactory.sol",
+  "note": "官方测试引用地址和类型，缺部署版本证明。",
+  "status": "official_reference",
+  "versionEvidence": {
+    "chain": "Fraxtal",
+    "chainId": 252,
+    "address": "0x19928170D739139bfbBb6614007F8EEeD17DB0Ba",
+    "names": [
+      "bamm / BAMM Factory"
+    ],
+    "record": "chains/Fraxtal/0x19928170d739139bfbbb6614007f8eeed17db0ba/record.json",
+    "original_reference": "official-source/public-frax-bamm/src/contracts/factories/BAMMFactory.sol",
+    "original_reference_group": true,
+    "current_pointer_verified": false,
+    "classification": "official_fork_test_type_only",
+    "evidence": "versions/Fraxtal/addresses.json",
+    "result": "reference",
+    "assessment": "官方测试引用地址和类型，缺部署版本证明",
+    "reference": "official-source/public-frax-bamm/src/contracts/factories/BAMMFactory.sol",
+    "qualification": ""
+  }
+}

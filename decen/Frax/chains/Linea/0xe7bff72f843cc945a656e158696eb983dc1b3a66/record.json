@@ -1,0 +1,21 @@
+{
+  "chain": "Linea",
+  "chainId": 59144,
+  "address": "0xE7bFf72F843CC945a656e158696eb983dc1b3A66",
+  "names": [
+    "Implementation / OFT / frxUSD"
+  ],
+  "references": [],
+  "role": "implementation",
+  "implementationFor": [
+    "0xC7346783f5e645aa998B106Ef9E7f499528673D8"
+  ],
+  "path": "chains/Linea/0xe7bff72f843cc945a656e158696eb983dc1b3a66",
+  "files": 67,
+  "provider": "Sourcify",
+  "contract": "FrxUSDOFTUpgradeable",
+  "proxy": false,
+  "match": "match",
+  "runtimeMatch": "match",
+  "status": "address_source"
+}

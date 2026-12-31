@@ -1,0 +1,21 @@
+{
+  "chain": "Celo",
+  "chainId": 42220,
+  "address": "0x4F62251FA593c61282017ab6FD79E9F6f87a803C",
+  "names": [
+    "Implementation / OFT / WFRAX"
+  ],
+  "references": [],
+  "role": "implementation",
+  "implementationFor": [
+    "0x00000000E9CE0f293D1Ce552768b187eBA8a56D4"
+  ],
+  "path": "chains/Celo/0x4f62251fa593c61282017ab6fd79e9f6f87a803c",
+  "files": 62,
+  "provider": "Sourcify",
+  "contract": "WFRAXTokenOFTUpgradeable",
+  "proxy": false,
+  "match": "match",
+  "runtimeMatch": "match",
+  "status": "address_source"
+}

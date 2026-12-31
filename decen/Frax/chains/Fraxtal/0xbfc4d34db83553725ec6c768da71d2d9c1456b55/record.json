@@ -1,0 +1,28 @@
+{
+  "chain": "Fraxtal",
+  "chainId": 252,
+  "address": "0xBFc4D34Db83553725eC6c768da71D2D9c1456B55",
+  "names": [
+    "frxUSD Stake & Unstake"
+  ],
+  "references": [
+    "stake.mdx#L88"
+  ],
+  "role": "documented",
+  "path": "chains/Fraxtal/0xbfc4d34db83553725ec6c768da71d2d9c1456b55",
+  "files": 1,
+  "provider": "Sourcify",
+  "contract": "Proxy",
+  "proxy": true,
+  "match": "match",
+  "runtimeMatch": "match",
+  "implementations": [
+    {
+      "address": "0xc13d8E8668f5b54d492f5c3E37cf772206f7D0A6",
+      "basis": "Sourcify",
+      "files": 11,
+      "path": "chains/Fraxtal/0xc13d8e8668f5b54d492f5c3e37cf772206f7d0a6"
+    }
+  ],
+  "status": "proxy_and_implementation"
+}

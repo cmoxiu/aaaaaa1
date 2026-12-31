@@ -1,0 +1,20 @@
+{
+  "chain": "Ethereum",
+  "chainId": 1,
+  "address": "0x2fA48925696EbBF1F4Fc08228dA06021f1806544",
+  "names": [
+    "frxeth / VariableInterestRate"
+  ],
+  "references": [
+    "frxeth_addresses.mdx#L36"
+  ],
+  "role": "documented",
+  "path": "chains/Ethereum/0x2fa48925696ebbf1f4fc08228da06021f1806544",
+  "files": 5,
+  "provider": "Sourcify",
+  "contract": "VariableInterestRate",
+  "proxy": false,
+  "match": "exact_match",
+  "runtimeMatch": "exact_match",
+  "status": "address_source"
+}

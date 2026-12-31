@@ -1,0 +1,22 @@
+{
+  "chain": "Fraxtal",
+  "chainId": 252,
+  "address": "0xfCc0D30000000000000000000000000000000004",
+  "names": [
+    "Implementation / FPIS"
+  ],
+  "references": [],
+  "role": "implementation",
+  "implementationFor": [
+    "0xfc00000000000000000000000000000000000004"
+  ],
+  "path": "chains/Fraxtal/0xfcc0d30000000000000000000000000000000004",
+  "files": 24,
+  "provider": "Sourcify",
+  "contract": "ERC20PermitPermissionedOptiMintable",
+  "proxy": false,
+  "match": "match",
+  "runtimeMatch": "match",
+  "status": "address_source",
+  "published_source_files": 25
+}
