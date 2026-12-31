@@ -1,0 +1,87 @@
+#if !FD_HAS_HOSTED
+#error "This target requires FD_HAS_HOSTED"
+#endif
+
+#include "../../util/sanitize/fd_fuzz.h"
+#include "fd_sbpf_loader.h"
+
+#include <stdlib.h>
+#include <string.h>
+
+
+
+int
+LLVMFuzzerInitialize( int  *   argc,
+                      char *** argv ) {
+  /* Set up shell without signal handlers */
+  putenv( "FD_LOG_BACKTRACE=0" );
+  setenv( "FD_LOG_PATH", "", 0 );
+  fd_boot( argc, argv );
+  atexit( fd_halt );
+  fd_log_level_core_set(3); /* crash on warning log */
+  return 0;
+}
+
+int
+LLVMFuzzerTestOneInput( uchar const * data,
+                        ulong         size ) {
+
+  fd_sbpf_elf_info_t info;
+  fd_sbpf_loader_config_t config = { 0 };
+  config.sbpf_max_version = FD_SBPF_V3;
+  if( FD_UNLIKELY( fd_sbpf_elf_peek( &info, data, size, &config )<0 ) )
+    return -1;
+
+  /* Allocate objects */
+
+  void * rodata = malloc( info.bin_sz );
+  FD_TEST( rodata );
+
+  fd_sbpf_program_t * prog = fd_sbpf_program_new( aligned_alloc( fd_sbpf_program_align(), fd_sbpf_program_footprint( &info ) ), &info, rodata );
+  FD_TEST( prog );
+
+  /* Load program */
+  void * scratch = malloc( size );
+  int res = fd_sbpf_program_load( prog, data, size, FD_SBPF_SYSCALL_ALL, &config, scratch, size );
+
+  /* Should be able to load at least one program and not load at least one program */
+  if ( FD_UNLIKELY( !res ) ) {
+    FD_FUZZ_MUST_BE_COVERED;
+  } else {
+    FD_FUZZ_MUST_BE_COVERED;
+  }
+
+  if( !fd_sbpf_loader_is_legacy_lenient( &info ) ) {
+    void * fast_rodata = malloc( fd_ulong_max( info.load_buf_sz, 1UL ) );
+    FD_TEST( fast_rodata );
+
+    fd_sbpf_program_t * fast_prog = fd_sbpf_program_new( aligned_alloc( fd_sbpf_program_align(), fd_sbpf_program_footprint( &info ) ), &info, fast_rodata );
+    FD_TEST( fast_prog );
+
+    int fast_res = fd_sbpf_program_load( fast_prog, data, size, FD_SBPF_SYSCALL_ALL, &config, NULL, 0UL );
+    FD_FUZZ_MUST_BE_COVERED;
+
+    FD_TEST( !fast_res == !res );
+
+    if( !fast_res ) {
+      FD_TEST( fast_prog->rodata_sz == prog->rodata_sz );
+      FD_TEST( fast_prog->entry_pc  == prog->entry_pc  );
+      FD_TEST( 0==memcmp( fast_rodata, rodata, prog->rodata_sz ) );
+      FD_TEST( !!fast_prog->calldests == !!prog->calldests );
+      for( ulong pc=0UL; fast_prog->calldests && pc<info.text_cnt; pc++ ) {
+        FD_TEST( !!fd_sbpf_calldests_test( fast_prog->calldests, pc ) ==
+                 !!fd_sbpf_calldests_test( prog->calldests, pc ) );
+      }
+    }
+
+    free( fd_sbpf_program_delete( fast_prog ) );
+    free( fast_rodata );
+  }
+
+  /* Clean up */
+  free( scratch );
+  free( fd_sbpf_program_delete( prog ) );
+  free( rodata );
+
+  return 0;
+}

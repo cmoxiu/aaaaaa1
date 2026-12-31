@@ -1,0 +1,44 @@
+user = "{user}"
+# {name}/{affinity}/{mount_path}/{gui_port}/{metric_port} are filled per-instance
+# by the offline-replay harness so multiple backtests can share a host.
+name = "{name}"
+[layout]
+    affinity = "{affinity}"
+[hugetlbfs]
+    mount_path = "{mount_path}"
+[tiles]
+    [tiles.gui]
+        enabled = true
+        gui_listen_address = "0.0.0.0"
+        gui_listen_port = {gui_port}
+        db_size_gib = 10
+    [tiles.metric]
+        prometheus_listen_address = "0.0.0.0"
+        prometheus_listen_port = {metric_port}
+[runtime]
+    max_live_slots = 128
+    program_cache_size_mib = 4096
+[log]
+    level_stderr = "DEBUG"
+    path = "{log}"
+[paths]
+    snapshots = "{ledger}"
+    accounts = "{ledger}/accounts.db"
+    genesis = "{ledger}/genesis.bin"
+[snapshots]
+    max_full_snapshots_to_keep = 5
+    [snapshots.sources]
+        servers = []
+        [snapshots.sources.gossip]
+            allow_any = false
+            allow_list = []
+[gossip]
+    entrypoints = [ "0.0.0.0:1" ]
+
+[development]
+    [development.ledger_input]
+        format = "pcap"
+        path = "{ledger}/shreds.pcapng.zst"
+        end_slot = {end_slot}
+    [development.backtest]
+        root_distance = 32

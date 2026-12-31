@@ -1,0 +1,2257 @@
+<!--
+Every metric Firedancer collects.  After editing, run
+`make -C src/disco/metrics metrics` to format, lint and regenerate.
+
+Exported as:
+  Prometheus  <tile>_<snake_name>; counters gain _total; enum metrics
+              are one series per value, label key = snake enum name.
+              Every series has kind (tile name) and kind_id (tile
+              index); <linkin> series add link_kind (link name) and
+              link_kind_id (link index).
+  ClickHouse  one table per tile, one row per tile instance (kind_id)
+              holding the <common> and the tile's own metrics; a
+              metrics_tile view over the common columns of every tile
+              table; <linkin> in a link table keyed by kind, kind_id,
+              link_kind, link_kind_id.  Column <snake_name>, enum
+              metrics one column per value.  <bool> is Bool, <time>
+              DateTime64(9), states= LowCardinality.  gen_metrics.py
+              writes the schemas (events/schema/metrics_*.json) in
+              their committed field order, additions at the end with
+              provisional numbers until `make metrics-assign`.  Remove
+              a landed metric or <int> with deprecated="true" (it stays
+              a schema tombstone); rename with renamed_from listing
+              every earlier name, oldest first ("A B" after A, B, C).
+              telemetry="false" keeps a metric out of ClickHouse.
+Durations are integer nanoseconds everywhere, so a name is the same in
+every backend.  Once exported, names are permanent: deprecate and add.
+
+NAMING RULES  (lint_metrics.py checks the mechanical ones; mark a
+deliberate exception with lint-allow="<rule id>")
+ 1. Shape: [Domain] Subject [Qualifier] [Action] [Unit], PascalCase.
+    The Subject (the counted or measured noun) is required.  The tile
+    name may be the Subject (BundleRx, SignDurationNanos), never a
+    prefix before another Subject.  Words are singular except units.
+    At most 48 snake_case characters; enum columns at most 60.  No name
+    ends in Total, Count, Sum, Bucket or Info.  A tile metric never
+    reuses a <common> name.
+ 2. Counters end in an Action, then the Unit: PktRxBytes,
+    StoreFecSpilledBytes (never BytesRead).  The Action is Rx or Tx for
+    anything crossing a socket, link or process, Hit or Miss for cache
+    lookups, else a past participle.  Discards end in Dropped (Rejected:
+    refused at entry; Failed: an operation did not complete), reason
+    first: FragGapDropped.  Three or more reasons on one Subject become
+    one counter with a reason enum (PktRxDropped).  A bare noun only for
+    an external event with no object: Backpressure, Irq, TlbShootdown.
+    A counter split by an outcome enum names the attempt
+    (TxnProcessed); a second split of the same quantity adds
+    By<Dimension> (TxnProcessedByVersion).  Accumulated time is
+    <Subject>[Qualifier]DurationNanos.  Anything that only grows
+    (except on tile restart) is a counter.
+ 3. Gauges have no Action.  The head noun is the thing counted (Txn,
+    Conn, Request, Peer), never a process or container, and the last
+    word before any unit is one of:
+      Count        how many now, no meaningful state (PeerCount); a
+                   split by state is an enum on Count (CrdsPeerCount)
+      a state      Open, Idle, Pending (not yet sent or done), InFlight
+                   (sent, awaiting a reply), Online, Available, Pinned,
+                   Reserved (ConnOpen, RequestInFlight, TxnPending)
+      a pool word  Used, next to Capacity, Free, Allocated or Peak,
+                   never alone; Peak is the max since tile start,
+                   Allocated reserved space that grows on demand,
+                   Target and LowWater thresholds in Free units
+      progress     <Job>Progress[Unit] over <Job>Expected[Unit] for
+                   per-job progress that rewinds on retry; Height for a
+                   cumulative position along the chain (ChainTxnHeight)
+    Names already ending in a unit, Slot, State, Index, Id, Rank or
+    Version need none of these.  A name that still reads as the other
+    kind (bare-noun counters such as Backpressure, -ed state gauges
+    such as CacheClassReserved, Height) gets ambiguous-kind="true",
+    which puts "counter" or "gauge" in its ClickHouse column comment.
+ 4. The Unit is the last word: Nanos (a duration), Bytes, Lamports, Pct
+    (integer 0-100 of a denominator named in the summary), Slot, Epoch,
+    Millicelsius or Microwatts (hardware sensors, as hwmon reports), or
+    Centi (a fixed-point value times 100, such as the load average).
+    Plain counts have no unit.  A slot difference is
+    <Subject>SlotDistance.  Never Seconds, Ms or Us.  A tile that
+    stores fd_tickcount() deltas adds source="ticks" and the value is
+    converted to nanoseconds on export; otherwise it must already be
+    nanoseconds.  Never export tickcounts or monotonic instants.
+    Histogram min and max are in the metric's unit.  Packet Bytes
+    include Ethernet, IPv4 and UDP headers.
+ 5. Point gauges start with a selector: Last (most recent), Highest
+    (running max), First or Next; never Latest or Current.  Role slots
+    take none: RootSlot, ResetSlot, LeaderSlot.  Opaque identifiers end
+    in Id, Index or Version; hashes are not exported.
+ 6. Wall-clock instants are <time name="[Selector]...Time">, UNIX
+    nanoseconds, 0 if never.
+ 7. Booleans are <bool name="Is...">, 1 when true.  Any two-valued
+    gauge is a <bool>.
+ 8. A gauge holding one value of a fixed set is <Subject>State with
+    states="<Enum>" listing every raw value the code can store,
+    including 0; the summary lists them automatically.  Enum fan-outs
+    never end in State.
+ 9. Absent values read 0 and the summary says ", 0 if none".  Only
+    Index, Id and Rank gauges (where 0 is legal) may use ULONG_MAX,
+    and their summaries say when.  Never -1.
+10. An <enum> splits one quantity into disjoint, exhaustive parts; no
+    value is a sum of others.  Enum names are singular, end in their
+    dimension (Result, Reason, Type, Class, Regime, State, Level,
+    Version, Lane, Method, Cause) and become
+    label keys, so kind, kind_id, link_kind, link_kind_id, le and tile
+    are reserved.  One concept, one shared enum.  Values are
+    PascalCase with no prefix shared by every value; size buckets are
+    Le<N><Unit> with B, Kib or Mib (Le128B, Le2Kib, so the snake form
+    is le2_kib); a reason may name what is missing (NoRoute).
+    <group name="Busy" values="..."/> names a commonly summed subset;
+    every enum also gets an implicit All group (a ClickHouse _all
+    column only on counter enums: gauge values need not be additive).
+11. Histograms: Subject + Duration (one operation in this tile), Delay
+    (between two events), Latency (request to response through another
+    party), Size, Per<X> or Pct, then the unit.  Normalized time is
+    DurationPer<X>Nanos.
+12. One spelling per concept, in names, enums and values: Rx Tx Pkt Txn
+    Frag (tango frags only) Cu (compute units; cost-model units are
+    Cost) Fec Crds Conn Sched Lut Cpi Vm Id Ip Rtt Cpu Xdp Xsk Gre Poh
+    Quic Irq Softirq Tlb Db Kv Accdb Progcache Lthash Eqvoc Http Tcp Udp
+    Io Zstd.  Never Transaction, Connection, Alut or Sigverify.
+13. Summaries are a capitalized phrase with no trailing period and no
+    "Number of", "Total", "The" or unit words.  Say what one increment
+    is; enum counters end ", by <X>".  State sentinels and resets.  A
+    metric shared by tiles has one summary.
+-->
+
+<metrics>
+
+<linkin>
+    <counter name="FragConsumed" summary="Fragments consumed by the link reader" />
+    <counter name="FragConsumedBytes" summary="Bytes read by the link consumer" />
+    <counter name="FragFiltered" summary="Fragments filtered and not consumed" />
+    <counter name="FragFilteredBytes" summary="Bytes read by the link consumer that were filtered" />
+    <counter name="LinkPollingOverrun" ambiguous-kind="true" summary="Times the link was overrun while polling" />
+    <counter name="FragPollingOverrun" ambiguous-kind="true" summary="Fragments not processed because the link was overrun while polling" />
+    <counter name="LinkReadingOverrun" ambiguous-kind="true" summary="Times the link was overrun while reading metadata" />
+    <counter name="FragReadingOverrun" ambiguous-kind="true" summary="Fragments not processed because the link was overrun while reading" />
+    <counter name="BackpressureBlamed" summary="Producer housekeeping intervals in which the producer was backpressured and this reliable consumer had the least credit across its outs; sampled, not an event count" />
+</linkin>
+
+<enum name="TileRegime">
+    <int value="0" name="CaughtUpHousekeeping" label="Caught up + Housekeeping" />
+    <int value="1" name="ProcessingHousekeeping" label="Processing + Housekeeping" />
+    <int value="2" name="BackpressureHousekeeping" label="Backpressure + Housekeeping" />
+
+    <!-- Before credit + After credit -->
+    <int value="3" name="CaughtUpPrefrag" label="Caught up + Prefrag" />
+    <int value="4" name="ProcessingPrefrag" label="Processing + Prefrag" />
+    <int value="5" name="BackpressurePrefrag" label="Backpressure + Prefrag" />
+
+    <int value="6" name="CaughtUpPostfrag" label="Caught up + Postfrag" />
+    <int value="7" name="ProcessingPostfrag" label="Processing + Postfrag" />
+
+    <!-- Parked off CPU -->
+    <int value="8" name="CaughtUpSleeping" label="Caught up + Sleeping" />
+    <int value="9" name="BackpressureSleeping" label="Backpressure + Sleeping" />
+
+    <group name="Housekeeping" values="CaughtUpHousekeeping ProcessingHousekeeping BackpressureHousekeeping" />
+    <group name="Busy" values="CaughtUpPrefrag ProcessingPrefrag ProcessingPostfrag" />
+    <group name="Idle" values="CaughtUpPostfrag CaughtUpSleeping" />
+    <group name="Backpressure" values="BackpressurePrefrag BackpressureSleeping" />
+    <group name="Sleeping" values="CaughtUpSleeping BackpressureSleeping" />
+</enum>
+
+<enum name="ParkResult">
+    <int value="0" name="Ring" label="Woken by a doorbell ring" />
+    <int value="1" name="Deadline" label="Deadline or park cap lapsed" />
+    <int value="2" name="Pending" label="Pre-park recheck found work, did not park" />
+</enum>
+
+<enum name="ThreadRegime">
+    <int value="0" name="Wait" label="Wait (task was runnable but not scheduled)" />
+    <int value="1" name="Idle" label="Idle (task was not runnable)" />
+    <int value="2" name="User" label="User (task was scheduled and executing in user mode)" />
+    <int value="3" name="System" label="System (task was scheduled and executing in kernel mode)" />
+    <int value="4" name="Interrupt" label="Interrupt (CPU time stolen by hardirq/softirq handlers or a hypervisor; fixed tiles only)" />
+
+    <group name="Running" values="User System" />
+    <group name="Preempted" values="Wait Interrupt" />
+</enum>
+
+<enum name="TileState">
+    <int value="0" name="Booting" label="Booting" />
+    <int value="1" name="Running" label="Running" />
+    <int value="2" name="Shutdown" label="Shutdown" />
+</enum>
+
+<common>
+    <gauge name="Pid" summary="Process ID of the tile" lint-allow="vocab" />
+    <gauge name="Tid" summary="Thread ID of the tile. Same as Pid in production, but might differ in development" lint-allow="vocab" />
+    <gauge name="LastCpuIndex" summary="CPU the tile last ran on" lint-allow="sentinel" />
+    <counter name="ContextSwitchInvoluntary" ambiguous-kind="true" summary="Involuntary context switches" />
+    <counter name="ContextSwitchVoluntary" ambiguous-kind="true" summary="Voluntary context switches" />
+    <counter name="PageFaultMajor" ambiguous-kind="true" summary="Major page faults" />
+    <counter name="PageFaultMinor" ambiguous-kind="true" summary="Minor page faults" />
+    <gauge name="State" states="TileState" summary="Tile lifecycle state" />
+    <time name="HeartbeatTime" summary="Last wall-clock time the tile heartbeated" />
+    <bool name="IsBackpressured" summary="Whether the tile is currently backpressured" />
+    <counter name="Backpressure" ambiguous-kind="true" summary="Times the tile waited for one or more consumers to catch up to resume publishing" />
+    <counter name="RegimeDurationNanos" enum="TileRegime" source="ticks" summary="Tile wall time, by regime; regimes are exhaustive and groups Busy, Idle, Backpressure and Housekeeping partition it" />
+    <counter name="ThreadDurationNanos" enum="ThreadRegime" summary="Thread wall time since start, by scheduler state; Idle is the remainder, so parts sum to about the lifetime.  User, System and Interrupt have 10 ms resolution; Interrupt is 0 unless it is the only live tile pinned to its CPU" />
+    <counter name="ParkAttempted" enum="ParkResult" summary="Times the tile tried to park while idle (efficient mode), by result" />
+    <counter name="DeviceIrq" ambiguous-kind="true" summary="Device IRQs on the tile's dedicated CPU, 0 unless it is the only live tile pinned there" />
+    <counter name="TlbShootdown" ambiguous-kind="true" summary="TLB shootdowns on the tile's dedicated CPU, 0 unless it is the only live tile pinned there" />
+    <counter name="TimerIrq" ambiguous-kind="true" summary="Local timer interrupts (LOC) on the tile's dedicated CPU, 0 unless it is the only live tile pinned there" />
+</common>
+
+<enum name="PktRxDropReason">
+    <int value="0" name="Malformed" label="Undersized, oversized, or malformed Ethernet, IPv4 or UDP headers, or IPv4 options present" />
+    <int value="1" name="DstIpMismatch" label="Destination IP does not match the bind address" />
+    <int value="2" name="DstPortUnbound" label="No output link for the destination UDP port" />
+    <int value="3" name="GreInvalid" label="GRE tunnel peer or headers invalid" />
+    <int value="4" name="GreUnconfigured" label="GRE packet with no GRE tunnel configured" />
+</enum>
+
+<enum name="PktTxDropReason">
+    <int value="0" name="Invalid" label="Invalid packet headers, or GRE packet exceeding the MTU" />
+    <int value="1" name="NoRoute" deprecated="true" label="No matching route" />
+    <int value="2" name="UnsupportedRoute" deprecated="true" label="Unsupported route type" />
+    <int value="3" name="InterfaceMissing" deprecated="true" label="Interface not available" />
+    <int value="4" name="UnsupportedInterface" deprecated="true" label="Interface type not supported" />
+    <int value="5" name="SourceIpMissing" label="No source IP address chosen" />
+    <int value="6" name="NoNeighbor" deprecated="true" label="Next-hop neighbor unresolved" />
+    <int value="7" name="RingFull" label="TX ring full or no TX buffer available" />
+    <int value="8" name="GreNoRoute" label="GRE tunnel addresses missing or outer route is itself tunnelled" />
+    <int value="9" name="SocketSendFailure" label="Socket send failed or failed to send the entire packet" />
+</enum>
+
+<enum name="PktTxRouteResult">
+    <int value="0" name="FastPath" label="Userland routing succeeded and selected the configured provider" />
+    <int value="1" name="SlowPath" label="Failed userland routing and selected the kernel fallback" />
+</enum>
+
+<enum name="PktTxSlowPathReason">
+    <int value="0" name="NoRoute" label="No matching route" />
+    <int value="1" name="UnsupportedRoute" label="Unsupported route type" />
+    <int value="2" name="InterfaceMissing" label="Interface not available" />
+    <int value="3" name="UnsupportedInterface" label="Interface type not supported" />
+    <int value="4" name="NoNeighbor" label="Next-hop neighbor unresolved or inactive" />
+</enum>
+
+<tile name="net">
+    <counter name="PktRx" summary="Packets successfully published to output links" />
+    <counter name="PktRxBytes" summary="Bytes of packets successfully published to output links" />
+    <counter name="PktRxDropped" enum="PktRxDropReason" summary="Received packets dropped, by reason" />
+    <counter name="RxFillRingStalled" summary="Times RX stalled because the fill ring had no room; the packet stays in the RX ring and is retried (kernel drops are XdpRxRingFullDropped)" />
+    <gauge name="RxBufferUsed" summary="Receive buffers currently in use" />
+    <gauge name="RxBufferFree" summary="Receive buffers currently free" />
+
+    <counter name="PktTxSubmitted" summary="Packet transmit jobs submitted" />
+    <counter name="PktTxCompleted" summary="Packet transmit jobs marked as completed by the kernel" />
+    <counter name="PktTxSubmittedBytes" summary="Bytes of packets submitted for transmission" />
+    <counter name="PktTxDropped" enum="PktTxDropReason" summary="Transmit jobs dropped, by reason" />
+    <counter name="PktTxRouted" enum="PktTxRouteResult" summary="Transmit jobs accepted after route resolution, by result" />
+    <counter name="PktTxSlowPathRouted" enum="PktTxSlowPathReason" summary="Transmit jobs that failed userland routing and selected the kernel fallback, by reason" />
+    <gauge name="TxBufferUsed" summary="Transmit buffers currently in use" />
+    <gauge name="TxBufferFree" summary="Transmit buffers currently free" />
+
+    <counter name="XskSyscallTx" summary="XSK sendto syscalls dispatched; in busy-poll mode each also counts in XskSyscallRx" />
+    <counter name="XskSyscallRx" summary="XSK recvmsg syscalls dispatched" />
+
+    <!-- Kernel xdp_statistics struct -->
+    <counter name="XdpRxOtherDropped" summary="Dropped for other reasons (xdp_statistics_v0.rx_dropped)" />
+    <counter name="XdpRxInvalidDescriptorDropped" summary="Dropped due to invalid descriptor (xdp_statistics_v0.rx_invalid_descs)" />
+    <counter name="XdpTxInvalidDescriptorDropped" summary="Dropped due to invalid descriptor (xdp_statistics_v0.tx_invalid_descs)" />
+    <counter name="XdpRxRingFullDropped" summary="Dropped due to rx ring being full (xdp_statistics_v1.rx_ring_full)" />
+    <counter name="XdpRxFillRingEmpty" ambiguous-kind="true" summary="Times the kernel found the fill ring empty (xdp_statistics_v1.rx_fill_ring_empty_descs)" lint-allow="action" />
+    <counter name="XdpTxRingEmpty" ambiguous-kind="true" summary="Times the kernel found the TX ring empty (xdp_statistics_v1.tx_ring_empty_descs)" lint-allow="action" />
+
+    <!-- GRE metrics -->
+    <counter name="GrePktRx" summary="GRE packets decapsulated and published; subset of PktRx" />
+    <counter name="GrePktTxSubmitted" summary="GRE packet transmit jobs submitted; subset of PktTxSubmitted" />
+
+    <!-- Slow path metrics -->
+    <counter name="PktTxSlowPathSubmitted" summary="Packets submitted to a kernel socket on the slow path; subset of PktTxSubmitted" />
+    <gauge name="RouteCount" enum="RouteTableType" summary="IPv4 routes installed in the forwarding table" />
+
+    <!-- VLAN metrics -->
+    <counter name="VlanPktRx" summary="VLAN-tagged packets with the tag stripped in software and published; subset of PktRx" />
+</tile>
+
+<tile name="mlx5">
+    <counter name="PktRx" summary="Packets successfully published to output links" />
+    <counter name="PktRxBytes" summary="Bytes of packets successfully published to output links" />
+    <counter name="PktRxDropped" enum="PktRxDropReason" summary="Received packets dropped, by reason" />
+    <counter name="GrePktRx" summary="GRE packets decapsulated and published; subset of PktRx" />
+    <counter name="VlanPktRx" summary="VLAN-tagged packets with the tag stripped in software and published; subset of PktRx" />
+    <gauge name="RxBufferUsed" summary="RX buffers not currently posted to the NIC" />
+    <gauge name="RxBufferFree" summary="RX buffers currently posted to the NIC" />
+    <counter name="PktTxCompleted" summary="Packets completed by the NIC for transmission" />
+    <counter name="PktTxCompletedBytes" summary="Bytes of packets completed by the NIC" />
+    <counter name="PktTxDropped" enum="PktTxDropReason" summary="Transmit jobs dropped, by reason" />
+    <counter name="PktTxRouted" enum="PktTxRouteResult" summary="Transmit jobs accepted after route resolution, by result" />
+    <counter name="PktTxSlowPathRouted" enum="PktTxSlowPathReason" summary="Transmit jobs that failed userland routing and selected the kernel fallback, by reason" />
+    <counter name="GrePktTxSubmitted" summary="GRE transmit jobs submitted to the NIC or a kernel socket" />
+    <counter name="PktTxSlowPathSubmitted" summary="Packets submitted to a kernel socket on the slow path" />
+    <gauge name="TxBufferUsed" summary="TX buffers pending or submitted to the NIC" />
+    <gauge name="TxBufferFree" summary="TX buffers available for a new transmit job" />
+</tile>
+
+<tile name="iavf">
+    <counter name="PktRx" summary="Packets successfully published to output links" />
+    <counter name="PktRxBytes" summary="Bytes of packets successfully published to output links" />
+    <counter name="PktRxDropped" enum="PktRxDropReason" summary="Received packets dropped, by reason" />
+    <counter name="PktRxNoLinkDropped" summary="Packets dropped because the configured VF or bond member is not accepting traffic" />
+    <counter name="GrePktRx" summary="GRE packets decapsulated and published; subset of PktRx" />
+    <counter name="VlanPktRx" summary="VLAN-tagged packets with the tag stripped in software and published; subset of PktRx" />
+    <gauge name="RxBufferUsed" summary="RX buffers not currently posted to the NIC" />
+    <gauge name="RxBufferFree" summary="RX buffers currently posted to the NIC" />
+    <counter name="PktTxCompleted" summary="Packets completed by the NIC for transmission" />
+    <counter name="PktTxCompletedBytes" summary="Bytes of packets completed by the NIC" />
+    <counter name="PktTxDropped" enum="PktTxDropReason" summary="Transmit jobs dropped, by reason" />
+    <counter name="PktTxRouted" enum="PktTxRouteResult" summary="Transmit jobs accepted after route resolution, by result" />
+    <counter name="PktTxSlowPathRouted" enum="PktTxSlowPathReason" summary="Transmit jobs that failed userland routing and selected the kernel fallback, by reason" />
+    <counter name="PktTxNoLinkDropped" summary="Transmit jobs dropped because no configured VF or bond member can send traffic" />
+    <counter name="PktTxLoopbackFailed" summary="Loopback transmit jobs dropped because the socket send failed or accepted only part of a batch" />
+    <counter name="GrePktTxSubmitted" summary="GRE transmit jobs submitted to the NIC or a kernel socket" />
+    <counter name="PktTxSlowPathSubmitted" summary="Packets submitted to a kernel socket on the slow path" />
+    <gauge name="TxBufferUsed" summary="TX buffers pending or submitted to the NIC" />
+    <gauge name="TxBufferFree" summary="TX buffers available for a new transmit job" />
+    <counter name="NonFdPktRx" summary="Packets received by IAVF VFs that are not intended for Firedancer" />
+</tile>
+
+<enum name="SendmmsgResult">
+    <int value="0" name="Success" label="Success" />
+    <int value="1" name="BufferFull" label="ENOBUFS, EAGAIN error" />
+    <int value="2" name="Permission" label="EPERM error (blocked by netfilter)" />
+    <int value="3" name="Unreachable" label="ENETUNREACH, EHOSTUNREACH error" />
+    <int value="4" name="Down" label="ENONET, ENETDOWN, EHOSTDOWN error" />
+    <int value="5" name="Other" label="Unrecognized error code" />
+</enum>
+
+<tile name="sock">
+    <counter name="SyscallTx" enum="SendmmsgResult" summary="sendmmsg syscalls dispatched, by result" />
+    <counter name="SyscallRx" summary="recvmmsg syscalls dispatched" />
+    <counter name="PktRx" summary="Packets received" />
+    <counter name="PktTx" summary="Packets sent" />
+    <counter name="PktTxFailed" summary="Packets that failed to send" />
+    <counter name="PktTxBytes" summary="Bytes of packets successfully sent" />
+    <counter name="PktRxBytes" summary="UDP payload bytes received plus 42 bytes of synthesized Ethernet/IPv4/UDP headers per packet" />
+</tile>
+
+<enum name="TpuRxType">
+    <int value="0" name="Udp" label="TPU/UDP" />
+    <int value="1" name="QuicFast" label="TPU/QUIC unfragmented" />
+    <int value="2" name="QuicFrag" label="TPU/QUIC fragmented" />
+</enum>
+
+<enum name="PktMetaAcquireResult">
+    <int value="0" name="Success" label="Success" />
+    <int value="1" name="PoolEmpty" label="Packet metadata pool empty" />
+    <int value="2" name="ConnLimit" label="Connection reached its in-flight frame limit" />
+</enum>
+
+<enum name="InitialTokenType">
+    <int value="0" name="None" label="No token" />
+    <int value="1" name="RetryToken" label="fd_quic retry token" />
+    <int value="2" name="Other" label="Token of another length" />
+</enum>
+
+<enum name="QuicFrameType">
+    <!-- These don't correspond to QUIC frame IDs because gen_metrics.py is currently bugged and corrupts enums with sparse IDs -->
+    <int value="0" name="Unknown" label="Unknown frame type" />
+    <int value="1" name="Ack" label="ACK frame" />
+    <int value="2" name="ResetStream" label="RESET_STREAM frame" />
+    <int value="3" name="StopSending" label="STOP_SENDING frame" />
+    <int value="4" name="Crypto" label="CRYPTO frame" />
+    <int value="5" name="NewToken" label="NEW_TOKEN frame" />
+    <int value="6" name="Stream" label="STREAM frame" />
+    <int value="7" name="MaxData" label="MAX_DATA frame" />
+    <int value="8" name="MaxStreamData" label="MAX_STREAM_DATA frame" />
+    <int value="9" name="MaxStreams" label="MAX_STREAMS frame" />
+    <int value="10" name="DataBlocked" label="DATA_BLOCKED frame" />
+    <int value="11" name="StreamDataBlocked" label="STREAM_DATA_BLOCKED frame" />
+    <int value="12" name="StreamsBlocked" label="STREAMS_BLOCKED(bidi) frame" />
+    <int value="13" name="NewConnId" label="NEW_CONN_ID frame" />
+    <int value="14" name="RetireConnId" label="RETIRE_CONN_ID frame" />
+    <int value="15" name="PathChallenge" label="PATH_CHALLENGE frame" />
+    <int value="16" name="PathResponse" label="PATH_RESPONSE frame" />
+    <int value="17" name="ConnCloseQuic" label="CONN_CLOSE(transport) frame" />
+    <int value="18" name="ConnCloseApp" label="CONN_CLOSE(app) frame" />
+    <int value="19" name="HandshakeDone" label="HANDSHAKE_DONE frame" />
+    <int value="20" name="Ping" label="PING frame" />
+    <int value="21" name="Padding" label="PADDING frame" />
+    <int value="22" name="Datagram" label="DATAGRAM frame" />
+</enum>
+
+<enum name="AckResult">
+    <int value="0" name="NoPktNumber" label="Packet had no packet number to acknowledge" />
+    <int value="1" name="NewRange" label="New ACK range" />
+    <int value="2" name="Merged" label="Merged into existing ACK range" />
+    <int value="3" name="QueueFull" label="Out of buffers" />
+    <int value="4" name="Cancelled" label="ACK suppressed by handler" />
+</enum>
+
+<enum name="QuicEncryptionLevel">
+    <int value="0" name="Initial" label="Initial" />
+    <int value="1" name="Early" label="Early data" />
+    <int value="2" name="Handshake" label="Handshake" />
+    <int value="3" name="App" label="App data" />
+</enum>
+
+<enum name="QuicConnState">
+    <int value="0" name="Handshake" label="Handshaking peer" />
+    <int value="1" name="HandshakeComplete" label="Handshake complete, confirming with peer" />
+    <int value="2" name="Active" label="Active connection" />
+    <int value="3" name="PeerClose" label="Peer requested close" />
+    <int value="4" name="Abort" label="Connection terminating due to error" />
+    <int value="5" name="ClosePending" label="Connection is closing" />
+    <int value="6" name="Dead" label="Connection about to be freed" />
+</enum>
+
+<enum name="QuicPktType">
+    <int value="0" name="Initial" label="Initial" />
+    <int value="1" name="Retry" label="Retry" />
+    <int value="2" name="Handshake" label="Handshake" />
+    <int value="3" name="OneRtt" label="1-RTT" />
+</enum>
+
+<enum name="QuicPktDropReason">
+    <int value="0" name="Undersize" label="QUIC packet too small" />
+    <int value="1" name="Oversize" label="QUIC packet too large" />
+    <int value="2" name="SrcIpMismatch" label="Wrong source IP" />
+    <int value="3" name="HeaderInvalid" label="Invalid QUIC header" />
+    <int value="4" name="NetHeaderInvalid" label="Invalid IPv4 or UDP header" />
+    <int value="5" name="VersionUnsupported" label="Version negotiation or unsupported version" />
+    <int value="6" name="Duplicate" label="Packet number already received or too old" />
+</enum>
+
+<tile name="quic">
+    <counter name="TxnReassemblyEvicted" summary="Txns evicted from reassembly before completing (txn_reassembly_count too small)" />
+    <counter name="TxnReassemblyStarted" summary="Fragmented txn receive ops started" />
+    <gauge name="TxnReassemblyPending" summary="Fragmented txn reassemblies in progress" />
+    <counter name="TxnReassemblyChunkRx" summary="Txn stream chunks received for reassembly" />
+    <counter name="TxnReassemblyGapDropped" summary="Txn stream chunks dropped because of a data gap" />
+    <counter name="TxnReassemblyDuplicateDropped" summary="Txn stream chunks dropped as duplicates of a completed stream" />
+    <counter name="TxnRx" enum="TpuRxType" summary="Transactions published to verify, by TPU ingress path; excludes all *Dropped" />
+    <counter name="TxnReassemblyAbandoned" summary="Txn reassemblies abandoned because the connection was lost" />
+
+    <counter name="TxnUndersizeDropped" summary="Txns received via QUIC dropped because they were too small" />
+    <counter name="TxnOversizeDropped" summary="Txns received via QUIC dropped because they were too large" />
+
+    <counter name="UdpTxnUndersizeDropped" summary="Packets received on the non-QUIC port that were too small to be a valid IP packet" />
+    <counter name="UdpTxnOversizeDropped" summary="Packets received on the non-QUIC port that were too large to be a valid transaction" />
+
+    <counter name="PktRx" summary="UDP datagrams received (one may carry several coalesced QUIC packets)" />
+    <counter name="PktRxBytes" summary="Bytes of UDP datagrams received, including Ethernet, IPv4 and UDP headers" />
+    <counter name="PktTx" summary="UDP datagrams sent" />
+    <counter name="PktTxBytes" summary="Bytes of UDP datagrams sent, including Ethernet, IPv4 and UDP headers" />
+
+    <gauge name="ConnUsed" enum="QuicConnState" summary="Connection slots in use, by state; sum + ConnFree = ConnCapacity" />
+    <gauge name="ConnFree" summary="Connection slots free" />
+    <gauge name="ConnCapacity" summary="Connection slots" />
+    <counter name="ConnCreated" summary="Connections created" />
+    <counter name="ConnClosed" summary="Connections gracefully closed" />
+    <counter name="ConnAborted" summary="Connections aborted" />
+    <counter name="ConnTimedOut" summary="Connections timed out" />
+    <counter name="ConnRetried" summary="Connections established with retry" />
+    <counter name="ConnNoSlotRejected" summary="Connections that failed to create due to lack of slots" />
+    <counter name="ConnRetryRejected" summary="Retries rejected: an invalid or expired token as server, a late or invalid Retry packet as client" />
+    <counter name="ConnRetryExpiredRejected" summary="Initials with an expired Retry token, also counted in ConnRetryRejected. Each gets an INVALID_TOKEN close so the client reconnects" />
+
+    <counter name="PktDropped" enum="QuicPktDropReason" summary="Received packets dropped, by reason" />
+    <counter name="PktNoConnDropped" enum="QuicPktType" summary="Packets with an unknown connection ID, by packet type" />
+    <counter name="PktMetaAcquireAttempted" enum="PktMetaAcquireResult" summary="Attempts to acquire packet metadata for transmission, by result" />
+    <counter name="InitialPktRx" enum="InitialTokenType" summary="Initial packets received, by token type" />
+
+    <counter name="HandshakeCreated" summary="Handshake flows created" />
+    <counter name="HandshakePoolFullRejected" summary="Handshakes dropped due to alloc fail" />
+    <counter name="HandshakeEvicted" summary="Handshakes dropped due to eviction" />
+
+    <counter name="StreamRx" summary="Stream receive events" />
+    <counter name="StreamRxBytes" summary="Stream payload bytes received" />
+
+    <counter name="FrameRx" enum="QuicFrameType" summary="QUIC frames received, by frame type" />
+
+    <counter name="PktAckProcessed" enum="AckResult" summary="Received packets processed for acknowledgement, by result" />
+
+    <histogram name="ServiceDurationNanos" min="10" max="100000000" source="ticks">
+        <summary>Duration of one fd_quic_service call that processed a due connection timer</summary>
+    </histogram>
+    <histogram name="PktRxDurationNanos" min="10" max="100000000" source="ticks">
+        <summary>Duration of processing one received packet</summary>
+    </histogram>
+
+    <counter name="FrameParseFailed" summary="QUIC frames that failed to parse" />
+    <counter name="PktDecryptFailed" enum="QuicEncryptionLevel" summary="Packets that failed decryption, by encryption level" />
+    <counter name="PktNoKeyDropped" enum="QuicEncryptionLevel" summary="Packets dropped because the decryption key was missing, by encryption level" />
+    <counter name="RetryPktTx" summary="QUIC Retry packets sent" />
+    <counter name="PktRetransmitted" enum="QuicEncryptionLevel" summary="QUIC packets retransmitted, by encryption level" />
+</tile>
+
+<enum name="BundleClientFailureReason">
+    <int value="0" name="Decode" label="Protobuf decode or encode failed" />
+    <int value="1" name="Transport" label="gRPC transport failed" />
+    <int value="2" name="NoFeeInfo" label="Bundle dropped due to missing fee info" />
+</enum>
+
+<enum name="BundleConnState">
+    <int value="0" name="Disconnected" label="Disconnected" />
+    <int value="1" name="Connecting" label="Connecting" />
+    <int value="2" name="Connected" label="Connected" />
+    <int value="3" name="Sleeping" label="Sleeping" />
+</enum>
+
+<tile name="bundle">
+    <counter name="TxnRx" summary="Transactions received, including transactions within bundles" />
+    <counter name="StandaloneTxnRx" summary="Transactions received outside of a bundle" />
+    <counter name="ProtobufRxBytes" summary="Bytes from received gRPC protobuf payloads" />
+    <counter name="BundleRx" summary="Bundles received" lint-allow="tile-prefix" />
+    <counter name="ClientFailed" enum="BundleClientFailureReason" summary="Bundle client failures, by cause" />
+    <gauge name="HeapCapacityBytes" summary="Workspace heap capacity" />
+    <gauge name="HeapFreeBytes" summary="Approximate free space in workspace" />
+    <counter name="PingAcked" summary="HTTP/2 PINGs acknowledged by server" />
+    <gauge name="ConnState" states="BundleConnState" summary="Block engine connection state; Sleeping means closed on purpose because the next leader slot is far away" />
+    <gauge name="LastRttNanos" summary="Latest block engine HTTP/2 PING round trip, 0 if none since connect" />
+    <gauge name="RttSmoothedNanos" summary="Smoothed block engine HTTP/2 PING round trip (RFC 9002), 0 if none since connect" />
+    <gauge name="RttDeviationNanos" summary="Mean deviation of block engine HTTP/2 PING round trips (RFC 9002 rttvar), 0 if none since connect" />
+    <histogram name="MessageRxDelayNanos" min="100000" max="1000000000">
+        <summary>Local wall clock minus server timestamp per block engine message; includes clock skew, negative clamped to 0</summary>
+    </histogram>
+    <gauge name="TxnPending" deprecated="true" summary="Transactions buffered and waiting to be published" />
+    <counter name="TxnBufferFullDropped" summary="Transactions from the block engine dropped because the verify tiles were too slow to keep up" />
+</tile>
+
+<enum name="VerifyResult">
+    <int value="0" name="Success" label="Transaction verified successfully" />
+    <int value="1" name="BundlePeerFailed" label="Another transaction in the bundle failed" />
+    <int value="2" name="ParseFailed" label="Transaction failed to parse" />
+    <int value="3" name="Duplicate" label="Transaction was a duplicate" />
+    <int value="4" name="SignatureFailed" label="Transaction failed signature verification" />
+
+    <group name="Failure" values="BundlePeerFailed ParseFailed Duplicate SignatureFailed" />
+</enum>
+
+<tile name="verify">
+    <counter name="TxnProcessed" enum="VerifyResult" summary="Transactions processed, by result" />
+    <counter name="VoteGossipRx" deprecated="true" summary="Gossip vote transactions handled by this verify tile" />
+    <counter name="OwnVoteRx" deprecated="true" summary="Our own vote transactions received from txsend" />
+</tile>
+
+<enum name="DedupResult">
+    <int value="0" name="Success" label="Transaction was not a duplicate" />
+    <int value="1" name="BundlePeerFailed" label="Another transaction in the bundle failed" />
+    <int value="2" name="Duplicate" label="Transaction was a duplicate" />
+</enum>
+
+<tile name="dedup">
+    <counter name="TxnProcessed" enum="DedupResult" summary="Transactions processed, by result" />
+    <counter name="VoteGossipRx" deprecated="true" summary="Gossip vote transactions from pohh (Frankendancer only)" />
+</tile>
+
+<enum name="LutResolveResult">
+    <int value="-5" name="InvalidLookupIndex" label="The transaction referenced an index in a LUT that didn't exist" />
+    <int value="-4" name="AccountUninitialized" label="The account referenced as a LUT hasn't been initialized" />
+    <int value="-3" name="InvalidAccountData" label="The account referenced as a LUT couldn't be parsed" />
+    <int value="-2" name="InvalidAccountOwner" label="The account referenced as a LUT wasn't owned by the ALUT program ID" />
+    <int value="-1" name="AccountNotFound" label="The account referenced as a LUT couldn't be found" />
+    <int value="0" name="Success" label="Resolved successfully" />
+</enum>
+
+<enum name="ResolvTxnDropReason">
+    <int value="0" name="NoBank" label="No bank was available" />
+    <int value="1" name="BlockhashExpired" label="Blockhash expired" />
+    <int value="2" name="BundlePeerFailed" label="Another transaction in the bundle failed" />
+</enum>
+
+<enum name="StashRemoveReason">
+    <int value="0" name="Published" label="Published once its blockhash became known" />
+    <int value="1" name="Evicted" label="Evicted as the oldest entry to make room for a new one" />
+    <int value="2" name="Failed" label="Removed without publishing because LUT resolution failed or no bank was available" />
+</enum>
+
+<tile name="resolv">
+    <counter name="TxnDropped" enum="ResolvTxnDropReason" summary="Transactions dropped, by reason" />
+    <counter name="StashTxnInserted" summary="Transactions with an unknown blockhash added to the stash" />
+    <counter name="StashTxnRemoved" enum="StashRemoveReason" summary="Stashed transactions removed, by reason" />
+    <counter name="TxnLutResolveAttempted" enum="LutResolveResult" summary="Address lookup table resolution attempts, by result" />
+
+    <counter name="AccdbAccountReadonlyAcquired" enum="AccdbCacheClass" summary="Readonly accounts acquired from the account database, by cache size class of the account's current data size" />
+    <counter name="AccdbAccountCacheMissed" enum="AccdbCacheClass" summary="Accounts not found in the account database cache and read from disk, by cache size class" />
+    <counter name="AccdbAccountWaited" summary="Accounts that had to wait for another reader to finish loading them into the cache" />
+    <counter name="AccdbDiskReadBytes" summary="Bytes read from the account database file" />
+    <counter name="AccdbDiskRead" summary="Reads from the account database file" />
+    <counter name="AccdbCopiedBytes" summary="Account data bytes copied in memory between cache lines, staging buffers and callers; disk reads excluded" />
+</tile>
+
+<enum name="PackTxnInsertResult">
+    <!-- Keep in sync with FD_PACK_INSERT_* in fd_pack.h -->
+    <int value="-16" name="InstrTooManyAccounts" label="Transaction has an instruction that references too many accounts" />
+    <int value="-15" name="NonceConflict" label="Bundle with two conflicting durable nonce transactions" />
+    <int value="-14" name="AccountBlocklisted" label="Transaction uses an account on the account blocklist" />
+    <int value="-13" name="BundleBlocklisted" label="Transaction uses an account on the bundle blocklist" />
+    <int value="-12" name="InvalidNonce" label="Transaction is an invalid durable nonce transaction" />
+    <int value="-11" name="WriteSysvar" label="Transaction tries to write to a sysvar" />
+    <int value="-10" name="EstimationFailed" label="Estimating compute cost or fee failed" />
+    <int value="-9" name="DuplicateAccount" label="Transaction included an account address twice" />
+    <int value="-8" name="TooManyAccounts" label="Transaction tried to load too many accounts" />
+    <int value="-7" name="TooManyCu" label="Transaction requests too many CUs" />
+    <int value="-6" name="Expired" label="Transaction already expired" />
+    <int value="-5" name="LutUnsupported" label="Transaction loads accounts from a lookup table, which is not supported here" />
+    <int value="-4" name="Unaffordable" label="Fee payer's balance below transaction fee" />
+    <int value="-3" name="Duplicate" label="Pack aware of transaction with same signature" />
+    <int value="-2" name="NoncePriorityTooLow" label="Transaction's fee was too low given its compute unit requirement and another competing transactions that uses the same durable nonce" />
+    <int value="-1" name="PriorityTooLow" label="Transaction's fee was too low given its compute unit requirement and other competing transactions" />
+    <int value="0" name="NonvoteAdd" label="Transaction added to pending transactions" />
+    <int value="1" name="VoteAdd" deprecated="true" label="Simple vote transaction was added to pending transactions" />
+    <int value="2" name="NonvoteReplace" label="Transaction replaced a lower priority transaction" />
+    <int value="3" name="VoteReplace" deprecated="true" label="Simple vote transaction replaced a lower priority transaction" />
+    <int value="4" name="NonceNonvoteAdd" label="Durable nonce transaction added to pending transactions" />
+    <int value="5" name="Unused" deprecated="true" label="Never produced" />
+    <int value="6" name="NonceNonvoteReplace" label="Durable nonce transaction replaced a lower priority transaction, likely one that uses the same durable nonce" />
+    <group name="Rejected" values="InstrTooManyAccounts NonceConflict AccountBlocklisted BundleBlocklisted InvalidNonce WriteSysvar EstimationFailed DuplicateAccount TooManyAccounts TooManyCu Expired LutUnsupported Unaffordable Duplicate NoncePriorityTooLow PriorityTooLow" />
+    <group name="Replaced" values="NonvoteReplace NonceNonvoteReplace" />
+</enum>
+
+<enum name="PackTxnScheduleResult">
+    <int value="0" name="Taken" label="Pack included the transaction in the microblock" />
+    <int value="1" name="CuLimit" label="Pack skipped the transaction because it would have exceeded the block CU limit" />
+    <int value="2" name="ConflictFast" label="Pack skipped the transaction because of an account conflict found by the fast bitvector check" />
+    <int value="3" name="ByteLimit" label="Pack skipped the transaction because it would have exceeded the block data size limit" />
+    <int value="4" name="AllocLimit" label="Pack skipped the transaction because it would have exceeded the data allocation limit" />
+    <int value="5" name="WriteCost" label="Pack skipped the transaction because it would have caused a writable account to exceed the per-account block write cost limit" />
+    <int value="6" name="ConflictSlow" label="Pack skipped the transaction because of an account conflict found by the full check" />
+    <int value="7" name="WriteCostDeferred" label="Pack skipped the transaction because it exceeded the per-account block write cost limit too many times before" />
+</enum>
+
+<enum name="PackTxnDropReason">
+    <int value="0" name="Expired" label="TTL expired" />
+    <int value="1" name="AlreadyExecuted" label="Already executed in the replay or leader pipeline" />
+    <int value="2" name="PartialBundle" label="Part of a partial bundle" />
+</enum>
+
+<enum name="FecPollSkipReason">
+    <int value="0" name="SchedFull" label="The scheduler was full" />
+    <int value="1" name="ReassemblyEmpty" deprecated="true" label="The reassembly queue was empty" />
+    <int value="2" name="LeaderFreezeWait" label="Waiting for PoH to end our leader block" />
+    <int value="3" name="BankFull" label="The bank pool was full" />
+    <int value="4" name="LaneWait" label="A block's first FEC set waited for a staging lane" />
+</enum>
+
+<enum name="PackScheduleRegime">
+    <int value="0" name="None" label="No microblock: not leader, no transactions, no available execle" />
+    <int value="1" name="Txn" label="No microblock: not leader, transactions available, no available execle" />
+    <int value="2" name="Execle" label="No microblock: not leader, no transactions, execle available" />
+    <int value="3" name="TxnExecle" label="No microblock: not leader, transactions available, execle available" />
+    <int value="4" name="Leader" label="No microblock: leader, no transactions, no available execle" />
+    <int value="5" name="TxnLeader" label="No microblock: leader, transactions available, no available execle" />
+    <int value="6" name="ExecleLeader" label="No microblock: leader, no transactions, execle available" />
+    <int value="7" name="TxnExecleLeader" label="No microblock: leader, transactions available, execle available (all conflicting)" />
+    <int value="8" name="Microblock" label="Scheduled a microblock: not leader, no transactions, no available execle" />
+    <int value="9" name="TxnMicroblock" label="Scheduled a microblock: not leader, transactions available, no available execle" />
+    <int value="10" name="ExecleMicroblock" label="Scheduled a microblock: not leader, no transactions, execle available" />
+    <int value="11" name="TxnExecleMicroblock" label="Scheduled a microblock: not leader, transactions available, execle available" />
+    <int value="12" name="LeaderMicroblock" label="Scheduled a microblock: leader, no transactions, no available execle" />
+    <int value="13" name="TxnLeaderMicroblock" label="Scheduled a microblock: leader, transactions available, no available execle" />
+    <int value="14" name="ExecleLeaderMicroblock" label="Scheduled a microblock: leader, no transactions, execle available" />
+    <int value="15" name="TxnExecleLeaderMicroblock" label="Scheduled a microblock: leader, transactions available, execle available" />
+
+    <group name="AnyLeader" values="Leader TxnLeader ExecleLeader TxnExecleLeader LeaderMicroblock TxnLeaderMicroblock ExecleLeaderMicroblock TxnExecleLeaderMicroblock" />
+    <group name="AnyMicroblock" values="Microblock TxnMicroblock ExecleMicroblock TxnExecleMicroblock LeaderMicroblock TxnLeaderMicroblock ExecleLeaderMicroblock TxnExecleLeaderMicroblock" />
+    <group name="LeaderNoMicroblock" values="Leader TxnLeader ExecleLeader TxnExecleLeader" />
+</enum>
+
+<enum name="PendingTxnType">
+    <int value="1" name="Regular" label="Transactions in the main treap" />
+    <int value="2" name="Vote" label="Deprecated, always 0 since Firedancer v26.11." />
+    <int value="3" name="Conflicting" label="Transactions that write to a hotly-contended account" />
+    <int value="4" name="Bundle" label="Transactions that are part of a bundle" />
+    <int value="5" name="NextAuction" label="Transactions that are currently held waiting for the next auction" />
+</enum>
+
+<enum name="BundleCrankResult">
+    <int value="0" name="UpToDate" label="On-chain state was already up to date" />
+    <int value="1" name="Inserted" label="Inserted an initializer bundle to update the on-chain state" />
+    <int value="2" name="CreationFailed" label="Tried to insert an initializer bundle to update the on-chain state, but creation failed" />
+    <int value="3" name="InsertionFailed" label="Tried to insert an initializer bundle to update the on-chain state, but insertion failed" />
+</enum>
+
+<enum name="PackAuctionEndReason">
+    <int value="0" name="Limit" label="An auction ended because the block reached the auction's CU limit" />
+    <int value="1" name="Restarted" label="An auction ended because a new auction was started" />
+    <int value="2" name="Final" label="An auction ended because the final 10ms of our leader rotation began" />
+    <int value="3" name="SlotEnd" label="An auction ended because the leader slot ended" />
+</enum>
+
+<tile name="pack">
+    <histogram name="MicroblockScheduleDurationNanos" min="10" max="100000000" source="ticks">
+        <summary>Duration of scheduling one microblock</summary>
+    </histogram>
+    <histogram name="MicroblockScheduleEmptyDurationNanos" min="10" max="100000000" source="ticks">
+        <summary>Duration of discovering that no transaction is schedulable</summary>
+    </histogram>
+    <histogram name="TxnInsertDurationNanos" min="10" max="100000000" source="ticks">
+        <summary>Duration of inserting one transaction into the pending pool</summary>
+    </histogram>
+    <histogram name="MicroblockCompleteDurationNanos" min="10" max="100000000" source="ticks">
+        <summary>Duration of marking one microblock as complete</summary>
+    </histogram>
+    <histogram name="TxnPerMicroblock" min="0" max="64">
+        <summary>Transactions in a scheduled microblock, including both votes and non-votes</summary>
+    </histogram>
+    <histogram name="VotePerMicroblock" min="0" max="64" deprecated="true">
+        <summary>Simple vote transactions in a scheduled microblock</summary>
+    </histogram>
+    <counter name="TxnRx" summary="Transactions received from resolv, including bundle members" />
+    <counter name="TxnInsertAttempted" enum="PackTxnInsertResult" summary="Insert attempts, by result; bundle members are counted individually with the bundle's result" />
+    <counter name="ScheduleRegimeDurationNanos" enum="PackScheduleRegime" source="ticks" summary="Time pack spent, by scheduling regime" />
+
+    <counter name="TxnDropped" enum="PackTxnDropReason" summary="Transactions dropped from pack after insertion, by reason" />
+    <counter name="TxnEvicted" summary="Transactions evicted from pack to make room for others, including the bundle initializer transaction removed when a leader slot ends" />
+
+    <gauge name="TxnPendingUsed" enum="PendingTxnType" summary="Pending transactions in pack's pool, by type" />
+    <gauge name="TxnPendingCapacity" summary="Maximum pending transactions pack can hold" />
+
+    <gauge name="TxnPendingSmallestCost" summary="Lower bound on the cost of the cheapest pending transaction, 0 if none pending" />
+
+    <counter name="BlockMicroblockLimitReached" summary="Times pack did not schedule a microblock because the block microblock limit was reached" />
+    <counter name="BlockByteLimitReached" summary="Times pack did not schedule a microblock because the block byte limit was reached" />
+    <counter name="TxnScheduleAttempted" enum="PackTxnScheduleResult" summary="Times a pending transaction was considered for a microblock, by outcome; one transaction may be considered many times" />
+
+    <counter name="BundleCrankAttempted" enum="BundleCrankResult" summary="Times pack checked whether the bundle tip state needed cranking, by outcome" />
+
+    <gauge name="PreRotationBundlePending" summary="Bundles that arrived while not leader that pack is holding" />
+    <counter name="PreRotationBundleInserted" summary="Bundles that arrived while not leader that pack kept" />
+    <counter name="PreRotationBundleRejected" summary="Bundles that arrived while not leader that pack dropped because it was full of ones that declare at least as large a tip" />
+    <counter name="PreRotationBundleEvicted" summary="Bundles that arrived while not leader that pack dropped for one that declares a larger tip" />
+    <counter name="PreRotationBundleScheduled" summary="Bundles that arrived while not leader that pack scheduled" />
+    <counter name="AuctionStarted" summary="Batch auctions started" />
+    <counter name="AuctionCancelled" summary="Batch auctions skipped because the block was already at their CU limit" />
+    <counter name="AuctionEnded" enum="PackAuctionEndReason" summary="Batch auctions ended, by reason" />
+    <histogram name="AuctionDurationNanos" min="10000" max="100000000" source="ticks">
+        <summary>Duration that batch auctions ran for</summary>
+    </histogram>
+
+    <gauge name="BlockCost" summary="Cost units used in the current block, 0 if not packing a block" />
+    <histogram name="CostScheduledPerBlock" min="1000000" max="240000000">
+        <summary>Cost units scheduled for each block pack produced; can exceed the block limit because of rebates</summary>
+    </histogram>
+    <histogram name="CuRebatedPerBlock" min="1000000" max="240000000">
+        <!-- The switch from cost units to compute units here is deliberate: of the various cost units, only compute units can be rebated -->
+        <summary>Compute units rebated for each block pack produced. Compute units are rebated when a transaction fails prior to execution or requests more compute units than it uses</summary>
+    </histogram>
+    <histogram name="CostNetPerBlock" min="1000000" max="100000000">
+        <summary>Net cost units (scheduled minus rebated) in each block pack produced</summary>
+    </histogram>
+    <histogram name="CostPerBlockPct" min="0" max="100">
+        <summary>Percent of max_cost_per_block used by each block pack produced</summary>
+    </histogram>
+</tile>
+
+<enum name="TxnResult">
+    <int value="0" name="Success" label="Transaction executed successfully" />
+
+    <!-- Preflight and execution errors. This is just instruction
+         error, which can occur both when loading the transaction, and
+         when executing it. When loading, it occurs when executing the
+         compute budget program, or verifying precompiles. -->
+    <int value="1" name="InstructionError" label="An error occurred while processing an instruction" />
+
+    <!-- Preflight errors. These are errors in validation before we
+         begin actually executing the transaction in the virtual
+         machine. -->
+    <int value="2" name="AccountNotFound" label="The transaction fee payer address was not found" />
+    <int value="3" name="ProgramAccountNotFound" label="A program account referenced by the transaction was not found" />
+    <int value="4" name="InsufficientFundsForFee" label="The transaction fee payer did not have balance to pay the fee" />
+    <int value="5" name="InvalidAccountForFee" label="The transaction fee payer account is not owned by the system program, or has data that is not a nonce" />
+    <int value="6" name="AlreadyProcessed" label="The transaction has already been processed in a recent block" />
+    <int value="7" name="BlockhashNotFound" label="The transaction references a blockhash that is not recent, or advances a nonce with the wrong value" />
+    <int value="8" name="InvalidProgramForExecution" label="A program account referenced by the transaction was no executable." />
+    <int value="9" name="AddressLookupTableNotFound" label="The transaction references an ALUT account that does not exist or is inactive" />
+    <int value="10" name="InvalidAddressLookupTableOwner" label="The transaction references an ALUT account that is not owned by the ALUT program account" />
+    <int value="11" name="InvalidAddressLookupTableData" label="The transaction references an ALUT account that contains data which is not a valid ALUT" />
+    <int value="12" name="InvalidAddressLookupTableIndex" label="The transaction references an account offset from the ALUT which does not exist" />
+    <int value="13" name="MaxLoadedAccountsDataSizeExceeded" label="The total account data size of the loaded accounts exceeds the consensus limit" />
+    <int value="14" name="DuplicateInstruction" label="A compute budget program instruction was invoked more than once" />
+    <int value="15" name="InvalidLoadedAccountsDataSizeLimit" label="The compute budget program was invoked and set the loaded accounts data size to zero" />
+    <int value="16" name="NonceAlreadyAdvanced" label="The transaction references a nonce account that is already advanced" />
+    <int value="17" name="NonceAdvanceFailed" label="The transaction is a nonce transaction but the advance instruction was not valid or failed" />
+    <int value="18" name="NonceWrongBlockhash" label="The transaction is a nonce transaction but the blockhash is not the correct one" />
+    <int value="19" name="UnsupportedVersion" label="The transaction is a message version that is not supported by the current feature set" />
+    <int value="20" name="SanitizeFailure" label="The process for sanitizing the transaction failed" />
+
+    <!-- Preflight errors during replay. These are errors in validation
+         before we begin executing the transaction, which can only
+         occur during replay, as such transactions do not make it to
+         execution when we are leader. -->
+    <int value="21" name="AccountInUse" label="The transaction conflicts with another transaction in the microblock." />
+    <int value="22" name="AccountLoadedTwice" label="The transaction references the same account twice" />
+    <int value="23" name="SignatureFailure" label="The transaction had an invalid signature" />
+    <int value="24" name="TooManyAccountLocks" label="The transaction references too many accounts." />
+
+    <!-- Execution errors. These are errors which occur during actual
+         execution of the transaction, after it has been validated. -->
+    <int value="25" name="InsufficientFundsForRent" label="The transaction would leave an account with a lower balance than the rent-exempt minimum" />
+    <int value="26" name="UnbalancedTransaction" label="The total referenced account lamports before and after the transaction was unbalanced" />
+
+    <!-- Errors that aren't returned by the runtime execution itself,
+         but are used by execle as an additional reason transactions
+         might fail. -->
+    <int value="27" name="BundlePeer" label="The transaction was part of a bundle and an earlier transaction in the bundle failed" />
+    <group name="Failure" values="InstructionError AccountNotFound ProgramAccountNotFound InsufficientFundsForFee InvalidAccountForFee AlreadyProcessed BlockhashNotFound InvalidProgramForExecution AddressLookupTableNotFound InvalidAddressLookupTableOwner InvalidAddressLookupTableData InvalidAddressLookupTableIndex MaxLoadedAccountsDataSizeExceeded DuplicateInstruction InvalidLoadedAccountsDataSizeLimit NonceAlreadyAdvanced NonceAdvanceFailed NonceWrongBlockhash UnsupportedVersion SanitizeFailure AccountInUse AccountLoadedTwice SignatureFailure TooManyAccountLocks InsufficientFundsForRent UnbalancedTransaction BundlePeer" />
+</enum>
+
+<enum name="TxnLandingResult">
+    <int value="0" name="Success" label="Transaction landed and executed successfully" />
+    <int value="1" name="FeesOnly" label="Transaction landed, but was fees only and did not execute" />
+    <int value="2" name="Failed" label="Transaction landed, but failed to execute" />
+    <int value="3" name="Dropped" label="Transaction did not land" />
+</enum>
+
+<enum name="TxnVersion">
+    <int value="0" name="Legacy" label="Legacy transaction format" />
+    <int value="1" name="V0" label="Version 0 transaction format" />
+    <int value="2" name="V1" label="Version 1 transaction format" />
+</enum>
+
+<tile name="execle">
+    <counter name="TxnProcessed" enum="TxnResult" summary="Transactions loaded and executed, by result" />
+    <counter name="TxnProcessedByLanding" enum="TxnLandingResult" summary="Transactions processed, by whether and how they landed in the block" />
+    <counter name="TxnProcessedByVersion" enum="TxnVersion" summary="Transactions processed, by transaction version" />
+    <counter name="InstructionExecuted" summary="Top-level instructions executed" />
+    <counter name="CpiExecuted" summary="Cross-program invocations executed" />
+    <counter name="AccountLthashSkipped" summary="Committed writable accounts left byte-identical by their transaction, so their in-band lthash update was skipped" />
+    <counter name="BankSwitched" summary="Cache invalidations due to transaction execution from a different block" />
+    <counter name="CuConsumed" summary="Compute units consumed by executed transactions" />
+
+    <counter name="TxnRegimeDurationNanos" enum="TxnRegime" source="ticks" summary="Time per transaction, by phase; a phase counts only once the next phase starts, so dropped, fees-only and no-op transactions lose their trailing phases" />
+    <counter name="VmRegimeDurationNanos" enum="VmRegime" source="ticks" summary="Time in top-level BPF invocations, by phase, with CPI setup and commit split out; nested programs, including native CPIs, count as Interpreter; subset of TxnRegime Execute" />
+
+    <counter name="ProgcacheLookedUp" summary="Program cache lookups; equals Hit + Miss + lookups of invalid program accounts" />
+    <counter name="ProgcacheMiss" summary="Program cache misses, each followed by an insert or a spill" />
+    <counter name="ProgcacheWaited" summary="Program cache lookups that waited on another tile's in-flight load of the same program" />
+    <counter name="ProgcacheInsertRetried" summary="Program cache inserts that found no free slot in their size class on the first try and retried after eviction" />
+    <counter name="ProgcacheInsertedBytes" summary="Bytes inserted into the program cache" />
+    <counter name="ProgcacheSpilledBytes" summary="Bytes loaded into program cache spill memory" />
+    <counter name="ProgcacheEvictedBytes" summary="Bytes evicted from the program cache by insert eviction sweeps" />
+    <counter name="ProgcacheDurationNanos" source="ticks" summary="Time in program cache lookups, including waits on peer loads and insert, eviction and ELF load on a miss; superset of ProgcacheLoadDurationNanos" />
+    <counter name="ProgcacheLoaded" summary="Program ELF loads and verifications for the program cache, including failed verifications and spill-backed loads" />
+    <counter name="ProgcacheLoadDurationNanos" source="ticks" summary="Time spent loading programs" />
+    <counter name="ProgcacheHit" enum="ProgcacheClass" summary="Program cache hits, by size class" />
+    <counter name="ProgcacheInserted" enum="ProgcacheClass" summary="Programs inserted into the program cache, by size class" />
+    <counter name="ProgcacheEvicted" enum="ProgcacheClass" summary="Program cache slots reclaimed by an insert's eviction sweep, by size class (housekeeping preevicts are counted by the accdb tile)" />
+    <counter name="ProgcacheSpilled" enum="ProgcacheClass" summary="Programs loaded into spill memory because no cache slot could be freed, by size class" />
+
+    <counter name="AccdbAccountReadonlyAcquired" enum="AccdbCacheClass" summary="Readonly accounts acquired from the account database, by cache size class of the account's current data size" />
+    <counter name="AccdbAccountWritableAcquired" enum="AccdbCacheClass" summary="Writable accounts acquired from the account database, by cache size class of the account's current data size" />
+    <counter name="AccdbAccountEvicted" enum="AccdbCacheClass" summary="Accounts evicted from the account database cache to make space, by cache size class" />
+    <counter name="AccdbAccountNewCommitted" enum="AccdbCacheClass" summary="New account versions committed to the index, by destination cache size class" />
+    <counter name="AccdbAccountOverwriteCommitted" enum="AccdbCacheClass" summary="Account versions committed over an existing version of the same fork and generation, by destination cache size class" />
+    <counter name="AccdbAccountCacheMissed" enum="AccdbCacheClass" summary="Accounts not found in the account database cache and read from disk, by cache size class" />
+    <counter name="AccdbAccountWaited" summary="Accounts that had to wait for another reader to finish loading them into the cache" />
+    <counter name="AccdbBatchAcquired" summary="Batch acquire calls made by this tile" />
+    <counter name="AccdbCacheReserveRetried" summary="Spin retries while waiting to reserve cache lines for a transaction" />
+    <counter name="AccdbDiskReadBytes" summary="Bytes read from the account database file" />
+    <counter name="AccdbDiskRead" summary="Reads from the account database file" />
+    <counter name="AccdbDiskWrittenBytes" summary="Bytes written to the account database file" />
+    <counter name="AccdbDiskWritten" summary="Writes to the account database file" />
+    <counter name="AccdbCopiedBytes" summary="Account data bytes copied in memory between cache lines, staging buffers and callers; disk reads excluded" />
+    <counter name="TxncacheQueryMiss" summary="Transaction cache queries by this tile that found a page not in memory" />
+    <counter name="TxncacheInsertMiss" summary="Transaction cache inserts by this tile that found a page not in memory" />
+    <counter name="TxncacheOperationStalled" summary="Transaction cache queries and inserts by this tile that fell back to the exclusive lock, stalling every tile; pages they load are read while holding it" />
+    <histogram name="TxncacheQueryDurationNanos" min="10" max="100000000" source="ticks">
+        <summary>Duration of one transaction cache query</summary>
+    </histogram>
+    <histogram name="TxncacheInsertDurationNanos" min="10" max="100000000" source="ticks">
+        <summary>Duration of one transaction cache insert</summary>
+    </histogram>
+</tile>
+
+<enum name="ShredProcessResult">
+    <int value="-7" name="OwnLeaderEchoed" label="Turbine shred for a slot we led, echoed back to us by a relay" />
+    <int value="-6" name="LeaderUnknown" label="Shred was for a slot whose leader is unknown" />
+    <int value="-5" name="ParseFailed" label="Shred parsing failed" />
+    <!-- The following need to stay in sync with the #defines in
+         fd_fec_resolver.h -->
+    <int value="-4" name="Equivocated" label="Shred was equivocated with another shred" />
+    <int value="-3" name="Rejected" label="Shred was invalid for one of many reasons" />
+    <int value="-2" name="Ignored" label="Shred was ignored because we had already reconstructed the FEC set, or was for an old slot" />
+    <int value="-1" name="Duplicate" label="Shred was a duplicate of a previously received valid shred of an incomplete FEC set" />
+    <int value="0" name="Accepted" label="Shred accepted into an incomplete FEC set" />
+    <int value="1" name="Completed" label="Shred accepted and resulted in a valid, complete FEC set" />
+</enum>
+
+<tile name="shred">
+    <histogram name="DestPerUpdate" min="0" max="40200" deprecated="true">
+        <summary>Shred destinations in each cluster contact info update (Frankendancer only; on Firedancer see the gossip tile peer count)</summary>
+    </histogram>
+    <counter name="BatchAbandoned" summary="Microblock batches abandoned because we switched slots without finishing the current slot" />
+    <counter name="ParentBlockIdZeroed" summary="Leader blocks whose parent block_id was unknown, so the chained merkle root was zeroed" />
+    <histogram name="BatchSizeBytes" min="1024" max="65536">
+        <summary>Size of each microblock batch that is shredded</summary>
+    </histogram>
+    <histogram name="MicroblockPerBatch" min="2" max="256">
+        <summary>Microblocks in each microblock batch that is shredded</summary>
+    </histogram>
+    <histogram name="BatchShredDurationNanos" min="10000" max="10000000" source="ticks">
+        <summary>Duration of shredding one microblock batch</summary>
+    </histogram>
+    <histogram name="AddShredDurationNanos" min="10" max="1000000" source="ticks">
+        <summary>Duration of verifying and processing one shred received from the network</summary>
+    </histogram>
+    <histogram name="StoreFecSyncSpillDurationNanos" min="100" max="100000000" source="ticks">
+        <summary>Duration of synchronously spilling one FEC payload to the store</summary>
+    </histogram>
+    <counter name="Processed" enum="ShredProcessResult" summary="Shreds assigned to this tile that passed the initial parse, by processing result, plus received frags that failed the initial parse; InitialRejected and FecFatalRejected are subsets of Rejected" />
+    <counter name="FecIncompleteEvicted" summary="Incomplete FEC sets evicted from the resolver to make room for new ones" />
+    <counter name="InitialRejected" summary="Shreds rejected before any resources were allocated for the FEC set" />
+    <counter name="UnchainedRejected" deprecated="true" summary="Shreds rejected because they're not chained merkle shreds" />
+    <counter name="FecFatalRejected" summary="FEC sets rejected for reasons that cause the whole FEC set to become invalid" />
+    <counter name="RepairNonceFailed" summary="Shreds that looked like repair responses but had an incorrect nonce" />
+    <counter name="RepairRx" summary="Repair shreds received" />
+    <counter name="RepairRxBytes" summary="Bytes received from network packets with repair shreds, including network headers" />
+    <counter name="TurbineRx" summary="Turbine shreds received" />
+    <counter name="TurbineRxBytes" summary="Bytes received from network packets with turbine shreds, including network headers" />
+    <counter name="RepairCompletionAssisted" summary="FEC sets that completed with at least one repair shred contributing" />
+    <histogram name="RepairLeadDelayNanos" min="100000" max="10000000000" source="ticks">
+        <summary>Estimated time repair advanced FEC set completion: the delay from a repair-assisted completion until turbine had delivered as many shreds for that set as repair contributed. Counts arrivals rather than distinct indices, so turbine duplicates bias this low</summary>
+    </histogram>
+    <counter name="StoreFecSyncSpilled" summary="FEC payloads the shred tile spilled to the store synchronously because the store RAM cache was full" />
+    <counter name="StoreFecSyncSpilledBytes" summary="FEC payload bytes the shred tile spilled to the store synchronously" />
+</tile>
+
+<tile name="accdb">
+    <gauge name="AccountUsed" summary="Account versions in the index; every unrooted fork version counts" />
+    <gauge name="AccountCapacity" summary="Account versions the index can hold" />
+    <gauge name="ChunkUsed" summary="Fork list chunks in use" />
+    <gauge name="ChunkCapacity" summary="Fork list chunks the pool can hold" />
+    <counter name="AccountRelocated" summary="Accounts moved in the account database during compaction" />
+    <gauge name="DiskAllocatedBytes" summary="Allocated size of the account database file" />
+    <gauge name="DiskConsumedBytes" ambiguous-kind="true" summary="Bytes of the account database file written at least once, excluding never-written partition tail space" />
+    <gauge name="DiskUsedBytes" summary="Bytes of the account database file holding live data" />
+    <bool name="IsCompacting" summary="Whether a compaction is currently in progress" />
+    <counter name="CompactionRequested" summary="Compactions requested on the account database" />
+    <counter name="CompactionCompleted" summary="Compactions fully completed on the account database, less than or equal to the requested amount" />
+    <counter name="AccountRelocatedBytes" summary="Bytes moved in the account database during compaction" />
+
+    <counter name="AccountPreevicted" enum="AccdbCacheClass" summary="Dirty accounts written back and evicted by the background preevict pass, by size class; clean lines reclaimed are not counted" />
+    <counter name="DiskReadBytes" summary="Bytes read from the account database file by compaction and writeback" />
+    <counter name="DiskWrittenBytes" summary="Bytes written to the account database file by compaction and writeback" />
+    <counter name="WritebackWritten" summary="Write syscalls that wrote evicted cache lines back to the account database file" />
+    <counter name="CompactionWritten" summary="Writes that relocated a batch of records during compaction" />
+    <counter name="AccountVersionRemoved" summary="Account versions removed from the account database index" />
+
+    <gauge name="CacheClassUsed" enum="AccdbCacheClass" summary="Cache lines in use, by size class" />
+    <gauge name="CacheClassCapacity" enum="AccdbCacheClass" summary="Cache line capacity, by size class" />
+    <gauge name="CacheClassReserved" enum="AccdbCacheClass" ambiguous-kind="true" summary="Cache lines reserved by in-flight acquires, by size class; 0 when reservation tracking is disabled for the class" />
+    <bool name="IsCacheClassReservationTracked" enum="AccdbCacheClass" summary="Whether cache line reservations are tracked for each size class; untracked classes always have room for every joiner and read 0 in CacheClassReserved" />
+    <gauge name="CacheClassFreeTarget" enum="AccdbCacheClass" summary="Free cache lines the background preevict pass tries to restore, by size class" />
+    <gauge name="CacheClassFreeLowWater" enum="AccdbCacheClass" summary="Free cache line count below which the background preevict pass starts, by size class" />
+
+    <counter name="ProgcachePreevictedBytes" summary="Bytes reclaimed from the program cache by the background preevict pass" />
+    <counter name="ProgcachePreevicted" enum="ProgcacheClass" summary="Program cache slots reclaimed by the background preevict pass, by size class" />
+</tile>
+
+<enum name="ProgcacheClass">
+    <int value="0" name="Le128Kib" label="0-128 KiB" />
+    <int value="1" name="Le512Kib" label="128-512 KiB" />
+    <int value="2" name="Le1Mib" label="512 KiB-1 MiB" />
+    <int value="3" name="Le2Mib" label="1-2 MiB" />
+    <int value="4" name="Le4Mib" label="2-4 MiB" />
+    <int value="5" name="Le11Mib" label="4-11 MiB" />
+</enum>
+
+<enum name="AccdbCacheClass">
+    <int value="0" name="Le128B" label="0-128 B" />
+    <int value="1" name="Le512B" label="129-512 B" />
+    <int value="2" name="Le2Kib" label="513 B-2 KiB" />
+    <int value="3" name="Le8Kib" label="2-8 KiB" />
+    <int value="4" name="Le32Kib" label="8-32 KiB" />
+    <int value="5" name="Le128Kib" label="32-128 KiB" />
+    <int value="6" name="Le1Mib" label="128 KiB-1 MiB" />
+    <int value="7" name="Le10Mib" label="1-10 MiB" />
+</enum>
+
+<enum name="StagingLane">
+    <int value="0" name="Lane0" label="Staging lane 0" />
+    <int value="1" name="Lane1" label="Staging lane 1" />
+    <int value="2" name="Lane2" label="Staging lane 2" />
+    <int value="3" name="Lane3" label="Staging lane 3" />
+</enum>
+
+<enum name="SchedDeactivateReason">
+    <int value="0" name="NoChild" label="A block fully replayed and the block activated next, if any, was not its child" />
+    <int value="1" name="NoWork" label="A partially replayed block ran out of work to dispatch" />
+    <int value="2" name="Abandoned" label="A block was abandoned, other than by minority fork pruning" />
+    <int value="3" name="MinorityFork" label="A block was pruned for being on a minority fork (not also counted as Abandoned)" />
+    <int value="4" name="SpecYield" label="A block that could only speculate on out-of-band lthash additions gave way to another lane head's real work" />
+    <int value="5" name="SpecPoolFull" label="A partially replayed block owing out-of-band lthash additions had nothing to dispatch because the speculation pool had no free entry" />
+</enum>
+
+<enum name="SchedBlockStagingState">
+    <int value="0" name="Staged" label="Added as staged" />
+    <int value="1" name="Unstaged" label="Added as unstaged" />
+    <int value="2" name="Dead" label="Added as the dead child of a dead block, never dispatched" />
+</enum>
+
+<enum name="SchedLutResolveResult">
+    <int value="0" name="Success" label="Address lookup tables expanded successfully" />
+    <int value="1" name="Failed" label="Address lookup table expansion failed" />
+</enum>
+
+<enum name="SchedLthashWriteType">
+    <int value="0" name="Parsed" label="Declared writable accounts of parsed transactions, as handed to the dispatcher" />
+    <int value="1" name="BlockStart" label="Accounts registered by start-of-block processing" />
+    <int value="2" name="LateLut" label="Writable lookup table accounts registered at transaction completion" />
+    <int value="3" name="Demoted" label="Accounts re-registered when their block was demoted" />
+    <int value="4" name="SpecGivenUp" label="Accounts re-registered when a speculative addition was given up" />
+</enum>
+
+<enum name="SchedLthashWriteResult">
+    <int value="0" name="FirstWrite" label="First write to the account since its last addition pseudo transaction, which makes the block owe it an addition" />
+    <int value="1" name="Coalesced" label="Write to an account the block already owed an addition for" />
+</enum>
+
+<enum name="SchedLthashWorkType">
+    <int value="0" name="AddOwed" label="Additions owed by abandoned blocks, never created" />
+    <int value="1" name="AddPending" label="Pseudo transactions of abandoned blocks, never surfaced" />
+    <int value="2" name="AddApplied" label="Additions in the delta of an abandoned or demoted block, net of undone" />
+    <int value="3" name="SubQueued" label="Subtractions of abandoned blocks, never dispatched" />
+    <int value="4" name="SubApplied" label="Subtractions in the delta of an abandoned or demoted block" />
+    <int value="5" name="AddHeld" label="Additions of abandoned blocks that were batched behind a transaction and never reached a tile" />
+    <int value="6" name="InbandAddOwed" label="Additions owed by blocks that picked in-band hashing, never created" />
+    <int value="7" name="InbandSubQueued" label="Subtractions of blocks that picked in-band hashing, never dispatched" />
+</enum>
+
+<enum name="SchedLthashTaskType">
+    <int value="0" name="Sub" label="Subtraction tasks, each a batch of accounts hashed on the parent fork" />
+    <int value="1" name="Add" label="Addition tasks, each a batch of accounts hashed on the block's fork" />
+</enum>
+
+<tile name="replay">
+    <gauge name="IdentityBalanceLamports" summary="Identity account balance at the optimistically confirmed slot, or the finalized slot under Alpenglow" />
+    <gauge name="ActiveStakeLamports" summary="Our active stake at the optimistically confirmed slot, or the finalized slot under Alpenglow" />
+    <gauge name="ClusterActiveStakeLamports" summary="Cluster active stake at the optimistically confirmed slot, or the finalized slot under Alpenglow" />
+    <gauge name="EpochCredits" ambiguous-kind="true" summary="Credits our vote account earned this epoch, as of the optimistically confirmed slot, or the finalized slot under Alpenglow, where they are lamport-denominated reward credits" lint-allow="plural vocab" />
+    <bool name="IsVoteAccountInadmissible" summary="Whether our vote account's stake is not admitted: at the optimistically confirmed slot it fails the validator admission ticket filter (missing, below the V4 rent-exempt minimum, or not V4 with a BLS pubkey), or it passes but has not yet been admitted at an epoch boundary" />
+    <gauge name="LastRewardedVoteSlot" summary="Latest slot for which our vote appears in a reward certificate, 0 if none observed" />
+
+    <histogram name="StoreQueryDurationNanos" min="10" max="1000000" source="ticks">
+        <summary>Duration of ingesting one queried FEC set into the scheduler</summary>
+    </histogram>
+    <counter name="StoreFecQueried" summary="FEC sets queried from the store" />
+    <counter name="StoreFecQueryMissed" summary="FEC set store queries that found no entry" />
+    <counter name="StoreFecSpilled" summary="FEC payloads spilled from the store RAM cache to disk" />
+    <counter name="StoreFecSpilledBytes" summary="FEC payload bytes spilled from the store RAM cache to disk" />
+    <counter name="StoreFecSpillRead" summary="Spilled FEC payloads read from disk" />
+    <counter name="StoreFecSpillReadBytes" summary="Spilled FEC payload bytes read from disk" />
+    <gauge name="StoreFecCacheUsed" summary="FEC payload slots in use in the store RAM cache" />
+    <gauge name="StoreFecCacheCapacity" summary="FEC payload capacity of the store RAM cache" />
+    <gauge name="StoreFecCachePinned" ambiguous-kind="true" summary="FEC payload views currently pinned against eviction" />
+    <counter name="TxncachePageMiss" summary="Transaction cache lookups under the read lock that found their page not resident" />
+    <counter name="TxncachePageSpilled" summary="Dirty transaction cache pages written to the spill file on eviction" />
+    <counter name="TxncachePageSpillRead" summary="Transaction cache pages read back from the spill file" />
+    <counter name="TxncacheFrameEvicted" summary="Transaction cache frames evicted to load another page" />
+    <counter name="TxncacheSpillDurationNanos" source="ticks" summary="Time in transaction cache spill file reads and writes" />
+    <counter name="TxncacheLockReadWaitDurationNanos" source="ticks" summary="Time all tiles spent waiting to take the transaction cache shared lock" />
+    <counter name="TxncacheLockWriteWaitDurationNanos" source="ticks" summary="Time all tiles spent waiting to take the transaction cache exclusive lock" />
+    <gauge name="TxncachePageUsed" summary="Transaction cache logical pages in use, resident or spilled" />
+    <gauge name="TxncachePageCapacity" summary="Maximum transaction cache logical pages" />
+    <gauge name="TxncacheFrameUsed" summary="Transaction cache in-memory frames holding a page" />
+    <gauge name="TxncacheFrameCapacity" summary="Transaction cache in-memory frames, from runtime.transaction_cache_size_mib" />
+    <gauge name="StakeDelegationRootUsed" summary="Rooted stake delegations held in memory" />
+    <gauge name="StakeDelegationRootCapacity" summary="Rooted stake delegations that fit in memory, from runtime.stake_delegation_cache_cnt" />
+    <gauge name="StakeDelegationRootDiskCount" summary="Rooted stake delegations currently spilled to disk" />
+    <gauge name="StakeDelegationDeltaUsed" summary="Unrooted stake delegation fork deltas held in memory" />
+    <gauge name="StakeDelegationDeltaCapacity" summary="Unrooted stake delegation fork deltas that fit in memory" />
+    <gauge name="StakeDelegationDeltaDiskCount" summary="Unrooted stake delegation fork deltas currently spilled to disk" />
+    <counter name="StakeDelegationRootSpilled" summary="Rooted stake delegations written to disk because the in-memory root pool was full" />
+    <counter name="StakeDelegationDeltaSpilled" summary="Stake delegation fork deltas written to disk because the in-memory delta pool was full" />
+    <counter name="StakeDelegationDiskRead" summary="Reads from the stake delegation spill file by all tiles" />
+    <counter name="StakeDelegationDiskWritten" summary="Writes to the stake delegation spill file by all tiles" />
+    <counter name="StakeDelegationDiskDurationNanos" source="ticks" summary="Time all tiles spent in stake delegation spill file reads and writes" />
+
+    <bool name="IsCaughtUp" summary="Whether replay has caught up to the cluster tip; set once per run, never cleared" />
+    <gauge name="RootSlot" summary="Most recent consensus root, 0 if none" />
+    <gauge name="RootSlotDistance" summary="Slots between the current reset slot and our root" />
+    <gauge name="LeaderSlot" summary="Slot at which we are currently leader, or 0 if none" />
+    <gauge name="NextLeaderSlot" summary="Slot at which we are next leader, or 0 if none. If we are currently leader, this is the same as the current leader slot" />
+    <gauge name="ResetSlot" summary="Slot replay last reset to (the newest replayed slot or parent-ready parent); can decrease" />
+    <gauge name="BankCapacity" summary="Maximum number of banks we can have alive" />
+    <gauge name="BankUsed" summary="Banks we currently have alive" />
+
+    <gauge name="ReassemblyFree" deprecated="true" summary="Free FEC sets in the reassembly queue, 0 under Alpenglow (no reassembly queue)" />
+    <gauge name="LastReassemblyDequeuedSlot" summary="Slot of the FEC set most recently dequeued from reassembly for replay, 0 if none" />
+    <gauge name="LastReassemblyDequeuedFecIndex" summary="FEC set index of the FEC set most recently dequeued from reassembly for replay; read with LastReassemblyDequeuedSlot" lint-allow="sentinel" />
+
+    <gauge name="SchedActiveBankIndex" summary="Bank pool index the replay scheduler is dispatching work for, ULONG_MAX if none" />
+    <gauge name="SchedLastDispatchBankIndex" summary="Bank pool index the replay scheduler last dispatched work for, ULONG_MAX if none" />
+    <time name="SchedLastDispatchTime" summary="Wall-clock time the replay scheduler last dispatched work, 0 if never" />
+    <gauge name="SchedStagingLaneUsed" summary="Staging lanes currently occupied in the replay scheduler. Up to four staging lanes can be occupied at once" />
+    <gauge name="SchedStagingLanePeak" summary="High watermark of staging lanes that were at one point occupied in the replay scheduler" />
+    <gauge name="SchedStagingLaneHeadBankIndex" enum="StagingLane" summary="Bank pool index at the head of each replay staging lane, ULONG_MAX if the lane is empty" />
+    <gauge name="SchedTxnPoolUsed" summary="Transaction pool entries held by the replay scheduler, from parse until release" />
+    <gauge name="SchedTxnPoolCapacity" summary="Maximum transactions the replay scheduler can hold" />
+    <gauge name="SchedMicroblockPoolUsed" summary="Microblocks available to be scheduled in the replay scheduler" />
+    <gauge name="SchedMicroblockPoolCapacity" summary="Maximum microblocks the replay scheduler can hold" />
+    <gauge name="SchedBlockPoolUsed" summary="Blocks alive in the replay scheduler" />
+    <gauge name="SchedBlockPoolCapacity" summary="Maximum blocks the replay scheduler can track" />
+    <counter name="SchedBlockAdded" enum="SchedBlockStagingState" summary="Blocks added to the replay scheduler, by staging state" />
+    <counter name="SchedBlockReplayed" summary="Blocks the replay scheduler considers fully replayed" />
+    <counter name="SchedBlockAbandoned" summary="Blocks the replay scheduler abandoned for any reason" />
+    <counter name="SchedBlockRejected" summary="Blocks the replay scheduler found invalid while parsing or verifying PoH; also counted in SchedBlockAbandoned once drained; replay-tile verdicts not counted" />
+    <counter name="SchedBlockPromoted" summary="Blocks the replay scheduler promoted from unstaged to a staging lane" />
+    <counter name="SchedBlockDemoted" summary="Blocks the replay scheduler demoted from a staging lane to unstaged" />
+    <counter name="SchedTxnPromoted" summary="Transactions the replay scheduler moved into a staging lane when it promoted their block" />
+    <counter name="SchedBlockDeactivated" enum="SchedDeactivateReason" summary="Times the replay scheduler stopped dispatching a block, by reason" />
+    <counter name="SchedBlockInbandPicked" summary="Blocks that fell back to in-band lthash because every demotion reservation was in use" />
+    <counter name="SchedLaneSwitched" summary="Times the replay scheduler activated a block on a different fork than the previously active block" />
+    <counter name="SchedLanePromoted" summary="Times the replay scheduler promoted a block onto a staging lane" />
+    <counter name="SchedLaneDemoted" summary="Times the replay scheduler demoted a block from a staging lane" />
+    <counter name="SchedForkObserved" summary="Forks the replay scheduler has observed" />
+    <counter name="SchedTxnLutResolveAttempted" enum="SchedLutResolveResult" summary="Transactions with address lookup tables the replay scheduler tried to resolve, by result" />
+    <counter name="SchedTxnParsedAbandoned" summary="Transactions that were parsed but ended up being in abandoned blocks" />
+    <counter name="SchedTxnExecutedAbandoned" summary="Transactions that were executed but ended up being in abandoned blocks" />
+    <counter name="SchedTxnDoneAbandoned" summary="Transactions that were fully replayed but ended up being in abandoned blocks" />
+    <counter name="SchedTxnInFlightIntegralNanos" source="ticks" summary="Integral of in-flight transactions over time (transaction-nanoseconds); divide by SchedTxnBusyDurationNanos for the average in-flight count" />
+    <counter name="SchedTxnBusyDurationNanos" source="ticks" summary="Time the replay scheduler had at least one transaction in flight" />
+    <counter name="SchedTxnIdleDurationNanos" source="ticks" summary="Time the replay scheduler had no transaction in flight" />
+    <counter name="SchedTxnParsed" summary="Transactions the replay pipeline has parsed" />
+    <counter name="SchedTxnExecuted" summary="Transactions the replay pipeline has executed" />
+    <counter name="SchedTxnSignatureVerified" summary="Transactions the replay pipeline has sigverified" />
+    <counter name="SchedTxnPohMixed" summary="Transactions the replay pipeline has performed PoH mixin on" />
+    <counter name="SchedTxnDone" summary="Transactions that were fully replayed" />
+    <counter name="SchedMicroblockParsed" summary="Microblocks the replay pipeline has parsed" />
+    <counter name="SchedMicroblockHashed" summary="Microblocks the replay pipeline has fully hashed" />
+    <counter name="SchedMicroblockDone" summary="Microblocks that were fully replayed" />
+    <counter name="SchedIngestedBytes" summary="Bytes the replay scheduler has ingested" />
+    <counter name="SchedTrailingSkippedBytes" summary="Trailing bytes of a block the replay scheduler ingested but did not parse" />
+    <counter name="SchedDroppedBytes" summary="Bytes the replay scheduler refused to ingest because the block was abandoned" />
+    <counter name="SchedFecIngested" summary="FEC sets the replay scheduler has been given" />
+    <counter name="SchedLthashWriteObserved" enum="SchedLthashWriteResult" summary="Writes the replay scheduler saw for out-of-band lthash, by result" />
+    <counter name="SchedLthashWriteObservedByType" enum="SchedLthashWriteType" summary="Writes the replay scheduler saw for out-of-band lthash, the same as SchedLthashWriteObserved, by type" />
+    <counter name="SchedLthashAddCreated" summary="Out-of-band lthash addition pseudo transactions the dispatcher handed back" />
+    <counter name="SchedLthashAddSurfaced" summary="Addition pseudo transactions the dispatcher handed out as ready" />
+    <counter name="SchedLthashAddStaleSurfaced" summary="Addition pseudo transactions surfaced after a later write made them stale, completed without hashing" />
+    <counter name="SchedLthashAddDispatched" summary="Additions handed to an exec tile" />
+    <counter name="SchedLthashAddStaleDropped" summary="Addition results dropped because a later write made them stale while on the tile" />
+    <counter name="SchedLthashAddApplied" summary="Addition results added to a block's delta" />
+    <counter name="SchedLthashAddUndone" summary="Applied additions subtracted back out after a later write" />
+    <counter name="SchedLthashSpecCreated" summary="Speculative additions created" />
+    <counter name="SchedLthashSpecApplied" summary="Speculative additions applied; a subset of SchedLthashAddApplied" />
+    <counter name="SchedLthashSpecInvalidated" summary="Speculative additions invalidated before they applied" />
+    <counter name="SchedLthashSubOwed" summary="Lane map entries inserted, each owing one out-of-band lthash subtraction" />
+    <counter name="SchedLthashSubDispatched" summary="Subtractions handed to an exec tile" />
+    <counter name="SchedLthashSubApplied" summary="Subtraction results subtracted from a block's delta" />
+    <counter name="SchedLthashAccountFrozen" summary="Accounts whose out-of-band lthash subtraction and addition are in the delta of a block whose end task completed" />
+    <counter name="SchedLthashWorkDropped" enum="SchedLthashWorkType" summary="Out-of-band lthash work discarded when a block was abandoned, demoted, or switched to in-band hashing, by type" />
+    <counter name="SchedLthashTaskDispatched" enum="SchedLthashTaskType" summary="Out-of-band lthash tasks handed to exec tiles, each a batch of the accounts SchedLthashSubDispatched and SchedLthashAddDispatched count, by type" />
+    <counter name="SchedLthashBatchHeld" summary="Out-of-band lthash addition batches held because a transaction or standalone speculation surfaced behind them" />
+    <counter name="SchedLthashBatchIdleWaited" summary="Dispatch polls that held an out-of-band lthash addition batch because too few exec tiles were idle" />
+
+    <counter name="BankFrozen" summary="Banks frozen, including our own leader blocks" />
+    <gauge name="ChainTxnHeight" ambiguous-kind="true" summary="Transactions from genesis through the last replayed block, 0 if none; drops on a fork switch" />
+
+    <counter name="FecPollSkipped" enum="FecPollSkipReason" summary="Replay loop iterations that processed no FEC set, by reason" />
+    <counter name="FecParentMissingDropped" summary="FEC sets dropped because replay could not resolve the block's parent (Alpenglow), which was dropped on a dead lineage, evicted with its tracking slot reused, or rooted past" />
+    <counter name="FecRootedPastSkipped" summary="Repair FEC sets of a slot at or below the published root, or of a block whose parent is below it, skipped rather than dropped: no redelivery can replay them" />
+    <counter name="RootAdvanceDeferred" summary="Times the storage root could not advance to the consensus root yet" />
+    <counter name="LeaderWindowAlreadyProduced" summary="Leader windows given up because the cluster already produced one of their slots, eg. our own past slots replayed after a restart (Alpenglow)" />
+    <counter name="LeaderWindowSuperseded" summary="Leader windows given up after votor sent them because certificates already let a later window start (Alpenglow)" />
+
+    <counter name="ProgcacheRooted" summary="Program cache entries rooted" />
+    <gauge name="ProgcacheClassUsed" enum="ProgcacheClass" summary="Program cache value slots in use, by size class" />
+    <gauge name="ProgcacheClassCapacity" enum="ProgcacheClass" summary="Program cache value capacity, by size class" />
+
+    <counter name="AccdbAccountReadonlyAcquired" enum="AccdbCacheClass" summary="Readonly accounts acquired from the account database, by cache size class of the account's current data size" />
+    <counter name="AccdbAccountWritableAcquired" enum="AccdbCacheClass" summary="Writable accounts acquired from the account database, by cache size class of the account's current data size" />
+    <counter name="AccdbAccountEvicted" enum="AccdbCacheClass" summary="Accounts evicted from the account database cache to make space, by cache size class" />
+    <counter name="AccdbAccountNewCommitted" enum="AccdbCacheClass" summary="New account versions committed to the index, by destination cache size class" />
+    <counter name="AccdbAccountOverwriteCommitted" enum="AccdbCacheClass" summary="Account versions committed over an existing version of the same fork and generation, by destination cache size class" />
+    <counter name="AccdbAccountCacheMissed" enum="AccdbCacheClass" summary="Accounts not found in the account database cache and read from disk, by cache size class" />
+    <counter name="AccdbAccountWaited" summary="Accounts that had to wait for another reader to finish loading them into the cache" />
+    <counter name="AccdbBatchAcquired" summary="Batch acquire calls made by this tile" />
+    <counter name="AccdbCacheReserveRetried" summary="Spin retries while waiting to reserve cache lines for a transaction" />
+    <counter name="AccdbDiskReadBytes" summary="Bytes read from the account database file" />
+    <counter name="AccdbDiskRead" summary="Reads from the account database file" />
+    <counter name="AccdbDiskWrittenBytes" summary="Bytes written to the account database file" />
+    <counter name="AccdbDiskWritten" summary="Writes to the account database file" />
+    <counter name="AccdbCopiedBytes" summary="Account data bytes copied in memory between cache lines, staging buffers and callers; disk reads excluded" />
+
+    <bool name="IsRuntimeLoaded" summary="Whether the runtime has loaded a bank and can replay" />
+</tile>
+
+<enum name="RepairRequestType">
+    <int value="0" name="Pong" label="Pong" />
+    <int value="1" name="WindowIndex" label="Shred at an index" />
+    <int value="2" name="HighestWindowIndex" label="Highest shred at or above an index" />
+    <int value="3" name="Orphan" label="Ancestors of an orphan slot" />
+    <int value="4" name="ParentFecSetCount" label="Parent and FEC set count of a block (Alpenglow)" />
+    <int value="5" name="FecSetRoot" label="Merkle root of a FEC set (Alpenglow)" />
+    <int value="6" name="WindowIndexForBlockId" label="Shred at an index of a specific block (Alpenglow)" />
+</enum>
+
+<enum name="ShredResponseMatchResult">
+    <int value="0" name="ForBlockId" label="Response to a pending WindowIndexForBlockId request" />
+    <int value="1" name="SlotIndex" label="Response to a pending WindowIndex or HighestWindowIndex request" />
+    <int value="2" name="Unmatched" label="Matched no pending request: a duplicate, or an answer to an expired or evicted request" />
+    <int value="3" name="Eqvoc" label="Repair response that showed the slot's leader equivocating, dropped before matching; only unverified-nonce HighestWindowIndex or Orphan replies" />
+</enum>
+
+<enum name="RepairResponseType">
+    <int value="0" name="Ping" label="Ping sent to a requester not yet in the ping cache" />
+    <int value="1" name="WindowIndex" label="Shred at an index" />
+    <int value="2" name="HighestWindowIndex" label="Highest shred at or above an index" />
+    <int value="3" name="Orphan" label="Shred from an ancestor of an orphan slot" />
+    <int value="4" name="ParentFecSetCount" label="Parent and FEC set count of a block (Alpenglow)" />
+    <int value="5" name="FecSetRoot" label="Merkle root of a FEC set (Alpenglow)" />
+    <int value="6" name="WindowIndexForBlockId" label="Shred at an index of a specific block (Alpenglow)" />
+</enum>
+
+<enum name="PingRejectReason">
+    <int value="0" name="Malformed" label="Failed to decode" />
+    <int value="1" name="UnknownPeer" label="Sender is not a known peer" />
+    <int value="2" name="SignatureFailed" label="Signature did not verify" />
+    <int value="3" name="SignUnavailable" label="Pong not sent: signing halted for an identity switch, or no free sign slot" />
+    <int value="4" name="AddressMismatch" label="Pong not sent: sender address differs from the peer's gossip address" />
+    <int value="5" name="Unsolicited" label="Pong not sent: no request was sent to the peer within the ping TTL" />
+</enum>
+
+<enum name="TimeoutDeferReason">
+    <int value="0" name="TurbineActive" label="HighestWindowIndex put back: turbine delivered a FEC set of the slot within the eager wait" />
+    <int value="1" name="AllReceived" label="FEC set request put back: every data shred arrived, the set has not completed" />
+</enum>
+
+<tile name="repair">
+    <counter name="PktTx" summary="Network packets sent, including requests, pings and pongs" />
+    <counter name="RequestTx" enum="RepairRequestType" summary="Signed repair messages queued, by type; window types send one per missing shred (up to 32), others one per attempt" />
+    <gauge name="HighestDeliveredSlot" summary="Highest slot fully delivered to replay, 0 if none" />
+    <gauge name="HighestReceivedSlot" summary="Highest slot a shred was received for, 0 if none" />
+    <gauge name="FirstTurbineSlot" summary="First turbine slot seen, the catchup target, 0 if none" />
+    <gauge name="CatchupSlot" summary="Highest slot past the window with a verified cert, the staked catchup target, 0 if none" />
+    <gauge name="BlockPending" summary="Blocks in the eager, notar and final block treaps, waiting for discovery" />
+    <gauge name="RequestInFlight" summary="Pending request attempts awaiting a response; a hedge is another attempt" />
+    <counter name="FecDelivered" summary="FEC sets published to replay" />
+    <counter name="ShredOldIgnored" summary="Shreds received at or below the root, ignored" />
+    <counter name="ShredRx" enum="ShredResponseMatchResult" summary="Data shreds received as repair responses, by the pending request they matched" />
+    <counter name="MetaRx" summary="Alpenglow repair metadata responses received" />
+    <counter name="MetaMalformedRejected" summary="Metadata responses that failed to decode" />
+    <counter name="MetaUnsolicitedRejected" summary="Metadata responses matching no outstanding request" />
+    <counter name="ParentFecSetCountAccepted" summary="ParentFecSetCount responses accepted" />
+    <counter name="ParentFecSetCountFailed" summary="ParentFecSetCount responses that failed verification" />
+    <counter name="FecSetRootAccepted" summary="FecSetRoot responses accepted" />
+    <counter name="FecSetRootFailed" summary="FecSetRoot responses that failed verification" />
+    <counter name="ReplayRootAdvancedRx" summary="Root advanced messages received from replay" />
+    <counter name="ReplayMissingFecRx" summary="Missing FEC messages received from replay, each a from-root reconsume" />
+    <counter name="PingRejected" enum="PingRejectReason" summary="Pings rejected, by reason" />
+    <histogram name="ResponseLatencyNanos" min="10000000" max="1000000000">
+        <summary>Time from sending a repair request to receiving its response</summary>
+    </histogram>
+    <histogram name="RetryDelayNanos" min="10000000" max="60000000000">
+        <summary>Delay scheduled before a request's next attempt: its peer's hedge time, 16.8 ms to 100 ms, 16.8 ms after an escape</summary>
+    </histogram>
+    <gauge name="TimeoutPending" summary="Timeouts in the eager, notar and final timeout queues" />
+    <counter name="TimeoutCancelled" summary="Timeouts dropped because their block is gone or their work is done" />
+    <counter name="TimeoutNoPeerDeferred" summary="Timeouts deferred because no peer could be picked" />
+    <counter name="RequestHedged" summary="Request attempts after the first for the same timer" />
+    <counter name="RequestExpired" summary="Pending requests with no response after about 1 s (PENDING_TTL); a peer is banned for 10 s after 32 in a row, pending-pool evictions not counted" />
+    <counter name="RequestByIdExpired" summary="WindowIndexForBlockId requests that expired unanswered, at or above the root" />
+    <counter name="RequestStuckEscaped" summary="Retries sent to a random staked peer because 3 attempts in a row brought no new shred of the FEC set" />
+    <counter name="RequestLateRetried" summary="Request attempts sent after 3 or more earlier attempts for the same timer" />
+    <histogram name="EscapePeerHedgeDelayNanos" min="10000000" max="10000000000">
+        <summary>Uncapped hedge time (srtt+4*rttvar, 100 ms if unmeasured) of each staked peer an escaped retry was sent to</summary>
+    </histogram>
+    <counter name="PeerByIdBanned" summary="Peers banned for 10 s after 4 WindowIndexForBlockId requests in a row expired, whatever their other replies" />
+    <counter name="PingProbeTx" summary="Requests sent to elicit a ping from a peer with a new address" />
+    <gauge name="EagerDelayNanos" summary="Cluster-wide wait for turbine before a missing FEC set is repaired (srtt+4*rttvar, clamped to 20-250 ms; 250 ms until sampled)" />
+    <gauge name="SignRequestPending" summary="Messages in the sign pool waiting for a signature from the sign tiles" />
+    <counter name="TimeoutNoStakedPeerDeferred" summary="Of TimeoutNoPeerDeferred, retries of a block not known only from turbine, which pick only staked peers: every staked peer was banned, without an address or at its in-flight limit" />
+    <counter name="TimeoutDeferred" enum="TimeoutDeferReason" summary="Timeouts put back without sending a request, by reason, one per deferral" />
+    <counter name="TimeoutQueueFullDropped" summary="Timeouts dropped because their role's timeout queue was full; the block goes back to its treap and the work is discovered again" />
+    <counter name="TimeoutQueueFullPaused" summary="Blocks whose discovery stopped because their role's timeout queue filled; the block goes back to its treap and its remaining FEC sets are queued later" />
+    <counter name="SigningHalted" summary="Identity switches that halted signing; no request, ping or pong is signed until the switch completes and unhalts" />
+    <gauge name="TimeoutOverdueNanos" summary="Time the earliest due timeout has waited past its due time when metrics were written, 0 if none is due; grows while signing is halted or fewer than 40 sign slots are free" />
+    <gauge name="FirstCertSlot" summary="First certified slot in the window seen by a staked node, which starts its catchup, 0 if none yet" />
+</tile>
+
+<enum name="RequestMalformedReason">
+    <int value="0" name="TooSmall" label="Packet shorter than a message tag" />
+    <int value="1" name="UnsupportedPing" label="Ping sent to the repair server port" />
+    <int value="2" name="UnknownTag" label="Unknown or unsupported message tag" />
+    <int value="3" name="WrongSize" label="Message size does not match its tag" />
+    <int value="4" name="UnsupportedAncestorHashes" label="Ancestor hashes request, which is not served" />
+</enum>
+
+<enum name="RequestDropReason">
+    <int value="0" name="SignatureFailed" label="Signature failed to verify" />
+    <int value="1" name="FromSelf" label="Sent by our own identity" />
+    <int value="2" name="WrongRecipient" label="Addressed to another identity" />
+    <int value="3" name="TimestampSkew" label="Timestamp outside the accepted window" />
+    <int value="4" name="PongTokenInvalid" label="Pong token outdated or invalid" />
+    <int value="5" name="ShredIndexInvalid" label="Shred index past the end of a block" />
+    <int value="6" name="FecSetIndexInvalid" label="FEC set index unaligned or past the end of the block" />
+</enum>
+
+<enum name="DiskReadResult">
+    <int value="0" name="Success" label="Read served from the store" />
+    <int value="1" name="Miss" label="Not in the store" />
+    <int value="2" name="Busy" label="Index binding or ring cell changed during the read" />
+    <int value="3" name="ScanLimit" label="Cached highest-shred bound was no longer readable" />
+</enum>
+
+<tile name="rserve">
+    <counter name="RequestRx" enum="RepairRequestType" summary="Requests with a supported tag and correct size (pongs on tag alone), by type, before identity, signature and ping checks" />
+    <counter name="RequestRxBytes" summary="Bytes of incoming repair request payloads" />
+    <counter name="RequestMalformed" enum="RequestMalformedReason" summary="Packets dropped before parsing, by reason" />
+    <counter name="RequestDropped" enum="RequestDropReason" summary="Requests dropped during validation, by reason" />
+    <counter name="RequestUnanswered" enum="RepairRequestType" summary="Valid requests that could not be answered, by type" />
+
+    <counter name="PktTx" summary="Network packets sent, including pings and responses" />
+    <counter name="ResponseTx" enum="RepairResponseType" summary="Response packets sent, by type; Orphan sends up to 11 per request" />
+    <counter name="ResponseTxBytes" summary="Payload bytes sent in response packets" />
+
+    <counter name="DiskReadAttempted" enum="DiskReadResult" summary="Store reads for repair responses, by result" />
+    <counter name="DiskReadBytes" summary="Shred bytes read from the store for repair responses" />
+
+    <gauge name="ShredUsed" summary="Shreds currently in the shreds database" />
+    <gauge name="ShredCapacity" summary="Shreds the shreds database can hold" />
+    <gauge name="DiskUsedBytes" summary="Logical bytes occupied by live wire shreds and spilled FEC payloads" />
+    <gauge name="DiskPeakBytes" summary="Logical wire-ring high-water plus spill pages high-water" />
+
+    <histogram name="DiskWriteDurationNanos" min="100" max="100000000" source="ticks">
+        <summary>Duration of persisting one accepted data shred</summary>
+    </histogram>
+    <counter name="DiskShredWritten" summary="Data shreds persisted to the repair store" />
+    <counter name="DiskShredWriteFailed" summary="Data shreds rejected by the repair store API" />
+    <counter name="DiskShredWrittenBytes" summary="Bytes written by persisted data shreds" />
+
+    <histogram name="StoreFecPreevictDurationNanos" min="100" max="100000000" source="ticks">
+        <summary>Duration of preevicting one FEC payload from the store RAM cache</summary>
+    </histogram>
+    <counter name="StoreFecPreevicted" summary="FEC payloads preevicted from the store RAM cache to disk" />
+    <counter name="StoreFecPreevictedBytes" summary="FEC payload bytes preevicted from the store RAM cache to disk" />
+    <gauge name="StoreFecCacheFree" summary="Immediately available FEC payload cache entries" />
+    <gauge name="StoreFecCacheCapacity" summary="FEC payload cache capacity" />
+    <gauge name="StoreFecCacheFreeTarget" summary="Free entries background preeviction tries to restore" />
+    <gauge name="StoreFecCacheFreeLowWater" summary="Free entry count below which background preeviction starts" />
+
+    <gauge name="PingCacheUsed" summary="Active entries in the ping cache" />
+    <gauge name="PingCacheCapacity" summary="Ping cache entry capacity" />
+    <counter name="PingCacheEvicted" summary="Ping cache entries evicted for a new peer (cache full); TTL expiries not counted" />
+</tile>
+
+<enum name="CrdsValueType">
+    <int value="0" name="ContactInfoV1" label="Contact Info V1" />
+    <int value="1" name="Vote" label="Vote" />
+    <int value="2" name="LowestSlot" label="Lowest Slot" />
+    <int value="3" name="SnapshotHashes" label="Snapshot Hashes" />
+    <int value="4" name="AccountsHashes" label="Accounts Hashes" />
+    <int value="5" name="EpochSlots" label="Epoch Slots" />
+    <int value="6" name="VersionV1" label="Version V1" />
+    <int value="7" name="VersionV2" label="Version V2" />
+    <int value="8" name="NodeInstance" label="Node Instance" />
+    <int value="9" name="DuplicateShred" label="Duplicate Shred" />
+    <int value="10" name="IncrementalSnapshotHashes" label="Incremental Snapshot Hashes" />
+    <int value="11" name="ContactInfoV2" label="Contact Info V2" />
+    <int value="12" name="RestartLastVotedForkSlots" label="Restart Last Voted Fork Slots" />
+    <int value="13" name="RestartHeaviestFork" label="Restart Heaviest Fork" />
+</enum>
+
+<enum name="GossipMessageType">
+    <int value="0" name="PullRequest" label="Pull Request" />
+    <int value="1" name="PullResponse" label="Pull Response" />
+    <int value="2" name="Push" label="Push" />
+    <int value="3" name="Prune" label="Prune" />
+    <int value="4" name="Ping" label="Ping" />
+    <int value="5" name="Pong" label="Pong" />
+</enum>
+
+<enum name="PongResult">
+    <int value="0" name="Accepted" label="Pong accepted" />
+    <int value="1" name="Staked" label="Ignored because the peer is staked and needs no ping" />
+    <int value="2" name="Untracked" label="Ignored because the peer has no outstanding ping" />
+    <int value="3" name="AddressMismatch" label="Ignored because it came from a different address than the one pinged" />
+    <int value="4" name="TokenMismatch" label="Ignored because the token did not match" />
+</enum>
+
+<enum name="CrdsPeerStakeClass">
+    <int value="0" name="Staked" label="Peer has stake" />
+    <int value="1" name="Unstaked" label="Peer has no stake" />
+</enum>
+
+<enum name="PingPeerState">
+    <int value="0" name="Unpinged" label="Peer is known but has not been pinged yet" />
+    <int value="1" name="AwaitingPong" label="Peer was pinged but has not yet responded, or responded with an invalid pong" />
+    <int value="2" name="Valid" label="Peer was pinged and is currently valid" />
+    <int value="3" name="Refreshing" label="Peer was pinged and is currently valid, and is being refreshed with a new ping" />
+</enum>
+
+<enum name="PingPeerRemoveReason">
+    <int value="0" name="Evicted" label="Evicted to make room for a new peer" />
+    <int value="1" name="Staked" label="Became staked, no longer pinged" />
+    <int value="2" name="Stale" label="Contact info not received for 60 s" />
+    <int value="3" name="Identity" label="Became our identity" />
+</enum>
+
+<enum name="GossipCrdsResult">
+    <int value="0" name="InsertedPullResponse" label="Pull Response (upserted)" />
+    <int value="1" name="InsertedPush" label="Push (upserted)" />
+
+    <int value="2" name="StalePullResponse" label="Pull Response (newer entry already present in table)" />
+    <int value="3" name="DuplicatePullResponse" label="Pull Response (duplicate)" />
+
+    <int value="4" name="StalePush" label="Push (newer entry already present in table)" />
+    <int value="5" name="DuplicatePush" label="Push (duplicate)" />
+    <group name="Inserted" values="InsertedPullResponse InsertedPush" />
+    <group name="Dropped" values="StalePullResponse DuplicatePullResponse StalePush DuplicatePush" />
+</enum>
+
+<enum name="WaitForSupermajorityState">
+    <int value="0" name="Unset" label="Not started" />
+    <int value="1" name="LoadingStakes" label="Loading stakes from the snapshot" />
+    <int value="2" name="WaitingForStake" label="Waiting for enough stake to come online" />
+    <int value="3" name="Publishing" label="Publishing our contact info to start" />
+    <int value="4" name="DoneOrDisabled" label="Done, or wait-for-supermajority is disabled" />
+</enum>
+
+<tile name="gossip">
+    <gauge name="PingPeerCount" enum="PingPeerState" summary="Peers tracked for ping/pong, by state" />
+    <counter name="PongProcessed" enum="PongResult" summary="Pongs processed, by result" />
+    <counter name="PingPeerEvicted" deprecated="true" summary="Peers evicted from the ping tracker to make room for new ones" />
+    <counter name="PingPeerAdded" summary="Peers added to the ping tracker" />
+    <counter name="PingPeerStakedRemoved" deprecated="true" summary="Peers removed from the ping tracker because they became staked" />
+    <counter name="PingPeerRemoved" enum="PingPeerRemoveReason" summary="Peers removed from the ping tracker, by reason" />
+    <counter name="PingPeerAddressChanged" summary="Tracked peers whose gossip address changed; pong invalidated and reset to unpinged" />
+
+    <counter name="SignQueueFullDropped" summary="Messages dropped because the maximum number of sign requests were in flight" />
+
+    <gauge name="CrdsCapacity" summary="Capacity of the data store" />
+    <gauge name="CrdsUsed" enum="CrdsValueType" summary="Entries in the data store" />
+    <counter name="CrdsExpired" summary="Entries expired from the data store due to age" />
+    <counter name="CrdsEvicted" summary="Entries evicted from the data store to make space for new entries" />
+    <counter name="CrdsRelayCoalesced" summary="Received entry versions not relayed because a newer version of the same entry replaced them within the relay interval" />
+
+    <gauge name="CrdsPeerCapacity" summary="Capacity for storing peers in the data store" />
+    <gauge name="CrdsPeerCount" enum="CrdsPeerStakeClass" summary="Peers in the data store, by stake class" />
+    <gauge name="CrdsPeerStakeLamports" summary="Stake of peers in the data store" />
+    <counter name="CrdsPeerEvicted" summary="Peers evicted from the data store to make space for new peers" />
+
+    <gauge name="CrdsPurgedCapacity" summary="Capacity of the list of purged data store entries" />
+    <gauge name="CrdsPurgedUsed" summary="Purged data store entries" />
+    <counter name="CrdsPurgedExpired" summary="Purged entries expired from the purged list due to age" />
+    <counter name="CrdsPurgedEvicted" summary="Entries evicted from the purged list to make room" />
+
+    <counter name="CrdsUpserted" enum="GossipCrdsResult" summary="Verified CRDS values offered to the data store, by result" />
+
+    <counter name="MessageTx" enum="GossipMessageType" summary="Gossip messages sent, by message type" />
+    <counter name="MessageTxBytes" enum="GossipMessageType" summary="Wire bytes sent in gossip messages, by message type" />
+
+    <counter name="CrdsPushTx" enum="CrdsValueType" summary="CRDS values sent in push messages, by value type" />
+    <counter name="CrdsPushTxBytes" enum="CrdsValueType" summary="Wire bytes of CRDS values sent in push messages, by value type" />
+    <counter name="CrdsPullResponseTx" enum="CrdsValueType" summary="CRDS values sent in pull response messages, by value type" />
+    <counter name="CrdsPullResponseTxBytes" enum="CrdsValueType" summary="Wire bytes of CRDS values sent in pull response messages, by value type" />
+
+    <gauge name="WaitForSupermajorityStakedPeerOnline" summary="Staked peers with recent gossip activity" />
+    <gauge name="WaitForSupermajorityStakedPeerCount" summary="Staked peers tracked while waiting for supermajority" />
+    <gauge name="WaitForSupermajorityStakeOnlineLamports" summary="Stake from peers with recent gossip activity" />
+    <gauge name="WaitForSupermajorityStakeTrackedLamports" ambiguous-kind="true" summary="Stake tracked while waiting for supermajority" />
+    <gauge name="WaitForSupermajorityState" states="WaitForSupermajorityState" summary="Wait-for-supermajority progress" />
+
+    <gauge name="ContactInfoClientId" summary="Client id currently advertised in our ContactInfo" lint-allow="sentinel" />
+</tile>
+
+<enum name="GossvfMessageResult">
+    <int value="0" name="SuccessPullRequest" label="Pull Request (success)" />
+    <int value="1" name="SuccessPullResponse" label="Pull Response (success)" />
+    <int value="2" name="SuccessPush" label="Push (success)" />
+    <int value="3" name="SuccessPrune" label="Prune (success)" />
+    <int value="4" name="SuccessPing" label="Ping (success)" />
+    <int value="5" name="SuccessPong" label="Pong (success)" />
+
+    <int value="6" name="DroppedUnparseable" label="Unparseable" />
+
+    <int value="7" name="DroppedPullRequestNotContactInfo" label="Pull Request (not contact info)" />
+    <int value="8" name="DroppedPullRequestLoopback" label="Pull Request (loopback)" />
+    <int value="9" name="DroppedPullRequestInactive" label="Pull Request (inactive)" />
+    <int value="10" name="DroppedPullRequestWallclock" label="Pull Request (wallclock)" />
+    <int value="11" name="DroppedPullRequestSignature" label="Pull Request (signature)" />
+    <int value="12" name="DroppedPullRequestShredVersion" label="Pull Request (shred version)" />
+    <int value="13" name="DroppedPullRequestMaskBits" label="Pull Request (mask bits)" />
+
+    <int value="14" name="DroppedPruneDestination" label="Prune (destination)" />
+    <int value="15" name="DroppedPruneWallclock" label="Prune (wallclock)" />
+    <int value="16" name="DroppedPruneSignature" label="Prune (signature)" />
+
+    <int value="17" name="DroppedPushLoopback" label="Push (loopback)" />
+    <int value="18" name="DroppedPushNoValidCrds" label="Push (no valid crds)" />
+
+    <int value="19" name="DroppedPullResponseLoopback" label="Pull Response (loopback)" />
+    <int value="20" name="DroppedPullResponseNoValidCrds" label="Pull Response (no valid crds)" />
+
+    <int value="21" name="DroppedPingSignature" label="Ping (signature)" />
+
+    <int value="22" name="DroppedPongSignature" label="Pong (signature)" />
+    <group name="Success" values="SuccessPullRequest SuccessPullResponse SuccessPush SuccessPrune SuccessPing SuccessPong" />
+    <group name="Dropped" values="DroppedUnparseable DroppedPullRequestNotContactInfo DroppedPullRequestLoopback DroppedPullRequestInactive DroppedPullRequestWallclock DroppedPullRequestSignature DroppedPullRequestShredVersion DroppedPullRequestMaskBits DroppedPruneDestination DroppedPruneWallclock DroppedPruneSignature DroppedPushLoopback DroppedPushNoValidCrds DroppedPullResponseLoopback DroppedPullResponseNoValidCrds DroppedPingSignature DroppedPongSignature" />
+</enum>
+
+<enum name="GossvfCrdsResult">
+    <int value="0" name="VerifiedPullResponse" label="Pull Response (success)" />
+    <int value="1" name="DuplicatePullResponse" label="Pull Response (duplicate)" />
+    <int value="2" name="VerifiedPush" label="Push (success)" />
+    <int value="3" name="DuplicatePush" label="Push (duplicate)" />
+
+    <int value="4" name="DroppedPullResponseSignature" label="Pull Response (signature)" />
+    <int value="5" name="DroppedPullResponseNoContactInfo" label="Pull Response (origin no contact info)" />
+    <int value="6" name="DroppedPullResponseShredVersion" label="Pull Response (origin shred version)" />
+    <int value="7" name="DroppedPullResponseInactive" label="Pull Response (inactive)" />
+    <int value="8" name="DroppedPullResponseWallclock" label="Pull Response (wallclock)" />
+
+    <int value="9" name="DroppedPushSignature" label="Push (signature)" />
+    <int value="10" name="DroppedPushNoContactInfo" label="Push (origin no contact info)" />
+    <int value="11" name="DroppedPushShredVersion" label="Push (origin shred version)" />
+    <int value="12" name="DroppedPushInactive" label="Push (inactive)" />
+    <int value="13" name="DroppedPushWallclock" label="Push (wallclock)" />
+    <int value="14" name="DroppedPullResponseDeprecated" label="Pull Response (deprecated value type)" />
+    <int value="15" name="DroppedPushDeprecated" label="Push (deprecated value type)" />
+    <group name="Verified" values="VerifiedPullResponse DuplicatePullResponse VerifiedPush DuplicatePush" />
+    <group name="Dropped" values="DroppedPullResponseSignature DroppedPullResponseNoContactInfo DroppedPullResponseShredVersion DroppedPullResponseInactive DroppedPullResponseWallclock DroppedPushSignature DroppedPushNoContactInfo DroppedPushShredVersion DroppedPushInactive DroppedPushWallclock DroppedPullResponseDeprecated DroppedPushDeprecated" />
+</enum>
+
+<tile name="gossvf">
+    <counter name="MessageRx" enum="GossvfMessageResult" summary="Gossip messages received, by verification result" />
+    <counter name="MessageRxBytes" enum="GossvfMessageResult" summary="Wire bytes of gossip messages received, by verification result" />
+
+    <counter name="CrdsRx" enum="GossvfCrdsResult" summary="CRDS values in push and pull-response messages, by outcome; Verified and Duplicate only for messages forwarded to gossip, Dropped counted as each check fails" />
+    <counter name="CrdsRxBytes" enum="GossvfCrdsResult" summary="Wire bytes of CRDS values received, by verification result" />
+</tile>
+
+<tile name="sign">
+    <histogram name="SignDurationNanos" min="10" max="1000000" source="ticks" lint-allow="tile-prefix">
+        <summary>Duration of signing a message</summary>
+    </histogram>
+</tile>
+
+<enum name="NetlinkMessageType">
+    <int value="0" name="Link" label="Link" />
+    <int value="1" name="Neighbor" label="Neighbor Table Entry" />
+    <int value="2" name="Ipv4Route" label="IPv4 Route Table Entry" />
+    <!-- <int value="3" name="Ipv4Rule" label="IPv4 Routing Rule" /> -->
+</enum>
+
+<enum name="RouteTableType">
+    <int value="0" name="Local" label="Local" />
+    <int value="1" name="Main" label="Main" />
+    <!-- <int value="2" name="Other" label="Other" /> -->
+</enum>
+
+<enum name="NeighborProbeResult">
+    <int value="0" name="Sent" label="Neighbor solicit sent to the kernel" />
+    <int value="1" name="InFlight" label="Kernel already resolving this neighbor" />
+    <int value="2" name="TableFull" label="Neighbor table had no room for a placeholder entry" />
+    <int value="3" name="SendFailed" label="Netlink send failed" />
+    <int value="4" name="HostRateLimited" label="Per-host probe rate limit hit" />
+    <int value="5" name="GlobalRateLimited" label="Global probe rate limit hit" />
+</enum>
+
+<tile name="netlnk">
+    <counter name="RxBufferOverflowed" summary="Netlink receive buffer overflows (ENOBUFS); each forces a full resync" />
+    <counter name="LinkTableSynced" summary="Full link table syncs" />
+    <counter name="RouteTableSynced" summary="Full route table syncs" />
+    <counter name="UpdateProcessed" enum="NetlinkMessageType" summary="Netlink live updates processed, by message type" />
+    <gauge name="InterfaceCount" summary="Network interfaces in the interface table" />
+    <counter name="NeighborProbeRequested" enum="NeighborProbeResult" summary="Neighbor solicit requests from net tiles, by result" />
+</tile>
+
+<enum name="SnapctLoadState">
+    <int value="0" name="Init" label="Initializing" />
+    <int value="1" name="WaitingForPeers" label="Waiting for peers" />
+    <int value="2" name="WaitingForPeersIncremental" label="Waiting for peers (incremental)" />
+    <int value="3" name="CollectingPeers" label="Collecting peers" />
+    <int value="4" name="CollectingPeersIncremental" label="Collecting peers (incremental)" />
+    <int value="5" name="ReadingFullFile" label="Reading full snapshot file" />
+    <int value="6" name="FlushingFullFileFini" label="Full file read, draining downstream" />
+    <int value="7" name="FlushingFullFileDone" label="Full file loaded, draining downstream" />
+    <int value="8" name="FlushingFullFileReset" label="Full file load aborted, resetting downstream" />
+    <int value="9" name="ReadingIncrementalFile" label="Reading incremental snapshot file" />
+    <int value="10" name="FlushingIncrementalFileFini" label="Incremental file read, draining downstream" />
+    <int value="11" name="FlushingIncrementalFileDone" label="Incremental file loaded, draining downstream" />
+    <int value="12" name="FlushingIncrementalFileReset" label="Incremental file load aborted, resetting downstream" />
+    <int value="13" name="ReadingFullHttp" label="Downloading full snapshot" />
+    <int value="14" name="FlushingFullHttpFini" label="Full download read, draining downstream" />
+    <int value="15" name="FlushingFullHttpDone" label="Full download loaded, draining downstream" />
+    <int value="16" name="FlushingFullHttpReset" label="Full download aborted, resetting downstream" />
+    <int value="17" name="ReadingIncrementalHttp" label="Downloading incremental snapshot" />
+    <int value="18" name="FlushingIncrementalHttpFini" label="Incremental download read, draining downstream" />
+    <int value="19" name="FlushingIncrementalHttpDone" label="Incremental download loaded, draining downstream" />
+    <int value="20" name="FlushingIncrementalHttpReset" label="Incremental download aborted, resetting downstream" />
+    <int value="21" name="Shutdown" label="Snapshot load complete" />
+</enum>
+
+<tile name="snapct">
+    <gauge name="LoadState" states="SnapctLoadState" summary="Snapshot load controller state" />
+    <gauge name="ReadProgressBytes" enum="SnapType" summary="Snapshot file bytes read (download or local file) in the current attempt, by type; resets on retry" />
+    <gauge name="ReadExpectedBytes" enum="SnapType" summary="Size of each snapshot file being loaded; may change if the load restarts" />
+    <gauge name="SaveProgressBytes" enum="SnapType" summary="Bytes of each downloaded snapshot saved to the snapshot directory so far; resets if the load restarts" />
+    <counter name="LoadRetried" enum="SnapType" summary="Snapshot downloads retried, by snapshot type" />
+    <gauge name="PredictedIncrementalSlot" summary="Slot of the incremental snapshot replay is predicted to start from, 0 if none chosen; may change if the load restarts" />
+</tile>
+
+<enum name="SnapinAccountResult">
+    <int value="0" name="New" label="New account inserted" />
+    <int value="1" name="Replaced" label="Replaced an older duplicate inserted earlier" />
+    <int value="2" name="Ignored" label="Dropped because an inserted duplicate was newer" />
+</enum>
+
+<enum name="SnapinFlushRegime">
+    <int value="0" name="DiskReserve" label="Reserving space in the accounts database file, including partition growth" />
+    <int value="1" name="DiskWrite" label="Writing the account write buffer to the accounts database file" />
+    <int value="2" name="IndexInsert" label="Inserting written accounts into the accounts database index" />
+    <int value="3" name="StakeDelegation" label="Updating stake delegations" />
+</enum>
+
+<enum name="SnapshotStreamState">
+    <int value="0" name="Idle" label="Idle" />
+    <int value="1" name="Processing" label="Processing" />
+    <int value="2" name="Finishing" label="Finishing" />
+    <int value="3" name="Error" label="Error" />
+    <int value="4" name="Shutdown" label="Shutdown" />
+</enum>
+
+<tile name="snapld">
+    <gauge name="StreamState" states="SnapshotStreamState" summary="Snapshot loader state" />
+</tile>
+
+<tile name="snapdc">
+    <gauge name="StreamState" states="SnapshotStreamState" summary="Snapshot decompressor state" />
+    <gauge name="CompressedProgressBytes" enum="SnapType" summary="Compressed bytes of each snapshot read in the current attempt; sum across snapdc tiles" />
+    <gauge name="DecompressedProgressBytes" enum="SnapType" summary="Decompressed bytes of each snapshot produced in the current attempt; sum across snapdc tiles" />
+</tile>
+
+<tile name="snapin">
+    <gauge name="StreamState" states="SnapshotStreamState" summary="Snapshot inserter state" />
+    <gauge name="ParseProgressBytes" enum="SnapType" summary="Decompressed bytes of each snapshot this tile parsed in the current attempt; every snapin tile parses the whole stream, so take the min across tiles" />
+    <counter name="DiskWrittenBytes" summary="Bytes this tile has written to the accounts database file" />
+    <gauge name="AccountProgress" enum="SnapinAccountResult" summary="Accounts this tile processed in the current load, by result (Ignored accounts are not inserted); sum across tiles, rewinds on retry" />
+    <counter name="AccountProcessed" summary="Accounts processed across all snapshots" />
+    <counter name="AccountBatchProcessed" summary="Account batches processed across all snapshots" />
+    <counter name="FlushRegimeDurationNanos" enum="SnapinFlushRegime" source="ticks" summary="Time this tile spent flushing the account write buffer, by phase; subset of the tile's Busy regime" />
+    <histogram name="DiskWriteDurationNanos" min="100000" max="1000000000" source="ticks">
+        <summary>Duration of one write of the account write buffer to the accounts database file</summary>
+    </histogram>
+</tile>
+
+<tile name="metric">
+    <time name="BootTime" summary="Wall-clock time the validator started" />
+
+    <gauge name="ConnOpen" summary="Open HTTP connections to the Prometheus endpoint" />
+    <counter name="ConnTxBytes" summary="Bytes sent in responses from the Prometheus endpoint" />
+    <counter name="ConnRxBytes" summary="Bytes received in requests to the Prometheus endpoint" />
+</tile>
+
+<enum name="RpcMethod">
+    <int value="-2" name="Genesis" label="GET /genesis.tar.bz2" />
+    <int value="-1" name="Unknown" label="Unknown method" />
+    <int value="0" name="GetAccountInfo" label="getAccountInfo" />
+    <int value="1" name="GetBalance" label="getBalance" />
+    <int value="2" name="GetBlockHeight" label="getBlockHeight" />
+    <int value="3" name="GetClusterNodes" label="getClusterNodes" />
+    <int value="4" name="GetEpochInfo" label="getEpochInfo" />
+    <int value="5" name="GetGenesisHash" label="getGenesisHash" />
+    <int value="6" name="GetHealth" label="getHealth" />
+    <int value="7" name="GetIdentity" label="getIdentity" />
+    <int value="8" name="GetInflationGovernor" label="getInflationGovernor" />
+    <int value="9" name="GetLatestBlockhash" label="getLatestBlockhash" />
+    <int value="10" name="GetMinimumBalanceForRentExemption" label="getMinimumBalanceForRentExemption" />
+    <int value="11" name="GetMultipleAccounts" label="getMultipleAccounts" />
+    <int value="12" name="GetSlot" label="getSlot" />
+    <int value="13" name="GetTransactionCount" label="getTransactionCount" />
+    <int value="14" name="GetVersion" label="getVersion" />
+    <int value="15" name="GetMaxRetransmitSlot" label="getMaxRetransmitSlot" />
+    <int value="16" name="GetSlotLeader" label="getSlotLeader" />
+    <int value="17" name="GetSlotLeaders" label="getSlotLeaders" />
+    <int value="18" name="GetLeaderSchedule" label="getLeaderSchedule" />
+    <int value="19" name="GetAgGenesisCert" label="getAgGenesisCert" />
+    <int value="20" name="SlotSubscribe" label="slotSubscribe" />
+    <int value="21" name="SlotUnsubscribe" label="slotUnsubscribe" />
+    <int value="22" name="VoteSubscribe" label="voteSubscribe" />
+    <int value="23" name="VoteUnsubscribe" label="voteUnsubscribe" />
+    <int value="24" name="Unimplemented" label="Known method not implemented by Firedancer" />
+    <int value="25" name="Invalid" label="Malformed JSON-RPC request" />
+    <int value="26" name="Health" label="GET /health" />
+</enum>
+
+<enum name="RpcNotificationType">
+    <int value="0" name="Vote" label="vote" />
+    <int value="1" name="Slot" label="slot" />
+</enum>
+
+<tile name="rpc">
+    <histogram name="RequestDurationNanos" min="1000" max="100000000" source="ticks">
+        <summary>Time to handle one HTTP request or WebSocket message, excluding socket I/O</summary>
+    </histogram>
+    <counter name="RequestHandled" enum="RpcMethod" summary="RPC requests handled, by method, before parameter validation" />
+    <gauge name="ConnOpen" summary="Open HTTP connections to the RPC service" />
+    <gauge name="WebsocketConnOpen" summary="Open WebSocket connections to the RPC service" />
+    <gauge name="WebsocketSubscriberCount" enum="RpcNotificationType" summary="WebSocket connections subscribed to each notification type" />
+    <counter name="WebsocketNotificationPublished" enum="RpcNotificationType" summary="Notifications published to at least one subscriber, by notification type" />
+    <counter name="WebsocketNotificationTx" enum="RpcNotificationType" summary="Notifications sent, counting each subscriber, by notification type" />
+    <counter name="AccdbAccountReadonlyAcquired" enum="AccdbCacheClass" summary="Readonly accounts acquired from the account database, by cache size class of the account's current data size" />
+    <counter name="AccdbAccountCacheMissed" enum="AccdbCacheClass" summary="Accounts not found in the account database cache and read from disk, by cache size class" />
+    <counter name="AccdbAccountWaited" summary="Accounts that had to wait for another reader to finish loading them into the cache" />
+    <counter name="AccdbDiskReadBytes" summary="Bytes read from the account database file" />
+    <counter name="AccdbDiskRead" summary="Reads from the account database file" />
+    <counter name="AccdbCopiedBytes" summary="Account data bytes copied in memory between cache lines, staging buffers and callers; disk reads excluded" />
+</tile>
+
+<enum name="SoftirqType">
+    <int value="0" name="Net" label="NET_TX, NET_RX" />
+    <int value="1" name="Disk" label="BLOCK" />
+    <int value="2" name="Other" label="e.g. TIMER, HRTIMER, IRQ_POLL, TASKLET, SCHED, RCU, ..." />
+</enum>
+
+<enum name="DiagBundleState">
+    <!-- Values match BundleConnState -->
+    <int value="0" name="Disconnected" label="All bundle tiles disconnected" />
+    <int value="1" name="Connecting" label="At least one bundle tile connecting, none connected or sleeping" />
+    <int value="2" name="Connected" label="At least one bundle tile connected" />
+    <int value="3" name="Sleeping" label="At least one bundle tile sleeping, none connected" />
+    <int value="4" name="Disabled" label="No bundle tiles configured" />
+</enum>
+
+<enum name="DiagVoteState">
+    <int value="0" name="Disabled" label="Non-voting or no votor tile" />
+    <int value="1" name="NotStarted" label="Votor tile not running or no votes cast yet" />
+    <int value="2" name="Delinquent" label="Vote distance exceeds threshold or vote stalled" />
+    <int value="3" name="Voting" label="Voting normally" />
+    <int value="4" name="Inadmissible" label="Voting, but the vote account fails the validator admission ticket filter" />
+</enum>
+
+<enum name="DiagReplayState">
+    <int value="0" name="Disabled" label="No replay tile" />
+    <int value="1" name="NotStarted" label="Replay tile not running or slots are zero" />
+    <int value="2" name="Behind" label="Replay lagging behind turbine or reset slot stalled" />
+    <int value="3" name="Running" label="Replay keeping up" />
+</enum>
+
+<enum name="DiagTurbineState">
+    <int value="0" name="Disabled" label="No shred or replay tiles" />
+    <int value="1" name="NotStarted" label="Tiles not all running or turbine slot is zero" />
+    <int value="2" name="Stalled" label="Turbine slot not advancing" />
+    <int value="3" name="RepairOutpacing" label="Repair byte throughput exceeds turbine" />
+    <int value="4" name="Running" label="Turbine receiving normally" />
+</enum>
+
+<enum name="DiagBuilderState">
+    <int value="0" name="Disabled" label="No block builder configured" />
+    <int value="1" name="Disconnected" label="Block builder disconnected" />
+    <int value="2" name="Connecting" label="Block builder connection in progress" />
+    <int value="3" name="Unhealthy" label="Connected, but the block builder is not in a usable state" />
+    <int value="4" name="Connected" label="Block builder connected and healthy" />
+</enum>
+
+<enum name="LoadAverageType">
+    <int value="0" name="Minute1" label="1 minute" />
+    <int value="1" name="Minute5" label="5 minutes" />
+    <int value="2" name="Minute15" label="15 minutes" />
+</enum>
+
+<enum name="SystemCpuState">
+    <int value="0" name="User" label="User (including nice)" />
+    <int value="1" name="System" label="System" />
+    <int value="2" name="Idle" label="Idle" />
+    <int value="3" name="IoWait" label="Idle waiting on IO" />
+    <int value="4" name="Interrupt" label="Hardirq and softirq handlers" />
+    <int value="5" name="Steal" label="Stolen by the hypervisor" />
+</enum>
+
+<tile name="diag">
+    <gauge name="BundleState" states="DiagBundleState" summary="Bundle subsystem state" />
+    <gauge name="VoteState" states="DiagVoteState" summary="Vote subsystem state" />
+    <gauge name="ReplayState" states="DiagReplayState" summary="Replay subsystem state" />
+    <gauge name="TurbineState" states="DiagTurbineState" summary="Turbine subsystem state" />
+    <gauge name="BuilderState" states="DiagBuilderState" summary="External block builder subsystem state" />
+
+    <counter name="SystemDeviceIrq" ambiguous-kind="true" summary="Device IRQs across all CPUs" />
+    <counter name="DeviceIrqOnTileCpu" ambiguous-kind="true" summary="Device IRQs on CPUs dedicated to pinned tiles; subset of SystemDeviceIrq" />
+    <counter name="SystemSoftirq" enum="SoftirqType" ambiguous-kind="true" summary="Soft-IRQs across all CPUs, by softirq type" />
+    <counter name="SoftirqOnTileCpu" enum="SoftirqType" ambiguous-kind="true" summary="Soft-IRQs on CPUs dedicated to pinned tiles, by softirq type; subset of SystemSoftirq" />
+
+    <gauge name="CpuPackageMillicelsius" summary="Hottest CPU package temperature (k10temp Tctl or coretemp Package), 0 if no sensor" />
+    <gauge name="NicMillicelsius" summary="Hottest NIC ASIC temperature (mlx5 or ice), 0 if no sensor" />
+    <gauge name="NvmeMillicelsius" summary="Hottest NVMe composite temperature, 0 if no sensor or the kernel lacks CONFIG_NVME_HWMON" />
+    <gauge name="CpuPowerMicrowatts" summary="CPU package power from the powercap (RAPL) energy counters, averaged over 5 s, 0 if unavailable" />
+    <gauge name="SystemPowerMicrowatts" summary="Whole-system power draw from the ACPI power meter, averaged over its interval, 0 if no meter" />
+    <counter name="MemoryEccCorrected" ambiguous-kind="true" summary="Corrected memory ECC errors across all memory controllers since boot (EDAC), 0 if firmware handles errors instead" />
+    <counter name="MemoryEccUncorrected" ambiguous-kind="true" summary="Uncorrected memory ECC errors across all memory controllers since boot (EDAC), 0 if firmware handles errors instead" />
+
+    <gauge name="SystemLoadCenti" enum="LoadAverageType" summary="Load average over each window, times 100 (/proc/loadavg has two decimals)" />
+    <gauge name="ThreadRunnableCount" summary="Runnable threads on the host (/proc/loadavg)" />
+    <counter name="SystemCpuDurationNanos" enum="SystemCpuState" summary="CPU time summed over all CPUs since the diag tile started, by state (/proc/stat), 10 ms resolution" />
+    <gauge name="MemoryAvailableBytes" summary="Host memory available without swapping (/proc/meminfo available)" />
+    <gauge name="MemoryFreeBytes" summary="Host memory not in use at all (/proc/meminfo free)" />
+    <counter name="SwapInBytes" ambiguous-kind="true" summary="Bytes swapped in from disk since boot (pswpin)" lint-allow="action" />
+    <counter name="SwapOutBytes" ambiguous-kind="true" summary="Bytes swapped out to disk since boot (pswpout)" lint-allow="action" />
+    <counter name="SystemPageFaultMajor" ambiguous-kind="true" summary="Major page faults across the host since boot (pgmajfault)" />
+    <counter name="OomKilled" summary="Processes killed by the kernel OOM killer since boot (oom_kill)" />
+    <counter name="CpuPressureDurationNanos" summary="Time at least one task stalled waiting for CPU since boot (PSI some), 0 if the kernel lacks PSI" />
+    <counter name="MemoryPressureDurationNanos" summary="Time at least one task stalled on memory reclaim or swap since boot (PSI some), 0 if the kernel lacks PSI" />
+    <counter name="MemoryPressureFullDurationNanos" summary="Time all non-idle tasks stalled on memory together since boot (PSI full), a subset of MemoryPressureDurationNanos" />
+    <counter name="IoPressureDurationNanos" summary="Time at least one task stalled on IO since boot (PSI some), 0 if the kernel lacks PSI" />
+    <counter name="IoPressureFullDurationNanos" summary="Time all non-idle tasks stalled on IO together since boot (PSI full), a subset of IoPressureDurationNanos" />
+
+    <counter name="AccountsDiskReadBytes" summary="Bytes read from the accounts disk since boot (/sys/block stat sectors read), 0 if not on a block device" lint-allow="plural" />
+    <counter name="AccountsDiskWrittenBytes" summary="Bytes written to the accounts disk since boot (/sys/block stat sectors written), 0 if not on a block device" lint-allow="plural" />
+    <counter name="AccountsDiskWritten" summary="Write requests the accounts disk completed since boot (/sys/block stat writes completed), 0 if not on a block device" lint-allow="plural" />
+    <counter name="AccountsDiskWriteDurationNanos" summary="Time write requests to the accounts disk spent from submission to completion since the diag tile started, summed over requests (/sys/block stat write ticks), 0 if not on a block device" lint-allow="plural" />
+    <counter name="AccountsDiskBusyDurationNanos" summary="Time the accounts disk had at least one request in flight since the diag tile started (/sys/block stat io_ticks), 0 if not on a block device" lint-allow="plural" />
+    <counter name="AccountsDiskRequestInFlightIntegralNanos" summary="Integral of requests in flight at the accounts disk over time since the diag tile started (request-nanoseconds, /sys/block stat time_in_queue); divide by elapsed time for the average queue depth, 0 if not on a block device" lint-allow="plural" />
+    <gauge name="AccountsDiskRequestInFlight" summary="Requests the accounts disk had in flight at the last sample (/sys/block stat in_flight), 0 if not on a block device" lint-allow="plural" />
+</tile>
+
+<tile name="genesi">
+</tile>
+
+<tile name="admin">
+</tile>
+
+<tile name="failov">
+</tile>
+
+<tile name="waker">
+    <counter name="EpollWaitReturned" summary="epoll_pwait calls on the outer epoll set that returned, including timeouts; EINTR not counted" />
+    <counter name="WakeDelivered" summary="Client wakes delivered (readiness fseq raised)" />
+</tile>
+
+<enum name="MwaitxWakeCause">
+    <int value="0" name="Doorbell" label="A producer rang the doorbell for a parked consumer" />
+    <int value="1" name="Deadline" label="A parked tile's deadline lapsed" />
+    <int value="2" name="Sweep" label="The verifying sweep found a pending frag whose doorbell raced or was lost" />
+</enum>
+
+<tile name="mwaitx">
+    <counter name="NapTaken" summary="Hardware idle-wait naps on the doorbell line" />
+    <counter name="WakeIssued" enum="MwaitxWakeCause" summary="futex wakes issued to parked tiles, by cause" />
+</tile>
+
+<enum name="ConnCloseResult">
+    <int value="0" name="Accepted" label="Closed normally" />
+    <int value="1" name="Error" label="Closed abnormally" />
+</enum>
+
+<enum name="PortCheckTcpResult">
+    <int value="0" name="Connected" label="Port check connections connected to the joiner's port" />
+    <int value="1" name="Failed" label="Port check connections refused or errored" />
+    <int value="2" name="TimedOut" label="Port check connections timed out" />
+    <int value="3" name="SocketFailed" label="Port check connections not attempted because the socket could not be created" />
+    <int value="4" name="RejectedPerIp" label="Port check connections rejected because too many were in flight for a particular IP" />
+    <int value="5" name="Evicted" label="Port check connections evicted because there were too many in flight connections" />
+</enum>
+
+<tile name="ipecho">
+    <gauge name="ShredVersion" telemetry="false" summary="Shred version used by the validator" />
+    <gauge name="ConnOpen" summary="Open connections to the ipecho service" />
+    <counter name="ConnClosed" enum="ConnCloseResult" summary="Connections to the ipecho service made and closed, by outcome" />
+    <counter name="ConnRxBytes" summary="Bytes received on connections to the ipecho service" />
+    <counter name="ConnTxBytes" summary="Bytes sent on connections to the ipecho service" />
+    <counter name="PortCheckUdpTx" summary="Port check UDP packets sent to the joiner's UDP ports" />
+    <counter name="PortCheckTcpAttempted" enum="PortCheckTcpResult" summary="Port check TCP connections to the joiner's TCP ports, by result" />
+    <gauge name="PortCheckTcpInFlight" summary="Port check TCP connections in flight" />
+</tile>
+
+<tile name="backt" telemetry="false">
+    <gauge name="EndSlot" summary="Last slot the backtest replays, 0 if unbounded" />
+    <gauge name="StartSlot" summary="Snapshot slot replayed from (replay begins at the next slot), 0 for genesis" />
+</tile>
+
+<enum name="TxnRegime">
+    <int value="0" name="Load" label="Transaction checks and account loading" />
+    <int value="1" name="Execute" label="Transaction execution, including VM setup" />
+    <int value="2" name="Commit" label="Transaction result commit" />
+</enum>
+
+<enum name="VmRegime">
+    <int value="0" name="Setup" label="VM setup" />
+    <int value="1" name="Commit" label="VM commit" />
+    <int value="2" name="SetupCpi" label="VM setup (CPI)" />
+    <int value="3" name="CommitCpi" label="VM commit (CPI)" />
+    <int value="4" name="Interpreter" label="VM interpreter execution" />
+    <group name="Cpi" values="SetupCpi CommitCpi" />
+</enum>
+
+<tile name="execrp">
+    <bool name="IsProcessing" summary="Whether the tile is processing a replay task" />
+
+    <counter name="TxnProcessed" enum="TxnResult" summary="Transactions loaded and executed, by result" />
+    <counter name="TxnProcessedByVersion" enum="TxnVersion" summary="Transactions processed, by transaction version" />
+    <counter name="SignatureChecked" summary="Ed25519 signatures checked, including failures" />
+    <counter name="PohHashComputed" summary="PoH SHA-256 iterations computed" />
+    <counter name="InstructionExecuted" summary="Top-level instructions executed" />
+    <counter name="CpiExecuted" summary="Cross-program invocations executed" />
+    <counter name="AccountLthashSkipped" summary="Committed writable accounts left byte-identical by their transaction, so their in-band lthash update was skipped" />
+    <counter name="BankSwitched" summary="Cache invalidations due to transaction execution from a different block" />
+
+    <counter name="TxnRegimeDurationNanos" enum="TxnRegime" source="ticks" summary="Time per transaction, by phase; a phase counts only once the next phase starts, so dropped, fees-only and no-op transactions lose their trailing phases" />
+    <counter name="VmRegimeDurationNanos" enum="VmRegime" source="ticks" summary="Time in top-level BPF invocations, by phase, with CPI setup and commit split out; nested programs, including native CPIs, count as Interpreter; subset of TxnRegime Execute" />
+
+    <counter name="CuConsumed" summary="Compute units consumed by executed transactions" />
+
+    <counter name="ProgcacheLookedUp" summary="Program cache lookups; equals Hit + Miss + lookups of invalid program accounts" />
+    <counter name="ProgcacheMiss" summary="Program cache misses, each followed by an insert or a spill" />
+    <counter name="ProgcacheWaited" summary="Program cache lookups that waited on another tile's in-flight load of the same program" />
+    <counter name="ProgcacheInsertRetried" summary="Program cache inserts that found no free slot in their size class on the first try and retried after eviction" />
+    <counter name="ProgcacheInsertedBytes" summary="Bytes inserted into the program cache" />
+    <counter name="ProgcacheSpilledBytes" summary="Bytes loaded into program cache spill memory" />
+    <counter name="ProgcacheEvictedBytes" summary="Bytes evicted from the program cache by insert eviction sweeps" />
+    <counter name="ProgcacheDurationNanos" source="ticks" summary="Time in program cache lookups, including waits on peer loads and insert, eviction and ELF load on a miss; superset of ProgcacheLoadDurationNanos" />
+    <counter name="ProgcacheLoaded" summary="Program ELF loads and verifications for the program cache, including failed verifications and spill-backed loads" />
+    <counter name="ProgcacheLoadDurationNanos" source="ticks" summary="Time spent loading programs" />
+    <counter name="ProgcacheHit" enum="ProgcacheClass" summary="Program cache hits, by size class" />
+    <counter name="ProgcacheInserted" enum="ProgcacheClass" summary="Programs inserted into the program cache, by size class" />
+    <counter name="ProgcacheEvicted" enum="ProgcacheClass" summary="Program cache slots reclaimed by an insert's eviction sweep, by size class (housekeeping preevicts are counted by the accdb tile)" />
+    <counter name="ProgcacheSpilled" enum="ProgcacheClass" summary="Programs loaded into spill memory because no cache slot could be freed, by size class" />
+
+    <counter name="AccdbAccountReadonlyAcquired" enum="AccdbCacheClass" summary="Readonly accounts acquired from the account database, by cache size class of the account's current data size" />
+    <counter name="AccdbAccountWritableAcquired" enum="AccdbCacheClass" summary="Writable accounts acquired from the account database, by cache size class of the account's current data size" />
+    <counter name="AccdbAccountEvicted" enum="AccdbCacheClass" summary="Accounts evicted from the account database cache to make space, by cache size class" />
+    <counter name="AccdbAccountNewCommitted" enum="AccdbCacheClass" summary="New account versions committed to the index, by destination cache size class" />
+    <counter name="AccdbAccountOverwriteCommitted" enum="AccdbCacheClass" summary="Account versions committed over an existing version of the same fork and generation, by destination cache size class" />
+    <counter name="AccdbAccountCacheMissed" enum="AccdbCacheClass" summary="Accounts not found in the account database cache and read from disk, by cache size class" />
+    <counter name="AccdbAccountWaited" summary="Accounts that had to wait for another reader to finish loading them into the cache" />
+    <counter name="AccdbBatchAcquired" summary="Batch acquire calls made by this tile" />
+    <counter name="AccdbCacheReserveRetried" summary="Spin retries while waiting to reserve cache lines for a transaction" />
+    <counter name="AccdbDiskReadBytes" summary="Bytes read from the account database file" />
+    <counter name="AccdbDiskRead" summary="Reads from the account database file" />
+    <counter name="AccdbDiskWrittenBytes" summary="Bytes written to the account database file" />
+    <counter name="AccdbDiskWritten" summary="Writes to the account database file" />
+    <counter name="AccdbCopiedBytes" summary="Account data bytes copied in memory between cache lines, staging buffers and callers; disk reads excluded" />
+    <counter name="TxncacheQueryMiss" summary="Transaction cache queries by this tile that found a page not in memory" />
+    <counter name="TxncacheInsertMiss" summary="Transaction cache inserts by this tile that found a page not in memory" />
+    <counter name="TxncacheOperationStalled" summary="Transaction cache queries and inserts by this tile that fell back to the exclusive lock, stalling every tile; pages they load are read while holding it" />
+    <histogram name="TxncacheQueryDurationNanos" min="10" max="100000000" source="ticks">
+        <summary>Duration of one transaction cache query</summary>
+    </histogram>
+    <histogram name="TxncacheInsertDurationNanos" min="10" max="100000000" source="ticks">
+        <summary>Duration of one transaction cache insert</summary>
+    </histogram>
+</tile>
+
+<tile name="benchs" telemetry="false">
+    <counter name="TxnTx" summary="Benchmark transactions sent" />
+    <counter name="TxnDropped" summary="Benchmark transactions dropped because no QUIC connection was established or it could not send" />
+</tile>
+
+<enum name="DatagramRxResult">
+    <int value="0" name="Vote" label="Datagram carried a vote and was handed to vote rx" />
+    <int value="1" name="Cert" label="Datagram carried a cert and was handed to cert rx" />
+    <int value="2" name="NotReady" label="Datagram arrived before the votor tile was initialized" />
+    <int value="3" name="TooSmall" label="Datagram was too small to hold a version and a tag" />
+    <int value="4" name="UnknownTag" label="Datagram tag was neither a vote nor a cert" />
+    <int value="5" name="NotAdmitted" label="Datagram arrived on a connection not yet admitted, or already closed" />
+</enum>
+
+<enum name="VoteRxResult">
+    <int value="0" name="Success" label="Vote was handed to the pool and accepted" />
+    <int value="1" name="BadSize" label="Vote was truncated or had trailing bytes" />
+    <int value="2" name="BadEncoding" label="Vote had an invalid version, tag, or signature encoding" />
+    <int value="3" name="UnknownSigner" label="Sending connection had no authenticated identity" />
+    <int value="4" name="NotPeer" label="Sender was not in the peer set" />
+    <int value="5" name="Banned" label="Sender is banned for a failed signature verification" />
+    <int value="6" name="SlotOutOfRange" label="Vote slot was either too old or too far in the future" />
+    <int value="7" name="NullBlockHash" label="Vote block hash was null" />
+    <int value="8" name="SignatureFailed" label="Vote signature was the identity point or outside the G2 subgroup" />
+    <int value="9" name="Unranked" label="Sender was not a ranked validator in the vote slot's epoch" />
+    <int value="10" name="ShredVersionMismatched" label="Vote was for a different shred version" />
+    <int value="11" name="Duplicate" label="Voter had already cast this vote" />
+    <int value="12" name="Slashable" label="Vote constitutes a slashable offence" />
+</enum>
+
+<enum name="CertRxResult">
+    <int value="0" name="Success" label="Cert was handed to the pool and accepted" />
+    <int value="1" name="BadSize" label="Cert was truncated or had trailing bytes" />
+    <int value="2" name="BadEncoding" label="Cert had an invalid version, tag, bitmap, or signature encoding" />
+    <int value="3" name="ShredVersionMismatched" label="Cert was for a different shred version" />
+    <int value="4" name="UnknownSigner" label="Sending connection had no authenticated identity" />
+    <int value="5" name="NotPeer" label="Sender was not in the peer set" />
+    <int value="6" name="Unranked" label="Sender was not a ranked validator in the cert slot's epoch" />
+    <int value="7" name="SlotOutOfRange" label="Cert slot was either too old or too far in the future" />
+    <int value="8" name="Duplicate" label="Cert was already in the pool" />
+    <int value="9" name="SignatureFailed" label="Cert failed the stake threshold or the aggregate signature check" />
+    <int value="10" name="Banned" label="Sender is banned for a failed signature verification" />
+</enum>
+
+<tile name="votor">
+    <counter name="DatagramRx" enum="DatagramRxResult" summary="Inbound datagrams dispatched, by result" />
+    <counter name="VoteRx" enum="VoteRxResult" summary="Inbound votes processed, by result" />
+    <counter name="CertRx" enum="CertRxResult" summary="Inbound certificates processed, by result" />
+    <counter name="BlsSignatureChecked" summary="Aggregate BLS signature checks of votes, certificates and reward certificates; a search for bad signers counts once" />
+    <counter name="LeaderWindowSuperseded" summary="Leader windows given up because certificates already let a later window start, eg. while catching up after a restart" />
+    <counter name="CertTxUnstakedSkipped" summary="Certificates and standstill votes not sent because we are not staked in their epoch" />
+
+    <gauge name="VotingSlotUsed" summary="Slots tracked by the voting state machine" />
+    <gauge name="VotingSlotFree" summary="Free entries in the voting state machine's slot table" />
+    <gauge name="HighestFinalCertSlot" summary="Highest slot with a final or fast-final cert seen by votor, 0 if none" />
+    <gauge name="PoolSlotUsed" summary="Slots tracked by the vote and cert pool" />
+    <gauge name="PoolSlotFree" summary="Free entries in the vote and cert pool's slot table" />
+    <gauge name="HighestPoolFinalizedSlot" summary="Highest slot the pool has finalized (slow-final also needs the slot notarized), 0 if none" />
+    <gauge name="Rank" summary="Rank of this validator in the current epoch (0 is the highest rank), ULONG_MAX if unranked (unstaked)" />
+    <gauge name="PeerConnOpen" deprecated="true" summary="Peers with an open outbound connection; replaced by ClientConnUsed" />
+
+    <!-- QUIC client (outbound conns to peers) -->
+
+    <counter name="ClientPktRx" summary="UDP datagrams received (one may carry several coalesced QUIC packets)" />
+    <counter name="ClientPktRxBytes" summary="Bytes of UDP datagrams received, including Ethernet, IPv4 and UDP headers" />
+    <counter name="ClientPktTx" summary="UDP datagrams sent" />
+    <counter name="ClientPktTxBytes" summary="Bytes of UDP datagrams sent, including Ethernet, IPv4 and UDP headers" />
+    <gauge name="ClientConnUsed" enum="QuicConnState" summary="Connection slots in use, by state; sum + ConnFree = ConnCapacity" />
+    <gauge name="ClientConnFree" summary="Connection slots free" />
+    <gauge name="ClientConnCapacity" summary="Connection slots" />
+    <counter name="ClientConnCreated" summary="Connections created" />
+    <counter name="ClientConnClosed" summary="Connections gracefully closed" />
+    <counter name="ClientConnAborted" summary="Connections aborted" />
+    <counter name="ClientConnTimedOut" summary="Connections timed out" />
+    <counter name="ClientConnNoSlotRejected" summary="Connections that failed to create due to lack of slots" />
+    <counter name="ClientConnRetryRejected" summary="Retries rejected: an invalid or expired token as server, a late or invalid Retry packet as client" />
+    <counter name="ClientPktDecryptFailed" enum="QuicEncryptionLevel" summary="Packets that failed decryption, by encryption level" />
+    <counter name="ClientPktNoKeyDropped" enum="QuicEncryptionLevel" summary="Packets dropped because the decryption key was missing, by encryption level" />
+    <counter name="ClientPktDropped" enum="QuicPktDropReason" summary="Received packets dropped, by reason" />
+    <counter name="ClientPktNoConnDropped" enum="QuicPktType" summary="Packets with an unknown connection ID, by packet type" />
+    <counter name="ClientPktRetransmitted" enum="QuicEncryptionLevel" summary="QUIC packets retransmitted, by encryption level" />
+    <counter name="ClientHandshakeCreated" summary="Handshake flows created" />
+    <counter name="ClientHandshakePoolFullRejected" summary="Handshakes dropped due to alloc fail" />
+    <counter name="ClientHandshakeEvicted" summary="Handshakes dropped due to eviction" />
+    <counter name="ClientStreamRx" deprecated="true" summary="Stream receive events" />
+    <counter name="ClientStreamRxBytes" deprecated="true" summary="Stream payload bytes received" />
+    <counter name="ClientFrameRx" enum="QuicFrameType" summary="QUIC frames received, by frame type" />
+    <counter name="ClientFrameParseFailed" summary="QUIC frames that failed to parse" />
+    <counter name="ClientPktMetaAcquireAttempted" enum="PktMetaAcquireResult" summary="Attempts to acquire packet metadata for transmission, by result" />
+    <counter name="ClientPktAckProcessed" enum="AckResult" summary="Received packets processed for acknowledgement, by result" />
+    <histogram name="ClientServiceDurationNanos" min="10" max="100000000" source="ticks">
+        <summary>Duration of one fd_quic_service call that processed a due connection timer</summary>
+    </histogram>
+    <histogram name="ClientPktRxDurationNanos" min="10" max="100000000" source="ticks">
+        <summary>Duration of processing one received packet</summary>
+    </histogram>
+
+    <!-- QUIC server (inbound conns from peers) -->
+
+    <counter name="ServerPktRx" summary="UDP datagrams received (one may carry several coalesced QUIC packets)" />
+    <counter name="ServerPktRxBytes" summary="Bytes of UDP datagrams received, including Ethernet, IPv4 and UDP headers" />
+    <counter name="ServerPktTx" summary="UDP datagrams sent" />
+    <counter name="ServerPktTxBytes" summary="Bytes of UDP datagrams sent, including Ethernet, IPv4 and UDP headers" />
+    <gauge name="ServerConnUsed" enum="QuicConnState" summary="Connection slots in use, by state; sum + ConnFree = ConnCapacity" />
+    <gauge name="ServerConnFree" summary="Connection slots free" />
+    <gauge name="ServerConnCapacity" summary="Connection slots" />
+    <counter name="ServerConnCreated" summary="Connections created" />
+    <counter name="ServerConnClosed" summary="Connections gracefully closed" />
+    <counter name="ServerConnAborted" summary="Connections aborted" />
+    <counter name="ServerConnTimedOut" summary="Connections timed out" />
+    <counter name="ServerConnNoSlotRejected" summary="Connections that failed to create due to lack of slots" />
+    <counter name="ServerConnRetryRejected" summary="Retries rejected: an invalid or expired token as server, a late or invalid Retry packet as client" />
+    <counter name="ServerConnRetryExpiredRejected" summary="Initials with an expired Retry token, also counted in ServerConnRetryRejected. Each gets an INVALID_TOKEN close so the client reconnects" />
+    <counter name="ServerPktDecryptFailed" enum="QuicEncryptionLevel" summary="Packets that failed decryption, by encryption level" />
+    <counter name="ServerPktNoKeyDropped" enum="QuicEncryptionLevel" summary="Packets dropped because the decryption key was missing, by encryption level" />
+    <counter name="ServerPktDropped" enum="QuicPktDropReason" summary="Received packets dropped, by reason" />
+    <counter name="ServerPktNoConnDropped" enum="QuicPktType" summary="Packets with an unknown connection ID, by packet type" />
+    <counter name="ServerPktRetransmitted" enum="QuicEncryptionLevel" summary="QUIC packets retransmitted, by encryption level" />
+    <counter name="ServerHandshakeCreated" summary="Handshake flows created" />
+    <counter name="ServerHandshakePoolFullRejected" summary="Handshakes dropped due to alloc fail" />
+    <counter name="ServerHandshakeEvicted" summary="Handshakes dropped due to eviction" />
+    <counter name="ServerStreamRx" deprecated="true" summary="Stream receive events" />
+    <counter name="ServerStreamRxBytes" deprecated="true" summary="Stream payload bytes received" />
+    <counter name="ServerFrameRx" enum="QuicFrameType" summary="QUIC frames received, by frame type" />
+    <counter name="ServerFrameParseFailed" summary="QUIC frames that failed to parse" />
+    <counter name="ServerPktMetaAcquireAttempted" enum="PktMetaAcquireResult" summary="Attempts to acquire packet metadata for transmission, by result" />
+    <counter name="ServerPktAckProcessed" enum="AckResult" summary="Received packets processed for acknowledgement, by result" />
+    <histogram name="ServerServiceDurationNanos" min="10" max="100000000" source="ticks">
+        <summary>Duration of one fd_quic_service call that processed a due connection timer</summary>
+    </histogram>
+    <histogram name="ServerPktRxDurationNanos" min="10" max="100000000" source="ticks">
+        <summary>Duration of processing one received packet</summary>
+    </histogram>
+
+    <!-- Vote history file -->
+
+    <counter name="VoteHistoryFileWritten" summary="Times the vote history file was written" />
+    <gauge name="VoteHistoryFileSlot" deprecated="true" summary="Root of the last written vote history file, which votor waits to vote past, 0 if not written yet" />
+    <gauge name="VoteHistoryFileSizeBytes" deprecated="true" summary="Size of the last written vote history file" />
+    <counter name="VoteHistoryFileSkipped" deprecated="true" summary="Vote history writes skipped because the history was too large; the file is emptied until it fits" />
+    <gauge name="WaitToVoteSlot" summary="First slot votor may vote in, past the vote history file and the votes it sent" />
+</tile>
+
+<tile name="gui">
+    <gauge name="ConnOpen" summary="Open HTTP connections to the GUI service, excluding connections upgraded to WebSocket" />
+    <gauge name="WebsocketConnOpen" summary="Open WebSocket connections to the GUI service" />
+
+    <counter name="WebsocketFrameTx" summary="WebSocket frames sent to all connections to the GUI service" />
+    <counter name="WebsocketFrameRx" summary="WebSocket frames received from all connections to the GUI service" />
+
+    <counter name="ConnTxBytes" summary="Bytes sent on all connections to the GUI service" />
+    <counter name="ConnRxBytes" summary="Bytes received on all connections to the GUI service" />
+
+    <gauge name="DiskAllocatedBytes" summary="Logical bytes allocated by the GUI database backing file" />
+
+    <gauge name="DbUsedBytes" enum="GuiDbType" summary="Bytes occupied by records present in the store ring" />
+    <gauge name="DbAllocatedBytes" enum="GuiDbType" summary="Bytes of regions owned by each database ring; grows on demand" />
+    <gauge name="DbFreeBytes" summary="Bytes of free regions not owned by any database ring" />
+
+    <gauge name="DbRecordUsed" enum="GuiDbType" summary="Records present in the store ring" />
+    <gauge name="DbRecordAllocated" enum="GuiDbType" summary="Record capacity of regions owned by each database ring; grows on demand" />
+
+    <counter name="DbKvQueried" enum="GuiDbType" summary="Key-value lookups (kv_get, kv_get_any, kv_iter_begin), by database" />
+    <counter name="DbTimeSeriesRecordAppended" enum="GuiDbType" summary="Time-series records appended, by database" />
+    <counter name="DbTimeSeriesScanned" enum="GuiDbType" summary="Time-series scans, by database" />
+    <counter name="DbTimeSeriesRecordRead" enum="GuiDbType" summary="Time-series records returned by scans, by database" />
+    <counter name="DbRecordEvicted" enum="GuiDbType" summary="Records evicted from the database, by database" />
+    <counter name="DbEvictionPassCompleted" enum="GuiDbType" summary="Eviction passes that removed at least one record, by database" />
+    <counter name="DbRegionClaimed" enum="GuiDbType" summary="Regions claimed from the free list, by database" />
+    <counter name="DbRegionReleased" enum="GuiDbType" summary="Regions returned to the free list, by database" />
+    <counter name="DbRecordDropped" enum="GuiDbType" summary="Records dropped because the database was full (MAP_FULL) or the KV index budget was exhausted (RING_FULL), by database" />
+    <counter name="DbForcedEvictWriteCompleted" enum="GuiDbType" summary="Writes that evicted records before succeeding, by database" />
+</tile>
+
+<enum name="GuiDbType">
+    <int value="0" name="SchedulerCounts" label="scheduler_counts" />
+    <int value="1" name="TileTimers" label="tile_timers" />
+    <int value="2" name="ShredEvents" label="shred_events" />
+    <int value="3" name="TxnStart" label="txn_start" />
+    <int value="4" name="TxnEnd" label="txn_end" />
+    <int value="5" name="Tower" label="Retired: no longer a database, always zero" />
+    <int value="6" name="Slot" label="slot" />
+    <int value="7" name="LeaderSlot" label="leader_slot" />
+    <int value="8" name="Epoch" label="epoch" />
+    <int value="9" name="TileStats" label="tile_stats" />
+    <int value="10" name="TxnWaterfall" label="txn_waterfall" />
+    <int value="11" name="TimelineDay" label="timeline_day" />
+    <int value="12" name="ReplayTxn" label="replay_txn" />
+    <int value="13" name="TimelineTileDay" label="timeline_tile_day" />
+    <int value="14" name="FecEvents" label="fec_events" />
+    <int value="15" name="FecEventArchive" label="fec_event_archive" />
+    <int value="16" name="ReplaySlotState" label="replay_slot_state" />
+    <int value="17" name="TimelineTileStateDay" label="timeline_tile_state_day" />
+    <int value="18" name="Votes" label="votes" />
+    <int value="19" name="VoteEvents" label="vote_events" />
+    <int value="20" name="ReplayLthash" label="replay_lthash" />
+    <int value="21" name="ReplayTxnBatch" label="replay_txn_batch" />
+    <int value="22" name="ReplayLthashBatch" label="replay_lthash_batch" />
+    <int value="23" name="VoteBatch" label="vote_batch" />
+</enum>
+
+<enum name="EventConnState">
+    <int value="0" name="Disconnected" label="Disconnected" />
+    <int value="1" name="Connecting" label="Connecting" />
+    <int value="2" name="Authenticating" label="Authenticating" />
+    <int value="3" name="Connected" label="Connected" />
+</enum>
+
+<tile name="event">
+    <gauge name="ConnState" states="EventConnState" summary="Telemetry server connection state" />
+    <gauge name="QueueUsed" summary="Events in the queue, sent-but-unacknowledged plus unsent" />
+    <gauge name="QueueUnsentCount" summary="Events in the event queue not yet sent to the event service" />
+
+    <counter name="QueueEvicted" summary="Oldest events overwritten because the queue was full" />
+    <gauge name="QueueUsedBytes" summary="Bytes used in the event queue" />
+    <gauge name="QueueCapacityBytes" summary="Event queue capacity" />
+
+    <counter name="EventTx" summary="Events written to the stream, including resends after reconnect" lint-allow="tile-prefix" />
+    <counter name="AckRx" summary="Acknowledgements received; one ack may retire many events" />
+    <gauge name="LastAckedNonce" summary="Nonce of the most recently acknowledged event, 0 if none" lint-allow="vocab" />
+
+    <counter name="StreamTxBytes" summary="Bytes sent to the event service" />
+    <counter name="StreamRxBytes" summary="Bytes received from the event service" />
+
+    <counter name="AuthFailed" summary="Authentication failures with the event service" />
+    <counter name="ResponseMalformedRejected" summary="Malformed responses received from the event service" />
+    <counter name="ConnAttempted" summary="Connection attempts to the event service" />
+    <counter name="HandshakeTimedOut" summary="Authentication handshakes that timed out" />
+    <counter name="CreditStalled" summary="Reconnects forced because the event service stopped granting HTTP/2 flow-control credit while data was pending" />
+</tile>
+
+<enum name="SnapType">
+    <int value="0" name="Full" label="Full snapshot" />
+    <int value="1" name="Incremental" label="Incremental snapshot" />
+</enum>
+
+<enum name="SnapmkJobState">
+    <int value="0" name="Idle" label="Idle, waiting for a job" />
+    <int value="1" name="Start" label="Starting" />
+    <int value="2" name="TarHeaders" label="Writing tar headers" />
+    <int value="3" name="Manifest" label="Writing manifest" />
+    <int value="4" name="AccdbCache" label="Writing cached accounts" />
+    <int value="5" name="AccdbCacheFlush" label="Flushing cached accounts" />
+    <int value="6" name="AccdbCacheFinish" label="Waiting for cached account flush" />
+    <int value="7" name="AccdbDisk" label="Writing on-disk accounts" />
+    <int value="8" name="AccdbDiskFlush" label="Flushing on-disk accounts" />
+    <int value="9" name="AccdbDiskFinish" label="Waiting for on-disk account flush" />
+    <int value="10" name="AccdbDelta" label="Writing incremental accounts" />
+    <int value="11" name="AccdbDeltaFlush" label="Flushing incremental accounts" />
+    <int value="12" name="AccdbDeltaFinish" label="Waiting for incremental account flush" />
+    <int value="13" name="StatusCache" label="Writing status cache" />
+    <int value="14" name="EofMarker" label="Writing tar EOF marker" />
+    <int value="15" name="Done" label="Done, notifying replay" />
+    <int value="16" name="Fail" label="Failed, cleaning up" />
+    <int value="17" name="Sleep" label="Sleeping" />
+    <int value="18" name="Startup" label="Waiting for startup" />
+    <int value="19" name="StartupBurst" label="Publishing pre-existing snapshots" />
+</enum>
+
+<tile name="snapmk">
+    <gauge name="JobState" states="SnapmkJobState" summary="Snapshot creation job state" />
+    <counter name="SnapshotStarted" enum="SnapType" summary="Snapshot creation jobs started, by snapshot type" />
+    <counter name="SnapshotFinished" enum="SnapType" summary="Snapshot creation jobs finished successfully, by snapshot type" />
+    <gauge name="LastStartedSlot" enum="SnapType" summary="Slot of the most recently started snapshot creation, by snapshot type, 0 if none since boot" />
+    <gauge name="LastFinishedSlot" enum="SnapType" summary="Slot of the most recently finished snapshot creation, by snapshot type, 0 if none since boot" />
+    <counter name="CompressConsumedBytes" summary="Uncompressed bytes fed to the compressor" />
+    <counter name="DiskWrittenBytes" summary="Compressed bytes written to snapshot files" />
+    <gauge name="CacheProgressBytes" summary="Bytes of the accounts database cache region scanned so far for the snapshot being created. Resets when a snapshot starts and holds at the total once the cached accounts phase finishes. Stays zero for an incremental snapshot, which does not scan the cache" />
+    <gauge name="CacheExpectedBytes" summary="Size of the accounts database cache region a cached accounts phase scans" />
+    <gauge name="IncrementalAccountProgress" summary="Accounts changed since the base snapshot that have been written so far for the incremental snapshot being created. Resets when a snapshot starts, and stays zero for a full snapshot, which has no changed account walk" />
+    <gauge name="IncrementalAccountExpected" summary="Accounts changed since the base snapshot, sampled when the incremental snapshot started; 0 for a full snapshot. Replay may record more changes while the job runs, so progress can exceed this" />
+    <counter name="IoBlockedDurationNanos" source="ticks" summary="Cumulative time blocked on I/O" />
+    <histogram name="DiskWriteDurationNanos" min="10000" max="10000000000" source="ticks">
+        <summary>Duration of one write to the snapshot file</summary>
+    </histogram>
+    <counter name="CompressDurationNanos" source="ticks" summary="Cumulative time spent compressing data" />
+    <gauge name="IncrementalAccountUsed" summary="Distinct accounts changed in rooted slots since the last full snapshot job started; saturates at IncrementalAccountCapacity" />
+    <gauge name="IncrementalAccountCapacity" summary="Maximum changed accounts that can be tracked; once reached, no incremental snapshot can be created until the next full snapshot" />
+    <gauge name="DiskAllocatedBytes" summary="Logical bytes allocated across managed snapshot files, including partial and retained files" />
+</tile>
+
+<tile name="snapzp">
+    <counter name="AccountCompressed" summary="Accounts compressed" />
+    <counter name="CompressConsumedBytes" summary="Uncompressed bytes fed to the compressor" />
+    <counter name="DiskWrittenBytes" summary="Compressed bytes written to snapshot files" />
+    <counter name="IoBlockedDurationNanos" source="ticks" summary="Cumulative time blocked on I/O" />
+    <histogram name="DiskWriteDurationNanos" min="10000" max="10000000000" source="ticks">
+        <summary>Duration of one write to the snapshot file</summary>
+    </histogram>
+    <counter name="CompressDurationNanos" source="ticks" summary="Cumulative time spent compressing accounts" />
+    <counter name="CacheReadTorn" summary="Cached account reads torn by eviction, handed back to snapmk to un-claim" />
+</tile>
+
+<tile name="snaprd">
+    <counter name="DiskReadBytes" summary="Bytes read from the account database file" />
+    <gauge name="ExportProgressBytes" summary="Account database bytes read so far for the current snapshot creation job" />
+    <gauge name="ExportExpectedBytes" summary="Account database bytes to read for the current snapshot creation job" />
+    <counter name="IoBlockedDurationNanos" source="ticks" summary="Cumulative time blocked on I/O" />
+    <histogram name="DiskReadDurationNanos" min="10000" max="10000000000" source="ticks">
+        <summary>Duration of one read from the account database file</summary>
+    </histogram>
+</tile>
+
+<tile name="snapsv">
+    <gauge name="SnapshotAvailable" enum="SnapType" summary="Snapshot files currently available for download" />
+    <counter name="HttpRequestServed" summary="HTTP requests served" />
+    <gauge name="ConnOpen" summary="Open HTTP connections to the snapshot service" />
+    <counter name="HttpRxBytes" summary="Bytes received in requests to the snapshot service" />
+    <counter name="HttpTxBytes" summary="Bytes sent in responses from the snapshot service" />
+    <counter name="DiskReadBytes" summary="Bytes read from snapshot files to serve requests" />
+    <histogram name="DiskReadDurationNanos" min="10000" max="10000000000">
+        <summary>Duration of one read from a snapshot file, from queueing the read until the tile sees it complete</summary>
+    </histogram>
+</tile>
+
+<tile name="motor">
+</tile>
+
+<tile name="solcap" telemetry="false">
+</tile>
+
+</metrics>

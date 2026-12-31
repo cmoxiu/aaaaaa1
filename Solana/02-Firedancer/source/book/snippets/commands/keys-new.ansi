@@ -1,0 +1,2 @@
+$ firedancer keys new ~/identity.json --config config.toml
+[32mNOTICE [0m successfully created keypair in [2m/home/firedancer/identity.json[0m

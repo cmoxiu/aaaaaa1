@@ -1,0 +1,18 @@
+CPPFLAGS+=-mfpmath=sse -falign-functions=32
+
+ifdef FD_USING_GCC
+CPPFLAGS+=-mbranch-cost=5 -falign-jumps=32 -falign-labels=32 -falign-loops=32
+endif
+
+# Don't attempt to transform vsprtps into vrsqrtps (not IEEE-compliant)
+ifdef FD_USING_CLANG
+CPPFLAGS+=-Xclang -target-feature -Xclang +fast-vector-fsqrt
+endif
+
+# -falign-functions since Clang/LLVM 7
+# -falign-loops     since Clang/LLVM 13
+
+FD_HAS_X86:=1
+FD_ARCH_SUPPORTS_SANDBOX:=1
+
+include config/extra/with-s2nbignum.mk

@@ -1,0 +1,2 @@
+$ firedancer configure check hyperthreads
+[93mWARNING[0m pack cpu 1 has hyperthread pair cpu 65 which should be offline or in the isolated cpuset partition (`configure init cpuset`). Proceeding but performance may be reduced.

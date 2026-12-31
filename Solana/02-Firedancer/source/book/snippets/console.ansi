@@ -1,0 +1,5 @@
+$ sudo firedancer configure init console
+[32mNOTICE [0m [1mconsole[0m ... unconfigured ... [2mconsole loglevel is 7; kernel messages render console work on the printing CPU[0m
+[32mNOTICE [0m [1mconsole[0m ... configuring
+[32mNOTICE [0m [2mRUN: `echo "0" > /sys/class/graphics/fbcon/cursor_blink`[0m
+[32mNOTICE [0m [2mRUN: `echo "2" > /proc/sys/kernel/printk`[0m

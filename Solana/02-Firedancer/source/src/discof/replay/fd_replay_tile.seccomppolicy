@@ -1,0 +1,100 @@
+# logfile_fd: It can be disabled by configuration, but typically tiles
+#             will open a log file on boot and write all messages there.
+#
+# accounts_fd: The file descriptor for the accounts database.  Execution
+#              tiles may need to pull accounts into the cache from disk,
+#              or purge out of cache to the disk to make forward
+#              progress.
+#
+# epoch_credits_fd: Disk backing for epoch-credit sets beyond the
+#                   in-memory cache.
+#
+# cost_tracker_fd: Disk backing for cost trackers beyond the in-memory
+#                  cache.
+#
+# vote_stakes_fd: Disk backing for t-1 vote stakes sets beyond the
+#                 in-memory cache.
+#
+# txncache_fd: Disk backing for transaction cache pages beyond the
+#              in-memory cache.
+uint logfile_fd, uint accounts_fd, uint store_fd, uint stake_spill_fd, uint epoch_credits_fd, uint cost_tracker_fd, uint vote_stakes_fd, uint txncache_fd
+
+# logging: all log messages are written to a file and/or pipe
+#
+# 'WARNING' and above are written to the STDERR pipe, while all messages
+# are always written to the log file.
+#
+# arg 0 is the file descriptor to write to.  The boot process ensures
+# that descriptor 2 is always STDERR.
+write: (or (eq (arg 0) 2)
+           (eq (arg 0) logfile_fd))
+
+# logging: 'WARNING' and above fsync the logfile to disk immediately
+#
+# arg 0 is the file descriptor to fsync.
+fsync: (eq (arg 0) logfile_fd)
+
+# accounts database: write to the accounts database
+#
+# Users of the accounts database may need to write data to persistent
+# storage if the cache is full (to complete an eviction).
+#
+# arg 0 is the file descriptor to write to.
+pwritev2: (eq (arg 0) accounts_fd)
+
+# accounts database: read from the accounts database
+#
+# Users of the accounts database may need to read data into the cache.
+#
+# arg 0 is the file descriptor to read from
+preadv2: (eq (arg 0) accounts_fd)
+
+# accounts database: allocate more space from the disk
+#
+# The accounts database allocates more space from the underlying storage
+# device in chunks, as it runs out.
+fallocate: (and (eq (arg 0) accounts_fd)
+                (eq (arg 1) 0))
+
+# snapshot producer: power saving
+#
+# The snapmk tile usually sleeps to save power.  A futex is used to wake
+# it back up to start producing a snapshot.
+#
+# In the efficient scheduler mode the tile also parks on its own sleep
+# word with FUTEX_WAIT_BITSET when idle.
+#
+# arg 1 is the futex op.  For the wake, arg 2 is the wake count.  For
+# the park, arg 2 is the expected value of the word, always 0 (parked).
+futex: (or (and (eq (arg 1) FUTEX_WAKE)
+                (eq (arg 2) 1))
+           (and (eq (arg 1) FUTEX_WAIT_BITSET)
+                (eq (arg 2) 0)))
+
+# power saving: resume an interrupted sleep
+#
+# A signal delivered to a parked tile interrupts its futex_wait, and the
+# kernel resumes the wait with the remaining timeout via restart_syscall
+# when the tile next runs.
+restart_syscall
+
+# store disk layer: rare reads of spilled FEC payloads
+#
+# stake delegations, epoch credits, cost trackers and vote stakes:
+# records spilled beyond their in-memory caches.
+# transaction cache: read spilled pages
+pread64: (or (eq (arg 0) store_fd)
+             (eq (arg 0) stake_spill_fd)
+             (eq (arg 0) epoch_credits_fd)
+             (eq (arg 0) cost_tracker_fd)
+             (eq (arg 0) vote_stakes_fd)
+             (eq (arg 0) txncache_fd))
+
+# stake delegations, epoch credits, cost trackers and vote stakes: disk
+# spill
+# transaction cache: spill pages to disk
+pwrite64: (or (eq (arg 0) stake_spill_fd)
+              (eq (arg 0) epoch_credits_fd)
+              (eq (arg 0) cost_tracker_fd)
+              (eq (arg 0) vote_stakes_fd)
+              (eq (arg 0) txncache_fd))

@@ -1,0 +1,81 @@
+*ATTIC*
+/build
+/build-cross
+bin
+dump
+unit-test
+tmp
+frontend
+.DS_Store
+
+genhtml/
+target/
+*.lcov
+*.profraw
+*.profdata
+/report
+flamegraph.html
+perf.data
+perf.data.old
+
+# GDB
+.gdb_history
+
+# Clangd
+.cache
+/.clangd
+compile_commands.json
+
+# Rust
+**/Cargo.lock
+
+# Cross-compile sysroot
+opt/
+
+# Nix
+/result
+
+# Vimdiff
+*.orig
+
+# Vim
+*.swp
+*.swo
+
+# VSCode
+.vscode
+
+.claude
+
+# JetBrains
+.fleet
+.idea
+
+# Packet Captures
+*.pcap
+*.pcapng
+
+# Logs
+*.log
+
+# VitePress docs
+/book/.vitepress/cache
+/book/.vitepress/dist
+/book/node_modules
+
+# Custom config
+/*.toml
+/*.sh
+
+# Python
+venv
+.venv
+*.pyc
+*.egg-info/
+
+# LLMs
+.claude
+.codex
+
+# Version derive
+src/util/fd_version_generated.h

@@ -1,0 +1,29 @@
+#!/bin/bash
+
+# Check if the network parameter is provided
+if [ -z "$1" ]; then
+  echo "Usage: source set_network_env.sh <network>"
+  return 1
+fi
+
+# Get the network parameter
+network=$1
+
+case $network in
+  "mainnet")
+    export BUCKET_ENDPOINT="gs://mainnet-beta-ledger-us-ny5"
+    export GENESIS_FILE="https://api.mainnet-beta.solana.com/genesis.tar.bz2"
+    ;;
+  "testnet")
+    export BUCKET_ENDPOINT="gs://testnet-ledger-us-sv15"
+    export GENESIS_FILE="https://api.testnet.solana.com/genesis.tar.bz2"
+    ;;
+  "devnet")
+    export BUCKET_ENDPOINT="gs://solana-devnet-ledger-us-ny5"
+    export GENESIS_FILE="https://api.devnet.solana.com/genesis.tar.bz2"
+    ;;
+  *)
+    echo "Unknown network: $network"
+    return 1
+    ;;
+esac

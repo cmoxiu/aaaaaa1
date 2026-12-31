@@ -1,0 +1,7 @@
+$ sudo firedancer configure init cpuset
+[32mNOTICE [0m [1mcpuset[0m ... unconfigured ... [2m`/sys/fs/cgroup/fd1` does not exist[0m
+[32mNOTICE [0m [1mcpuset[0m ... configuring
+[32mNOTICE [0m [2mRUN: `echo "+cpuset" > /sys/fs/cgroup/cgroup.subtree_control`[0m
+[32mNOTICE [0m [2mRUN: `mkdir /sys/fs/cgroup/fd1`[0m
+[32mNOTICE [0m [2mRUN: `echo "1-35,65-66,90-99" > /sys/fs/cgroup/fd1/cpuset.cpus`[0m
+[32mNOTICE [0m [2mRUN: `echo "isolated" > /sys/fs/cgroup/fd1/cpuset.cpus.partition`[0m
