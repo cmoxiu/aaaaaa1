@@ -1,0 +1,59 @@
+{
+  "key": "324-0x34f1696b5c68db6531d7c5b2ed2433486a1f2c1c",
+  "address": "0x34f1696b5c68db6531d7c5b2ed2433486a1f2c1c",
+  "chain": "zkSync",
+  "chain_id": 324,
+  "role": "implementation",
+  "primary_keys": [
+    "324-0xaf01ae13fb67ad2bb2d76f29a83961069a5f245f"
+  ],
+  "primary_records": [
+    "04-05-Frax/chains/zkSync/0xaf01ae13fb67ad2bb2d76f29a83961069a5f245f/record.json"
+  ],
+  "build": "zkSync-WFRAXTokenOFTUpgradeable",
+  "entry": "04-05-Frax/verified-sources/sources/zkSync/OFT/contracts/WFRAXTokenOFTUpgradeable.sol",
+  "sources": "04-05-Frax/verified-sources/sources/zkSync/OFT",
+  "contract": "WFRAXTokenOFTUpgradeable",
+  "source_files": 62,
+  "current_pointer_verified": false,
+  "publication_materials": {
+    "explorer": {
+      "url": "https://block-explorer-api.mainnet.zksync.io/api?module=contract&action=getsourcecode&address=0x34f1696b5c68db6531d7c5b2ed2433486a1f2c1c",
+      "status": 200,
+      "sha256": "f743b7a9d8fdc912882ac6861c2c49667fccd5bd65ee695ca3ae1121cc017c2a",
+      "date": "Thu, 31 Dec 2026 16:20:34 GMT",
+      "bytes": 344633,
+      "zip_entry": "zkSync/explorer/0x34f1696b5c68db6531d7c5b2ed2433486a1f2c1c.json"
+    },
+    "verification": {
+      "url": "https://zksync2-mainnet-explorer.zksync.io/contract_verification/info/0x34f1696b5c68db6531d7c5b2ed2433486a1f2c1c",
+      "status": 200,
+      "sha256": "9e347f45ba3d3dc25f66daf7aa393ae07ab2e773c32b1a2a6f0f26d6c3511440",
+      "date": "Thu, 31 Dec 2026 16:20:30 GMT",
+      "bytes": 528382,
+      "zip_entry": "zkSync/verification/0x34f1696b5c68db6531d7c5b2ed2433486a1f2c1c.json"
+    }
+  },
+  "original_publications": [
+    "04-05-Frax/releases/OFT-1.2.0/chains/zkSync/0x34f1696b5c68db6531d7c5b2ed2433486a1f2c1c/record.json"
+  ],
+  "verified_at": "2026-10-26T16:17:31.475786665Z",
+  "provider": "zkSync contract verification",
+  "compiler_zksolc": "v1.5.15",
+  "compiler_solc": "zkVM-0.8.22-1.0.1",
+  "verification_problems": [
+    "incorrectMetadata"
+  ],
+  "verification_bytecode_sha256": "6e8cd9eb268e51607c6ea8e4aacbf3bd1e7816229f8d73ed54866533632d301e",
+  "verification_bytecode_bytes": 83488,
+  "compiler_optimizer": {
+    "disable_system_request_memoization": true,
+    "enabled": true,
+    "mode": "3",
+    "size_fallback": false
+  },
+  "reported_optimizer_flag": true,
+  "evidence": "native_verifier_metadata_warning",
+  "note": "地址有完整验证源码与产物，服务标注 incorrectMetadata。该产物不能独立证明部署元数据一致，也不能确认代理已启用这一实现。",
+  "build_index": "复核/第十轮/builds.json"
+}

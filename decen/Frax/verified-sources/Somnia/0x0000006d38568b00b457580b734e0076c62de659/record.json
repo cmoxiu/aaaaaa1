@@ -1,0 +1,37 @@
+{
+  "key": "5031-0x0000006d38568b00b457580b734e0076c62de659",
+  "address": "0x0000006d38568b00b457580b734e0076c62de659",
+  "chain": "Somnia",
+  "chain_id": 5031,
+  "role": "shell",
+  "primary_keys": [
+    "5031-0x0000006d38568b00b457580b734e0076c62de659"
+  ],
+  "primary_records": [
+    "04-05-Frax/chains/Somnia/0x0000006d38568b00b457580b734e0076c62de659/record.json"
+  ],
+  "build": "Somnia-FraxUpgradeableProxy",
+  "entry": "04-05-Frax/verified-sources/sources/Somnia/Hop/node_modules/frax-standard-solidity/src/FraxUpgradeableProxy.sol",
+  "sources": "04-05-Frax/verified-sources/sources/Somnia/Hop",
+  "contract": "FraxUpgradeableProxy",
+  "source_files": 9,
+  "current_pointer_verified": false,
+  "publication_materials": {
+    "blockscout": {
+      "url": "https://explorer.somnia.network/api/v2/smart-contracts/0x0000006D38568b00B457580b734e0076C62de659",
+      "sha256": "2563fa1723e73efd660eccff010c055ac17e62402dc80e83fe407246996bcc21",
+      "date": "Thu, 31 Dec 2026 16:22:48 GMT",
+      "bytes": 34385,
+      "zip_entry": "Somnia/0x0000006d38568b00b457580b734e0076c62de659.json"
+    }
+  },
+  "provider": "Somnia Blockscout",
+  "verified_at": "2026-10-12T13:20:57Z",
+  "compiler_solc": "solc 0.8.23+commit.f704f362",
+  "runtime_sha256": "0ec91629fd1a7461e54b3137f74beafd91b1f32e93094fdd7f9d29165e147898",
+  "runtime_bytes": 1686,
+  "evidence": "evm_published_runtime",
+  "note": "公开浏览器提供运行时代码。历史广播中的回执冲突仍按原记录保留。",
+  "explorer_recorded_implementation": "0xcefA9C7FD4c9151D15019e7e3AEf1eB341e22b13",
+  "build_index": "复核/第十轮/builds.json"
+}

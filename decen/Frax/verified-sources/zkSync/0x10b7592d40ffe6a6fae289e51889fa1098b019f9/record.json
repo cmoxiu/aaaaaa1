@@ -1,0 +1,61 @@
+{
+  "key": "324-0x10b7592d40ffe6a6fae289e51889fa1098b019f9",
+  "address": "0x10b7592d40ffe6a6fae289e51889fa1098b019f9",
+  "chain": "zkSync",
+  "chain_id": 324,
+  "role": "implementation",
+  "primary_keys": [
+    "324-0xc7ab797019156b543b7a3fbf5a99ecdab9eb4440",
+    "324-0xfd78fd3667def2f1097ed221ec503ae477155394"
+  ],
+  "primary_records": [
+    "04-05-Frax/chains/zkSync/0xc7ab797019156b543b7a3fbf5a99ecdab9eb4440/record.json",
+    "04-05-Frax/chains/zkSync/0xfd78fd3667def2f1097ed221ec503ae477155394/record.json"
+  ],
+  "build": "zkSync-FraxOFTUpgradeable",
+  "entry": "04-05-Frax/verified-sources/sources/zkSync/OFT/contracts/FraxOFTUpgradeable.sol",
+  "sources": "04-05-Frax/verified-sources/sources/zkSync/OFT",
+  "contract": "FraxOFTUpgradeable",
+  "source_files": 62,
+  "current_pointer_verified": false,
+  "publication_materials": {
+    "explorer": {
+      "url": "https://block-explorer-api.mainnet.zksync.io/api?module=contract&action=getsourcecode&address=0x10b7592d40ffe6a6fae289e51889fa1098b019f9",
+      "status": 200,
+      "sha256": "59287aa7e4a7183d2cb35f10e6ec08ad5edbd862ba62ca01df6a173060d4a7dd",
+      "date": "Thu, 31 Dec 2026 16:20:33 GMT",
+      "bytes": 345431,
+      "zip_entry": "zkSync/explorer/0x10b7592d40ffe6a6fae289e51889fa1098b019f9.json"
+    },
+    "verification": {
+      "url": "https://zksync2-mainnet-explorer.zksync.io/contract_verification/info/0x10b7592d40ffe6a6fae289e51889fa1098b019f9",
+      "status": 200,
+      "sha256": "b0d3f9d1259857242ce2e29b0b8096651ca164e883dede3cc0f0d3f96bf92570",
+      "date": "Thu, 31 Dec 2026 16:20:31 GMT",
+      "bytes": 548482,
+      "zip_entry": "zkSync/verification/0x10b7592d40ffe6a6fae289e51889fa1098b019f9.json"
+    }
+  },
+  "original_publications": [
+    "04-05-Frax/releases/OFT-1.2.0/chains/zkSync/0x10b7592d40ffe6a6fae289e51889fa1098b019f9/record.json"
+  ],
+  "verified_at": "2026-10-26T16:18:11.572812814Z",
+  "provider": "zkSync contract verification",
+  "compiler_zksolc": "v1.5.15",
+  "compiler_solc": "zkVM-0.8.22-1.0.1",
+  "verification_problems": [
+    "incorrectMetadata"
+  ],
+  "verification_bytecode_sha256": "81ea54074f340abd7dc35ed595d3d8a6e4af24e3384118f594236a475d0b9743",
+  "verification_bytecode_bytes": 90464,
+  "compiler_optimizer": {
+    "disable_system_request_memoization": true,
+    "enabled": true,
+    "mode": "3",
+    "size_fallback": false
+  },
+  "reported_optimizer_flag": true,
+  "evidence": "native_verifier_metadata_warning",
+  "note": "地址有完整验证源码与产物，服务标注 incorrectMetadata。该产物不能独立证明部署元数据一致，也不能确认代理已启用这一实现。",
+  "build_index": "复核/第十轮/builds.json"
+}

@@ -1,0 +1,14 @@
+{
+  "key": "196-0x43edd7f3831b08fe70b7555ddd373c8bf65a9050",
+  "chain": "X-Layer",
+  "chain_id": 196,
+  "address": "0x43eDD7f3831b08FE70B7555ddD373C8bF65a9050",
+  "names": [
+    "OFT / frxETH"
+  ],
+  "primary": "04-05-Frax/chains/X-Layer/0x43edd7f3831b08fe70b7555ddd373c8bf65a9050/record.json",
+  "subject_material": null,
+  "published_implementation_material": "04-05-Frax/verified-sources/X-Layer/0x05a4a277866db17f20a118630fde7c35e0da2112/record.json",
+  "published_implementation_key": "196-0x05a4a277866db17f20a118630fde7c35e0da2112",
+  "pointer_checked": false
+}

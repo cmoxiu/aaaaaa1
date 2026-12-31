@@ -1,0 +1,37 @@
+{
+  "key": "5031-0xbfcb6f2f811a0da4d54386458bf888b769ebfc5f",
+  "address": "0xbfcb6f2f811a0da4d54386458bf888b769ebfc5f",
+  "chain": "Somnia",
+  "chain_id": 5031,
+  "role": "standalone",
+  "primary_keys": [
+    "5031-0xbfcb6f2f811a0da4d54386458bf888b769ebfc5f"
+  ],
+  "primary_records": [
+    "04-05-Frax/chains/Somnia/0xbfcb6f2f811a0da4d54386458bf888b769ebfc5f/record.json"
+  ],
+  "build": "Somnia-RemoteAdmin",
+  "entry": "04-05-Frax/verified-sources/sources/Somnia/Hop/src/contracts/RemoteAdmin.sol",
+  "sources": "04-05-Frax/verified-sources/sources/Somnia/Hop",
+  "contract": "RemoteAdmin",
+  "source_files": 2,
+  "current_pointer_verified": false,
+  "publication_materials": {
+    "blockscout": {
+      "url": "https://explorer.somnia.network/api/v2/smart-contracts/0xbfCb6F2f811a0DA4D54386458bF888B769EbFc5F",
+      "sha256": "e11aa711e5c2e0f1b93d8496e9519161aca6171b3b2408378d3c94531d7ab5e6",
+      "date": "Thu, 31 Dec 2026 16:22:49 GMT",
+      "bytes": 7752,
+      "zip_entry": "Somnia/0xbfcb6f2f811a0da4d54386458bf888b769ebfc5f.json"
+    }
+  },
+  "provider": "Somnia Blockscout",
+  "verified_at": "2026-10-12T13:20:55Z",
+  "compiler_solc": "solc 0.8.23+commit.f704f362",
+  "runtime_sha256": "7669e832fe4cd235cb69b6535bb664c13caefd52f4437e777de54fdacc084286",
+  "runtime_bytes": 1225,
+  "evidence": "evm_published_runtime",
+  "note": "公开浏览器提供运行时代码。历史广播中的回执冲突仍按原记录保留。",
+  "immutable_values_from": "复核/第五轮/hop5.json",
+  "build_index": "复核/第十轮/builds.json"
+}

@@ -1,0 +1,14 @@
+{
+  "key": "5031-0xbfcb6f2f811a0da4d54386458bf888b769ebfc5f",
+  "chain": "Somnia",
+  "chain_id": 5031,
+  "address": "0xbfCb6F2f811a0DA4D54386458bF888B769EbFc5F",
+  "names": [
+    "RemoteAdmin"
+  ],
+  "primary": "04-05-Frax/chains/Somnia/0xbfcb6f2f811a0da4d54386458bf888b769ebfc5f/record.json",
+  "subject_material": "04-05-Frax/verified-sources/Somnia/0xbfcb6f2f811a0da4d54386458bf888b769ebfc5f/record.json",
+  "published_implementation_material": null,
+  "published_implementation_key": null,
+  "pointer_checked": false
+}

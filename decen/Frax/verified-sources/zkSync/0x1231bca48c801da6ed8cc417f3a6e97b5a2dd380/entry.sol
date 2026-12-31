@@ -1,0 +1,1 @@
+../../sources/zkSync/OFT/contracts/frxUsd/FrxUSDOFTUpgradeable.sol

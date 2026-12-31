@@ -1,0 +1,1 @@
+../../../../verified-sources/X-Layer/0x05a4a277866db17f20a118630fde7c35e0da2112/entry.sol

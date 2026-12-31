@@ -1,0 +1,71 @@
+{
+  "key": "324-0x000000000e0e120fcac7b4d98e9e35e1de6fdadb",
+  "address": "0x000000000e0e120fcac7b4d98e9e35e1de6fdadb",
+  "chain": "zkSync",
+  "chain_id": 324,
+  "role": "standalone",
+  "primary_keys": [
+    "324-0x000000000e0e120fcac7b4d98e9e35e1de6fdadb"
+  ],
+  "primary_records": [
+    "04-05-Frax/chains/zkSync/0x000000000e0e120fcac7b4d98e9e35e1de6fdadb/record.json"
+  ],
+  "build": "zkSync-RemoteAdmin",
+  "entry": "04-05-Frax/verified-sources/sources/zkSync/RemoteAdmin/src/contracts/RemoteAdmin.sol",
+  "sources": "04-05-Frax/verified-sources/sources/zkSync/RemoteAdmin",
+  "contract": "RemoteAdmin",
+  "source_files": 2,
+  "current_pointer_verified": false,
+  "publication_materials": {
+    "explorer": {
+      "url": "https://block-explorer-api.mainnet.zksync.io/api?module=contract&action=getsourcecode&address=0x000000000E0E120FCAc7b4d98e9E35E1DE6fdadb",
+      "status": 200,
+      "sha256": "6bd0dc5194c02f3a5bd23b9973f3b4129413854be4701a1d90532901e881054f",
+      "date": "Thu, 31 Dec 2026 16:20:26 GMT",
+      "bytes": 5281,
+      "zip_entry": "zkSync/explorer/0x000000000e0e120fcac7b4d98e9e35e1de6fdadb.json"
+    },
+    "verification": {
+      "url": "https://zksync2-mainnet-explorer.zksync.io/contract_verification/info/0x000000000E0E120FCAc7b4d98e9E35E1DE6fdadb",
+      "status": 200,
+      "sha256": "13f143c8f63b4f5a083fd781928037d6feb1581423b47d5418c2b773e6069ed5",
+      "date": "Thu, 31 Dec 2026 16:20:24 GMT",
+      "bytes": 15705,
+      "zip_entry": "zkSync/verification/0x000000000e0e120fcac7b4d98e9e35e1de6fdadb.json"
+    }
+  },
+  "verified_at": "2026-03-02T23:51:53.985423702Z",
+  "provider": "zkSync contract verification",
+  "compiler_zksolc": "v1.5.15",
+  "compiler_solc": "zkVM-0.8.23-1.0.2",
+  "verification_problems": [
+    "incorrectMetadata"
+  ],
+  "verification_bytecode_sha256": "0e42170ea674f94e6ae8484b4ccf3ffff1934c71b2cdbf2008c1dc8af7f661a7",
+  "verification_bytecode_bytes": 4448,
+  "compiler_optimizer": {
+    "disable_system_request_memoization": true,
+    "enabled": true,
+    "mode": "3",
+    "size_fallback": false
+  },
+  "reported_optimizer_flag": true,
+  "evidence": "native_rebuilt_published_exact",
+  "published_record": "复核/第五轮/hop5.json",
+  "published_code_sha256": "c5114c0ac5b4435f4bf1420fec25c30c5d5a001616032a936e255af46b1a2fd8",
+  "note": "验证库的 Shanghai 产物与官方发布字节仅在 CBOR 中 32 字节 IPFS 摘要不同。仅改用该提交的 Paris 设置后，4,448 字节与项目发布记录一致，含元数据，成功回执与部署日志一致。保留验证库原始警告。",
+  "build_index": "复核/第十轮/builds.json",
+  "original_evidence": "native_only_ipfs_diff",
+  "published_build": "zkSync-RemoteAdmin-release",
+  "published_build_sha256": "c5114c0ac5b4435f4bf1420fec25c30c5d5a001616032a936e255af46b1a2fd8",
+  "published_build_bytes": 4448,
+  "published_build_tools": [
+    "zksolc-linux-amd64-gnu-v1.5.15",
+    "solc-linux-amd64-0.8.23-1.0.2"
+  ],
+  "creation_transaction": "0xc412aeffb156a9f72676f4dfb8c9b4b317fffa35a92bc8ecf8d3ea40e68882f6",
+  "receipt_block": "0x41ad94d",
+  "published_code_hash": "0x0100008bc5b4435f4bf1420fec25c30c5d5a001616032a936e255af46b1a2fd8",
+  "published_build_input_sha256": "7f170afe670df21be66cca9b7d43245176ec669faf674ab1b84b42677d0d4400",
+  "published_build_config": "复核/第十轮/project-configs.json"
+}

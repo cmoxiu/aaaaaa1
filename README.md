@@ -1,10 +1,10 @@
 # Decen 项目源码归档
 
-本地两套归档中有 13 个项目提供了实现源码。下表列出 7,803 个源码和脚本路径，同一文件随不同网络、版本或构建包出现时分别保留。另有一份 Adrena 调用接口源码。按文件内容去重后，共有 2,296 份不同源码及脚本。
+本地两套归档中有 13 个项目提供了实现源码。下表列出 8,045 个源码和脚本路径，同一文件随不同网络、版本或构建包出现时分别保留。另有一份 Adrena 调用接口源码。按文件内容去重后，共有 2,347 份不同源码及脚本。
 
 | 项目 | 源码和脚本 | 主要内容 | 上游 |
 |---|---:|---|---|
-| [Frax](decen/Frax/) | 5,021 | 逐链地址源码包、官方仓库、发布版与编译依赖 | [FraxFinance](https://github.com/FraxFinance) |
+| [Frax](decen/Frax/) | 5,263 | 逐链地址源码包、官方仓库、发布版与编译依赖 | [FraxFinance](https://github.com/FraxFinance) |
 | [Nosana](decen/Nosana/) | 546 | Jobs、Nodes、Pools、Rewards、Staking 与历史版本 | [nosana-ci/nosana-programs](https://github.com/nosana-ci/nosana-programs) |
 | [SAEP](decen/SAEP/) | 422 | 链上程序、电路、服务、客户端与门户 | [SolanaAEP/saep](https://github.com/SolanaAEP/saep) |
 | [Anchor](decen/Anchor/) | 372 | 语言框架、客户端、工具链与测试 | [otter-sec/anchor](https://github.com/otter-sec/anchor) |
@@ -24,7 +24,7 @@
 
 从编译输入中单独提取了 [Frax 的 44 份依赖](decen/Frax/compiler-inputs/) 和 [SBC 的 18 份依赖](decen/SBC/compiler-inputs/)。每组的 sources.json 记录原路径及 SHA-256。测试、接口、第三方依赖和脚本均按原文保留，许可证与署名沿用上游文件。
 
-[Adrena](decen/interfaces/Adrena/) 仅有公开的 IDL 与 CPI 调用接口。Solana Mobile 的两个 SKR 程序未取得原始实现。归档不包含反编译结果、链上二进制或本地复核日志。
+[Adrena](decen/interfaces/Adrena/) 仅有公开的 IDL 与 CPI 调用接口。[Solana Mobile](decen/interfaces/SKR/) 仅有 SKR Staking 历史接口，两个 SKR 程序都未取得原始实现。归档不包含反编译结果、链上二进制或本地复核日志。
 
 ## 文件校验
 

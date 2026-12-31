@@ -1,0 +1,50 @@
+{
+  "key": "196-0x05a4a277866db17f20a118630fde7c35e0da2112",
+  "address": "0x05a4a277866db17f20a118630fde7c35e0da2112",
+  "chain": "X-Layer",
+  "chain_id": 196,
+  "role": "implementation",
+  "primary_keys": [
+    "196-0x3ec3849c33291a9ef4c5db86de593eb4a37fde45",
+    "196-0x43edd7f3831b08fe70b7555ddd373c8bf65a9050"
+  ],
+  "primary_records": [
+    "04-05-Frax/chains/X-Layer/0x3ec3849c33291a9ef4c5db86de593eb4a37fde45/record.json",
+    "04-05-Frax/chains/X-Layer/0x43edd7f3831b08fe70b7555ddd373c8bf65a9050/record.json"
+  ],
+  "build": "X-Layer-release",
+  "entry": "04-05-Frax/releases/OFT-1.2.0/sources/contracts/FraxOFTUpgradeable.sol",
+  "sources": "04-05-Frax/releases/OFT-1.2.0/sources",
+  "contract": "FraxOFTUpgradeable",
+  "source_files": 62,
+  "current_pointer_verified": false,
+  "publication_materials": {
+    "sourcify": {
+      "url": "https://sourcify.dev/server/v2/contract/196/0x05a4a277866db17f20a118630fde7c35e0da2112?fields=all",
+      "sha256": "0584a7e3446069435a3fbfff73fbfa6eb5a53145f17cc5132e79ac5057270ede",
+      "date": "Thu, 31 Dec 2026 16:28:26 GMT",
+      "bytes": 1306050,
+      "zip_entry": "X-Layer/0x05a4a277866db17f20a118630fde7c35e0da2112.json"
+    }
+  },
+  "original_publications": [
+    "04-05-Frax/releases/OFT-1.2.0/chains/X-Layer/0x05a4a277866db17f20a118630fde7c35e0da2112/record.json"
+  ],
+  "provider": "Sourcify",
+  "provider_match": "match",
+  "verified_at": "2026-10-26T07:18:03Z",
+  "deployment": {
+    "transactionHash": "0x75bce22010b09bf9a35345797da92cfb99c751d7bb80f3859645cca17c708c00",
+    "blockNumber": "74228544",
+    "transactionIndex": "11",
+    "deployer": "0x54F9b12743A7DeeC0ea48721683cbebedC6E17bC"
+  },
+  "compiler_solc": "0.8.22+commit.4fc1097e",
+  "evidence": "official_release_creation_and_runtime",
+  "alternate_build": "X-Layer-sourcify",
+  "published_creation_sha256": "07361004b26a0a9575d1fd30b1918a29de628a45fedf73f3143ddd2c080bd131",
+  "runtime_bytes": 22232,
+  "runtime_sha256": "b702e405ad8578642e304d60ebc340258a05ef19195fdbce20e4b31e975be8e1",
+  "note": "Sourcify 原生等级为 match。项目发布构建按编译器声明链接库及回填不可变量后，完整创建输入及运行时代码均相同，发布交易与登记交易哈希一致。原广播缺成功回执，未确认此后代理指向。",
+  "build_index": "复核/第十轮/builds.json"
+}

@@ -1,0 +1,57 @@
+{
+  "key": "324-0xcefa9c7fd4c9151d15019e7e3aef1eb341e22b13",
+  "address": "0xcefa9c7fd4c9151d15019e7e3aef1eb341e22b13",
+  "chain": "zkSync",
+  "chain_id": 324,
+  "role": "implementation",
+  "primary_keys": [
+    "324-0x0000006d38568b00b457580b734e0076c62de659"
+  ],
+  "primary_records": [
+    "04-05-Frax/chains/zkSync/0x0000006d38568b00b457580b734e0076c62de659/record.json"
+  ],
+  "build": "zkSync-RemoteHopV201",
+  "entry": "04-05-Frax/verified-sources/sources/zkSync/Hop/src/contracts/hop/RemoteHopV201.sol",
+  "sources": "04-05-Frax/verified-sources/sources/zkSync/Hop",
+  "contract": "RemoteHopV201",
+  "source_files": 56,
+  "current_pointer_verified": false,
+  "publication_materials": {
+    "explorer": {
+      "url": "https://block-explorer-api.mainnet.zksync.io/api?module=contract&action=getsourcecode&address=0xcefa9c7fd4c9151d15019e7e3aef1eb341e22b13",
+      "status": 200,
+      "sha256": "9f73032441c194bccd49becf23d3f2dc2f9be8969620341ac0baeb0af6b4e454",
+      "date": "Thu, 31 Dec 2026 16:20:33 GMT",
+      "bytes": 400943,
+      "zip_entry": "zkSync/explorer/0xcefa9c7fd4c9151d15019e7e3aef1eb341e22b13.json"
+    },
+    "verification": {
+      "url": "https://zksync2-mainnet-explorer.zksync.io/contract_verification/info/0xcefa9c7fd4c9151d15019e7e3aef1eb341e22b13",
+      "status": 200,
+      "sha256": "7c325ba40c98bcd42627306977351a00f9a4708d7b72055dabff8e263bea8a47",
+      "date": "Thu, 31 Dec 2026 16:20:31 GMT",
+      "bytes": 486885,
+      "zip_entry": "zkSync/verification/0xcefa9c7fd4c9151d15019e7e3aef1eb341e22b13.json"
+    }
+  },
+  "original_publications": [
+    "04-05-Frax/releases/Hop-2.0.2/chains/zkSync/0xcefa9c7fd4c9151d15019e7e3aef1eb341e22b13/record.json"
+  ],
+  "verified_at": "2026-10-26T05:55:20.466286508Z",
+  "provider": "zkSync contract verification",
+  "compiler_zksolc": null,
+  "compiler_solc": "0.8.23",
+  "verification_problems": [],
+  "verification_bytecode_sha256": "8b4ed47248d2ab0db406ddaa70e9032721ff4327931b51bc761c359222bd5440",
+  "verification_bytecode_bytes": 15549,
+  "compiler_optimizer": {
+    "enabled": true,
+    "runs": 200
+  },
+  "reported_optimizer_flag": false,
+  "evidence": "evm_verified_creation_and_runtime",
+  "runtime_sha256": "576fcbbd9b559411692383a12722cb347ea7caa06232457a249b4c818cc11a2e",
+  "runtime_bytes": 15339,
+  "note": "摘要字段称未优化，两个公开来源的完整输入均启用 200 次优化。按完整输入复编。实现与官方发布文件对应，缺独立升级执行证明。",
+  "build_index": "复核/第十轮/builds.json"
+}

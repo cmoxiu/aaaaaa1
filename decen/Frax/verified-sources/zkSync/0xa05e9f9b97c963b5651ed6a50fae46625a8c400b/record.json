@@ -1,0 +1,50 @@
+{
+  "key": "324-0xa05e9f9b97c963b5651ed6a50fae46625a8c400b",
+  "address": "0xa05e9f9b97c963b5651ed6a50fae46625a8c400b",
+  "chain": "zkSync",
+  "chain_id": 324,
+  "role": "standalone",
+  "primary_keys": [
+    "324-0xa05e9f9b97c963b5651ed6a50fae46625a8c400b"
+  ],
+  "primary_records": [
+    "04-05-Frax/chains/zkSync/0xa05e9f9b97c963b5651ed6a50fae46625a8c400b/record.json"
+  ],
+  "build": "zkSync-RemoteMintRedeemHop",
+  "entry": "04-05-Frax/verified-sources/sources/zkSync/MintRedeemHop/src/contracts/hop/RemoteMintRedeemHop.sol",
+  "sources": "04-05-Frax/verified-sources/sources/zkSync/MintRedeemHop",
+  "contract": "RemoteMintRedeemHop",
+  "source_files": 32,
+  "current_pointer_verified": false,
+  "publication_materials": {
+    "explorer": {
+      "url": "https://block-explorer-api.mainnet.zksync.io/api?module=contract&action=getsourcecode&address=0xa05e9f9b97c963b5651ed6a50fae46625a8c400b",
+      "status": 200,
+      "sha256": "584a7b924b46b5f4e8c77c993b500e3910d998581e8a7c4d9384d785cb30ab7c",
+      "date": "Thu, 31 Dec 2026 16:20:30 GMT",
+      "bytes": 306,
+      "zip_entry": "zkSync/explorer/0xa05e9f9b97c963b5651ed6a50fae46625a8c400b.json"
+    }
+  },
+  "provider": "FraxFinance historical source",
+  "evidence": "native_rebuilt_published_exact",
+  "published_record": "复核/第五轮/hop5.json",
+  "published_code_sha256": "1aa1facde96aabaac5d7c004b4273e2a015c926c25e5241ef5bf0cecc6b85265",
+  "source_commit": "c328b013cdd4c55e54e5c92c8b7d8937870182df",
+  "note": "验证库未提供该地址的源码。按发布提交和依赖锁文件还原全部 32 个源文件，以 zksolc 1.5.12、zkVM Solidity 0.8.23-1.0.1 及同源记录的 13 条路径映射完整复现 32,672 字节，成功回执与部署日志一致。",
+  "build_index": "复核/第十轮/builds.json",
+  "original_evidence": "historical_candidate",
+  "published_build": "zkSync-RemoteMintRedeemHop",
+  "published_build_sha256": "1aa1facde96aabaac5d7c004b4273e2a015c926c25e5241ef5bf0cecc6b85265",
+  "published_build_bytes": 32672,
+  "published_build_tools": [
+    "zksolc-linux-amd64-gnu-v1.5.12",
+    "solc-linux-amd64-0.8.23-1.0.1"
+  ],
+  "creation_transaction": "0xac808c3b342d930527c0884f5007a584e41d6dd8e307de6fc8c626851fe26e3a",
+  "receipt_block": "0x3900259",
+  "published_code_hash": "0x010003fde96aabaac5d7c004b4273e2a015c926c25e5241ef5bf0cecc6b85265",
+  "published_build_input_sha256": "dec51f6a0c04774f6c9429db4cc3da505a190ae4b20c7c4446485c7287709db3",
+  "published_build_config": "复核/第十轮/project-configs.json",
+  "compile_comparisons": "复核/第十轮/mint/comparisons.json"
+}

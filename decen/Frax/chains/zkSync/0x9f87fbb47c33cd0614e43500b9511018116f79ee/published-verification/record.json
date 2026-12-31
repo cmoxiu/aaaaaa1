@@ -1,0 +1,14 @@
+{
+  "key": "324-0x9f87fbb47c33cd0614e43500b9511018116f79ee",
+  "chain": "zkSync",
+  "chain_id": 324,
+  "address": "0x9F87fbb47C33Cd0614E43500b9511018116F79eE",
+  "names": [
+    "OFT / sfrxUSD"
+  ],
+  "primary": "04-05-Frax/chains/zkSync/0x9f87fbb47c33cd0614e43500b9511018116f79ee/record.json",
+  "subject_material": "04-05-Frax/verified-sources/zkSync/0x9f87fbb47c33cd0614e43500b9511018116f79ee/record.json",
+  "published_implementation_material": "04-05-Frax/verified-sources/zkSync/0xd2c8d8925d165b16eb27c7585a89fd977908d8ae/record.json",
+  "published_implementation_key": "324-0xd2c8d8925d165b16eb27c7585a89fd977908d8ae",
+  "pointer_checked": false
+}

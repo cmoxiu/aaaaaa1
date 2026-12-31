@@ -1,0 +1,53 @@
+{
+  "key": "324-0x0000006d38568b00b457580b734e0076c62de659",
+  "address": "0x0000006d38568b00b457580b734e0076c62de659",
+  "chain": "zkSync",
+  "chain_id": 324,
+  "role": "shell",
+  "primary_keys": [
+    "324-0x0000006d38568b00b457580b734e0076c62de659"
+  ],
+  "primary_records": [
+    "04-05-Frax/chains/zkSync/0x0000006d38568b00b457580b734e0076c62de659/record.json"
+  ],
+  "build": "zkSync-FraxUpgradeableProxy",
+  "entry": "04-05-Frax/verified-sources/sources/zkSync/Hop/node_modules/frax-standard-solidity/src/FraxUpgradeableProxy.sol",
+  "sources": "04-05-Frax/verified-sources/sources/zkSync/Hop",
+  "contract": "FraxUpgradeableProxy",
+  "source_files": 9,
+  "current_pointer_verified": false,
+  "publication_materials": {
+    "explorer": {
+      "url": "https://block-explorer-api.mainnet.zksync.io/api?module=contract&action=getsourcecode&address=0x0000006D38568b00B457580b734e0076C62de659",
+      "status": 200,
+      "sha256": "96219a348f5e111fa24880025af44fbbffee4931e333e3027db4663e0bb04977",
+      "date": "Thu, 31 Dec 2026 16:20:26 GMT",
+      "bytes": 31690,
+      "zip_entry": "zkSync/explorer/0x0000006d38568b00b457580b734e0076c62de659.json"
+    },
+    "verification": {
+      "url": "https://zksync2-mainnet-explorer.zksync.io/contract_verification/info/0x0000006D38568b00B457580b734e0076C62de659",
+      "status": 200,
+      "sha256": "fd69b713ff54f36650a73fa1a7c3ea5783ca1f19379c078477ea5068d9d587e2",
+      "date": "Thu, 31 Dec 2026 16:20:24 GMT",
+      "bytes": 43418,
+      "zip_entry": "zkSync/verification/0x0000006d38568b00b457580b734e0076c62de659.json"
+    }
+  },
+  "verified_at": "2026-03-01T21:53:33.421998277Z",
+  "provider": "zkSync contract verification",
+  "compiler_zksolc": null,
+  "compiler_solc": "0.8.23",
+  "verification_problems": [],
+  "verification_bytecode_sha256": "7aa8ff32e257c52d57329a49d3b052319529eb2f753b8eb8c561f5bd56e9e875",
+  "verification_bytecode_bytes": 2414,
+  "compiler_optimizer": {
+    "enabled": true,
+    "runs": 1000000
+  },
+  "reported_optimizer_flag": true,
+  "evidence": "evm_verified_creation_and_runtime",
+  "runtime_sha256": "0ec91629fd1a7461e54b3137f74beafd91b1f32e93094fdd7f9d29165e147898",
+  "runtime_bytes": 1686,
+  "build_index": "复核/第十轮/builds.json"
+}

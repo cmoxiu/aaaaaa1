@@ -1,0 +1,55 @@
+{
+  "key": "324-0xea77c590bb36c43ef7139ce649cfbcfd6163170d",
+  "address": "0xea77c590bb36c43ef7139ce649cfbcfd6163170d",
+  "chain": "zkSync",
+  "chain_id": 324,
+  "role": "shell",
+  "primary_keys": [
+    "324-0xea77c590bb36c43ef7139ce649cfbcfd6163170d"
+  ],
+  "primary_records": [
+    "04-05-Frax/chains/zkSync/0xea77c590bb36c43ef7139ce649cfbcfd6163170d/record.json"
+  ],
+  "build": "zkSync-TransparentUpgradeableProxy",
+  "entry": "04-05-Frax/verified-sources/sources/zkSync/OFT-proxy/node_modules/@fraxfinance/layerzero-v2-upgradeable/messagelib/contracts/upgradeable/proxy/TransparentUpgradeableProxy.sol",
+  "sources": "04-05-Frax/verified-sources/sources/zkSync/OFT-proxy",
+  "contract": "TransparentUpgradeableProxy",
+  "source_files": 9,
+  "current_pointer_verified": false,
+  "publication_materials": {
+    "explorer": {
+      "url": "https://block-explorer-api.mainnet.zksync.io/api?module=contract&action=getsourcecode&address=0xEa77c590Bb36c43ef7139cE649cFBCFD6163170d",
+      "status": 200,
+      "sha256": "7a0fc548ec1343ad097db0845c6338620a9cd59fc50c18964b2212396e78093a",
+      "date": "Thu, 31 Dec 2026 16:20:28 GMT",
+      "bytes": 38141,
+      "zip_entry": "zkSync/explorer/0xea77c590bb36c43ef7139ce649cfbcfd6163170d.json"
+    },
+    "verification": {
+      "url": "https://zksync2-mainnet-explorer.zksync.io/contract_verification/info/0xEa77c590Bb36c43ef7139cE649cFBCFD6163170d",
+      "status": 200,
+      "sha256": "51d09f199eb3513b831bd8520a6c905f25d400d65bd00c1879638261352aabc5",
+      "date": "Thu, 31 Dec 2026 16:20:26 GMT",
+      "bytes": 64469,
+      "zip_entry": "zkSync/verification/0xea77c590bb36c43ef7139ce649cfbcfd6163170d.json"
+    }
+  },
+  "verified_at": "2025-03-14T16:13:45.134268871Z",
+  "provider": "zkSync contract verification",
+  "compiler_zksolc": "v1.5.11",
+  "compiler_solc": "zkVM-0.8.22-1.0.1",
+  "verification_problems": [],
+  "verification_bytecode_sha256": "9ec5a2bee03330cd07f3b1795bdc6e4b9f631f9f56fe11f2e499274d54190fd5",
+  "verification_bytecode_bytes": 11744,
+  "compiler_optimizer": {
+    "disable_system_request_memoization": true,
+    "enabled": true,
+    "fallback_to_optimizing_for_size": false,
+    "mode": "3"
+  },
+  "reported_optimizer_flag": true,
+  "evidence": "native_verified_and_published",
+  "published_record": "04-05-Frax/chains/zkSync/0xea77c590bb36c43ef7139ce649cfbcfd6163170d/published-creation/record.json",
+  "note": "验证服务提供的原生字节码与官方创建记录逐字节一致。部署时使用占位实现，主表采用项目方另行登记的业务实现。",
+  "build_index": "复核/第十轮/builds.json"
+}

@@ -1,0 +1,14 @@
+{
+  "key": "324-0x000000000e0e120fcac7b4d98e9e35e1de6fdadb",
+  "chain": "zkSync",
+  "chain_id": 324,
+  "address": "0x000000000E0E120FCAc7b4d98e9E35E1DE6fdadb",
+  "names": [
+    "RemoteAdmin"
+  ],
+  "primary": "04-05-Frax/chains/zkSync/0x000000000e0e120fcac7b4d98e9e35e1de6fdadb/record.json",
+  "subject_material": "04-05-Frax/verified-sources/zkSync/0x000000000e0e120fcac7b4d98e9e35e1de6fdadb/record.json",
+  "published_implementation_material": null,
+  "published_implementation_key": null,
+  "pointer_checked": false
+}

@@ -1,0 +1,40 @@
+{
+  "key": "5031-0xcefa9c7fd4c9151d15019e7e3aef1eb341e22b13",
+  "address": "0xcefa9c7fd4c9151d15019e7e3aef1eb341e22b13",
+  "chain": "Somnia",
+  "chain_id": 5031,
+  "role": "implementation",
+  "primary_keys": [
+    "5031-0x0000006d38568b00b457580b734e0076c62de659"
+  ],
+  "primary_records": [
+    "04-05-Frax/chains/Somnia/0x0000006d38568b00b457580b734e0076c62de659/record.json"
+  ],
+  "build": "Somnia-RemoteHopV201",
+  "entry": "04-05-Frax/verified-sources/sources/Somnia/Hop/src/contracts/hop/RemoteHopV201.sol",
+  "sources": "04-05-Frax/verified-sources/sources/Somnia/Hop",
+  "contract": "RemoteHopV201",
+  "source_files": 56,
+  "current_pointer_verified": false,
+  "publication_materials": {
+    "blockscout": {
+      "url": "https://explorer.somnia.network/api/v2/smart-contracts/0xcefa9c7fd4c9151d15019e7e3aef1eb341e22b13",
+      "status": 200,
+      "sha256": "f3ca48073169d0ec2667712270498b314b85d39d07baa5a9084509c9904bf846",
+      "date": "Thu, 31 Dec 2026 16:24:25 GMT",
+      "bytes": 420490,
+      "zip_entry": "Somnia/0xcefa9c7fd4c9151d15019e7e3aef1eb341e22b13.json"
+    }
+  },
+  "original_publications": [
+    "04-05-Frax/releases/Hop-2.0.2/chains/Somnia/0xcefa9c7fd4c9151d15019e7e3aef1eb341e22b13/record.json"
+  ],
+  "provider": "Somnia Blockscout",
+  "verified_at": "2026-10-27T04:00:57Z",
+  "compiler_solc": "solc 0.8.23+commit.f704f362",
+  "runtime_sha256": "576fcbbd9b559411692383a12722cb347ea7caa06232457a249b4c818cc11a2e",
+  "runtime_bytes": 15339,
+  "evidence": "evm_published_runtime",
+  "note": "浏览器给出的实现地址与项目发布记录一致，未直接核实当前指向。",
+  "build_index": "复核/第十轮/builds.json"
+}
